@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "clip_id": "run",
+  "direction": "profile",
+  "image": "bonehound-run.png",
+  "frame_size": [
+    48,
+    32
+  ],
+  "anchor_px": [
+    24,
+    30
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        48,
+        32
+      ],
+      "duration_ms": 85
+    },
+    {
+      "rect": [
+        48,
+        0,
+        48,
+        32
+      ],
+      "duration_ms": 85
+    },
+    {
+      "rect": [
+        96,
+        0,
+        48,
+        32
+      ],
+      "duration_ms": 85
+    },
+    {
+      "rect": [
+        144,
+        0,
+        48,
+        32
+      ],
+      "duration_ms": 85
+    },
+    {
+      "rect": [
+        192,
+        0,
+        48,
+        32
+      ],
+      "duration_ms": 85
+    },
+    {
+      "rect": [
+        240,
+        0,
+        48,
+        32
+      ],
+      "duration_ms": 85
+    },
+    {
+      "rect": [
+        288,
+        0,
+        48,
+        32
+      ],
+      "duration_ms": 85
+    },
+    {
+      "rect": [
+        336,
+        0,
+        48,
+        32
+      ],
+      "duration_ms": 85
+    }
+  ]
+}

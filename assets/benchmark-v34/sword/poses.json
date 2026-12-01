@@ -1,0 +1,552 @@
+[
+  {
+    "phase": "ready",
+    "ms": 130,
+    "top": [
+      -1,
+      -16
+    ],
+    "hip": [
+      -1,
+      -8
+    ],
+    "rear_knee": [
+      -4,
+      -5
+    ],
+    "rear_foot": [
+      -5,
+      0
+    ],
+    "front_knee": [
+      3,
+      -5
+    ],
+    "front_foot": [
+      4,
+      0
+    ],
+    "elbow": [
+      3,
+      -12
+    ],
+    "grip": [
+      8,
+      -12
+    ],
+    "angle": -35,
+    "other_elbow": [
+      -6,
+      -12
+    ],
+    "other_hand": [
+      -7,
+      -8
+    ],
+    "cape": 0,
+    "head": [
+      0,
+      0
+    ]
+  },
+  {
+    "phase": "load",
+    "ms": 100,
+    "top": [
+      -3,
+      -14
+    ],
+    "hip": [
+      -2,
+      -7
+    ],
+    "rear_knee": [
+      -5,
+      -4
+    ],
+    "rear_foot": [
+      -6,
+      0
+    ],
+    "front_knee": [
+      4,
+      -4
+    ],
+    "front_foot": [
+      5,
+      0
+    ],
+    "elbow": [
+      0,
+      -10
+    ],
+    "grip": [
+      4,
+      -13
+    ],
+    "angle": -75,
+    "other_elbow": [
+      -7,
+      -11
+    ],
+    "other_hand": [
+      -6,
+      -7
+    ],
+    "cape": 0,
+    "head": [
+      0,
+      0
+    ]
+  },
+  {
+    "phase": "raise",
+    "ms": 85,
+    "top": [
+      -3,
+      -16
+    ],
+    "hip": [
+      -2,
+      -8
+    ],
+    "rear_knee": [
+      -5,
+      -5
+    ],
+    "rear_foot": [
+      -6,
+      0
+    ],
+    "front_knee": [
+      3,
+      -5
+    ],
+    "front_foot": [
+      5,
+      0
+    ],
+    "elbow": [
+      2,
+      -21
+    ],
+    "grip": [
+      5,
+      -24
+    ],
+    "angle": -110,
+    "other_elbow": [
+      -7,
+      -13
+    ],
+    "other_hand": [
+      -5,
+      -9
+    ],
+    "cape": -1,
+    "head": [
+      0,
+      0
+    ]
+  },
+  {
+    "phase": "windup",
+    "ms": 120,
+    "top": [
+      -4,
+      -16
+    ],
+    "hip": [
+      -2,
+      -8
+    ],
+    "rear_knee": [
+      -5,
+      -5
+    ],
+    "rear_foot": [
+      -6,
+      0
+    ],
+    "front_knee": [
+      3,
+      -5
+    ],
+    "front_foot": [
+      5,
+      0
+    ],
+    "elbow": [
+      -6,
+      -20
+    ],
+    "grip": [
+      -8,
+      -23
+    ],
+    "angle": -150,
+    "other_elbow": [
+      -6,
+      -12
+    ],
+    "other_hand": [
+      -2,
+      -10
+    ],
+    "cape": -2,
+    "head": [
+      1,
+      0
+    ]
+  },
+  {
+    "phase": "cut",
+    "ms": 35,
+    "top": [
+      0,
+      -16
+    ],
+    "hip": [
+      -1,
+      -8
+    ],
+    "rear_knee": [
+      -4,
+      -5
+    ],
+    "rear_foot": [
+      -6,
+      0
+    ],
+    "front_knee": [
+      4,
+      -5
+    ],
+    "front_foot": [
+      7,
+      0
+    ],
+    "elbow": [
+      4,
+      -20
+    ],
+    "grip": [
+      6,
+      -22
+    ],
+    "angle": -65,
+    "other_elbow": [
+      -4,
+      -12
+    ],
+    "other_hand": [
+      -6,
+      -8
+    ],
+    "cape": -3,
+    "head": [
+      0,
+      0
+    ]
+  },
+  {
+    "phase": "strike",
+    "ms": 45,
+    "top": [
+      3,
+      -15
+    ],
+    "hip": [
+      0,
+      -8
+    ],
+    "rear_knee": [
+      -4,
+      -5
+    ],
+    "rear_foot": [
+      -6,
+      0
+    ],
+    "front_knee": [
+      5,
+      -5
+    ],
+    "front_foot": [
+      9,
+      0
+    ],
+    "elbow": [
+      9,
+      -16
+    ],
+    "grip": [
+      12,
+      -13
+    ],
+    "angle": -12,
+    "other_elbow": [
+      -3,
+      -13
+    ],
+    "other_hand": [
+      -5,
+      -9
+    ],
+    "cape": -3,
+    "head": [
+      1,
+      0
+    ]
+  },
+  {
+    "phase": "drop",
+    "ms": 30,
+    "top": [
+      4,
+      -13
+    ],
+    "hip": [
+      1,
+      -7
+    ],
+    "rear_knee": [
+      -4,
+      -5
+    ],
+    "rear_foot": [
+      -6,
+      0
+    ],
+    "front_knee": [
+      7,
+      -4
+    ],
+    "front_foot": [
+      9,
+      0
+    ],
+    "elbow": [
+      7,
+      -9
+    ],
+    "grip": [
+      13,
+      -10
+    ],
+    "angle": 6,
+    "other_elbow": [
+      2,
+      -8
+    ],
+    "other_hand": [
+      -4,
+      -8
+    ],
+    "cape": -5,
+    "head": [
+      1,
+      0
+    ]
+  },
+  {
+    "phase": "follow",
+    "ms": 75,
+    "top": [
+      5,
+      -12
+    ],
+    "hip": [
+      2,
+      -7
+    ],
+    "rear_knee": [
+      -3,
+      -5
+    ],
+    "rear_foot": [
+      -6,
+      0
+    ],
+    "front_knee": [
+      7,
+      -4
+    ],
+    "front_foot": [
+      10,
+      0
+    ],
+    "elbow": [
+      7,
+      -7
+    ],
+    "grip": [
+      12,
+      -6
+    ],
+    "angle": 14,
+    "other_elbow": [
+      -1,
+      -9
+    ],
+    "other_hand": [
+      -4,
+      -7
+    ],
+    "cape": -5,
+    "head": [
+      1,
+      1
+    ]
+  },
+  {
+    "phase": "settle",
+    "ms": 90,
+    "top": [
+      3,
+      -13
+    ],
+    "hip": [
+      1,
+      -7
+    ],
+    "rear_knee": [
+      -3,
+      -4
+    ],
+    "rear_foot": [
+      -5,
+      0
+    ],
+    "front_knee": [
+      6,
+      -4
+    ],
+    "front_foot": [
+      9,
+      0
+    ],
+    "elbow": [
+      5,
+      -8
+    ],
+    "grip": [
+      10,
+      -6
+    ],
+    "angle": 12,
+    "other_elbow": [
+      -2,
+      -9
+    ],
+    "other_hand": [
+      -4,
+      -7
+    ],
+    "cape": -3,
+    "head": [
+      0,
+      0
+    ]
+  },
+  {
+    "phase": "recover",
+    "ms": 100,
+    "top": [
+      1,
+      -15
+    ],
+    "hip": [
+      0,
+      -8
+    ],
+    "rear_knee": [
+      -4,
+      -5
+    ],
+    "rear_foot": [
+      -5,
+      0
+    ],
+    "front_knee": [
+      4,
+      -5
+    ],
+    "front_foot": [
+      6,
+      0
+    ],
+    "elbow": [
+      4,
+      -10
+    ],
+    "grip": [
+      9,
+      -9
+    ],
+    "angle": -5,
+    "other_elbow": [
+      -4,
+      -12
+    ],
+    "other_hand": [
+      -6,
+      -8
+    ],
+    "cape": -1,
+    "head": [
+      0,
+      0
+    ]
+  },
+  {
+    "phase": "ready",
+    "ms": 100,
+    "top": [
+      -1,
+      -16
+    ],
+    "hip": [
+      -1,
+      -8
+    ],
+    "rear_knee": [
+      -4,
+      -5
+    ],
+    "rear_foot": [
+      -5,
+      0
+    ],
+    "front_knee": [
+      3,
+      -5
+    ],
+    "front_foot": [
+      4,
+      0
+    ],
+    "elbow": [
+      3,
+      -12
+    ],
+    "grip": [
+      8,
+      -12
+    ],
+    "angle": -35,
+    "other_elbow": [
+      -6,
+      -12
+    ],
+    "other_hand": [
+      -7,
+      -8
+    ],
+    "cape": 0,
+    "head": [
+      0,
+      0
+    ]
+  }
+]

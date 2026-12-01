@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "size": [
+    32,
+    32
+  ],
+  "source_rgba_sha256": "726ff06803ea536b0905dc89b56e92e3a9c9f46065f3a43086fb3fff9fe2fc46",
+  "patches": [
+    {
+      "origin": [
+        12,
+        3
+      ],
+      "rows": [
+        "H"
+      ],
+      "legend": {
+        "H": "#ffe6a0"
+      }
+    }
+  ]
+}

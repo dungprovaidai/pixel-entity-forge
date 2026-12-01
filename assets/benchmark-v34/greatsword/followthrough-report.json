@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "scope": "grounded profile downward slash only; mechanical, not aesthetic approval",
+  "hit_frame": 5,
+  "follow_frame": 7,
+  "low_hold_frame": 8,
+  "descent_time_ms": 90,
+  "low_hold_ms": 240,
+  "hands": [
+    {
+      "frame": 7,
+      "phase": "follow",
+      "hand": "grip",
+      "grip_y": 42,
+      "shoulder_y": 37,
+      "hip_y": 42,
+      "head_bottom_y": 39,
+      "elbow_y": 41,
+      "elbow_angle_deg": 104.0,
+      "descent_from_hit_px": 7
+    },
+    {
+      "frame": 8,
+      "phase": "brace",
+      "hand": "grip",
+      "grip_y": 43,
+      "shoulder_y": 37,
+      "hip_y": 42,
+      "head_bottom_y": 40,
+      "elbow_y": 42,
+      "elbow_angle_deg": 101.3,
+      "descent_from_hit_px": 8
+    },
+    {
+      "frame": 7,
+      "phase": "follow",
+      "hand": "off_hand",
+      "grip_y": 41,
+      "shoulder_y": 37,
+      "hip_y": 42,
+      "head_bottom_y": 39,
+      "elbow_y": 42,
+      "elbow_angle_deg": 101.3,
+      "descent_from_hit_px": 5
+    },
+    {
+      "frame": 8,
+      "phase": "brace",
+      "hand": "off_hand",
+      "grip_y": 43,
+      "shoulder_y": 37,
+      "hip_y": 42,
+      "head_bottom_y": 40,
+      "elbow_y": 42,
+      "elbow_angle_deg": 101.3,
+      "descent_from_hit_px": 7
+    }
+  ]
+}

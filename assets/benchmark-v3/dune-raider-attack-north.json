@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "clip_id": "attack",
+  "direction": "north",
+  "image": "dune-raider-attack-north.png",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor_px": [
+    32,
+    44
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          31
+        ],
+        "weapon_tip": [
+          46,
+          20
+        ],
+        "weapon_pommel": [
+          35,
+          36
+        ],
+        "shoulder": [
+          37,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          40,
+          32
+        ],
+        "weapon_tip": [
+          52,
+          39
+        ],
+        "weapon_pommel": [
+          35,
+          29
+        ],
+        "shoulder": [
+          38,
+          31
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 145,
+      "sockets_px": {
+        "hand_main": [
+          41,
+          27
+        ],
+        "weapon_tip": [
+          55,
+          24
+        ],
+        "weapon_pommel": [
+          35,
+          28
+        ],
+        "shoulder": [
+          38,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 45,
+      "sockets_px": {
+        "hand_main": [
+          37,
+          21
+        ],
+        "weapon_tip": [
+          36,
+          7
+        ],
+        "weapon_pommel": [
+          38,
+          27
+        ],
+        "shoulder": [
+          37,
+          28
+        ]
+      }
+    },
+    {
+      "rect": [
+        256,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 65,
+      "sockets_px": {
+        "hand_main": [
+          27,
+          22
+        ],
+        "weapon_tip": [
+          14,
+          17
+        ],
+        "weapon_pommel": [
+          33,
+          24
+        ],
+        "shoulder": [
+          35,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        320,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          25,
+          28
+        ],
+        "weapon_tip": [
+          11,
+          28
+        ],
+        "weapon_pommel": [
+          31,
+          28
+        ],
+        "shoulder": [
+          36,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        384,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 115,
+      "sockets_px": {
+        "hand_main": [
+          37,
+          31
+        ],
+        "weapon_tip": [
+          42,
+          18
+        ],
+        "weapon_pommel": [
+          35,
+          37
+        ],
+        "shoulder": [
+          37,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        448,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 125,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          31
+        ],
+        "weapon_tip": [
+          46,
+          20
+        ],
+        "weapon_pommel": [
+          35,
+          36
+        ],
+        "shoulder": [
+          37,
+          30
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "dune-raider-attack-north.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "dune-raider-attack-north.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "dune-raider-attack-north.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "dune-raider-attack-north.layer-far-arm.png"
+    },
+    {
+      "id": "back-weapon",
+      "file": "dune-raider-attack-north.layer-back-weapon.png"
+    },
+    {
+      "id": "torso",
+      "file": "dune-raider-attack-north.layer-torso.png"
+    },
+    {
+      "id": "profile",
+      "file": "dune-raider-attack-north.layer-profile.png"
+    },
+    {
+      "id": "head",
+      "file": "dune-raider-attack-north.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "dune-raider-attack-north.layer-neck.png"
+    },
+    {
+      "id": "accessory",
+      "file": "dune-raider-attack-north.layer-accessory.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "dune-raider-attack-north.layer-near-arm.png"
+    },
+    {
+      "id": "front-weapon",
+      "file": "dune-raider-attack-north.layer-front-weapon.png"
+    },
+    {
+      "id": "grip",
+      "file": "dune-raider-attack-north.layer-grip.png"
+    }
+  ],
+  "phases": [
+    "ready",
+    "anticipation",
+    "windup",
+    "strike",
+    "follow-through",
+    "settle",
+    "recover",
+    "ready"
+  ],
+  "events": [
+    {
+      "frame": 3,
+      "type": "impact_window_start"
+    },
+    {
+      "frame": 4,
+      "type": "impact_window_end"
+    }
+  ],
+  "hitstop_hint_ms": 45,
+  "fx_sheet": "dune-raider-attack-north.fx.png",
+  "weapon": "axe",
+  "weapon_reach_px": 14
+}

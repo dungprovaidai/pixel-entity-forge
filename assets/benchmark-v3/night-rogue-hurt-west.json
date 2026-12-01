@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "clip_id": "hurt",
+  "direction": "west",
+  "image": "night-rogue-hurt-west.png",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor_px": [
+    32,
+    44
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 90,
+      "sockets_px": {
+        "hand_main": [
+          27,
+          35
+        ],
+        "weapon_tip": [
+          20,
+          30
+        ],
+        "weapon_pommel": [
+          29,
+          37
+        ],
+        "shoulder": [
+          30,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 110,
+      "sockets_px": {
+        "hand_main": [
+          29,
+          32
+        ],
+        "weapon_tip": [
+          22,
+          27
+        ],
+        "weapon_pommel": [
+          31,
+          34
+        ],
+        "shoulder": [
+          30,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 170,
+      "sockets_px": {
+        "hand_main": [
+          26,
+          35
+        ],
+        "weapon_tip": [
+          19,
+          30
+        ],
+        "weapon_pommel": [
+          28,
+          37
+        ],
+        "shoulder": [
+          29,
+          30
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "night-rogue-hurt-west.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "night-rogue-hurt-west.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "night-rogue-hurt-west.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "night-rogue-hurt-west.layer-far-arm.png"
+    },
+    {
+      "id": "back-weapon",
+      "file": "night-rogue-hurt-west.layer-back-weapon.png"
+    },
+    {
+      "id": "torso",
+      "file": "night-rogue-hurt-west.layer-torso.png"
+    },
+    {
+      "id": "profile",
+      "file": "night-rogue-hurt-west.layer-profile.png"
+    },
+    {
+      "id": "head",
+      "file": "night-rogue-hurt-west.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "night-rogue-hurt-west.layer-neck.png"
+    },
+    {
+      "id": "accessory",
+      "file": "night-rogue-hurt-west.layer-accessory.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "night-rogue-hurt-west.layer-near-arm.png"
+    },
+    {
+      "id": "front-weapon",
+      "file": "night-rogue-hurt-west.layer-front-weapon.png"
+    },
+    {
+      "id": "grip",
+      "file": "night-rogue-hurt-west.layer-grip.png"
+    }
+  ]
+}

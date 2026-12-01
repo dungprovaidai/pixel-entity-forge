@@ -1,0 +1,306 @@
+{
+  "status": "PASS",
+  "scope": "rendered grip contact, visible fingers, cuff contact, separation and canvas; not visual approval",
+  "frames": [
+    {
+      "phase": "ready",
+      "hands": [
+        {
+          "hand": "near-glove",
+          "armed": true,
+          "visible_pixels": 17,
+          "total_pixels": 17,
+          "handle_contact_pixels": 16,
+          "wrist_overlap_pixels": 9
+        },
+        {
+          "hand": "far-glove",
+          "armed": true,
+          "visible_pixels": 17,
+          "total_pixels": 17,
+          "handle_contact_pixels": 16,
+          "wrist_overlap_pixels": 9
+        }
+      ],
+      "visible_guard_pixels": 10,
+      "guard_pixels": 10,
+      "visible_visor_pixels": 2,
+      "padding_px": 16
+    },
+    {
+      "phase": "load",
+      "hands": [
+        {
+          "hand": "near-glove",
+          "armed": true,
+          "visible_pixels": 17,
+          "total_pixels": 17,
+          "handle_contact_pixels": 13,
+          "wrist_overlap_pixels": 9
+        },
+        {
+          "hand": "far-glove",
+          "armed": true,
+          "visible_pixels": 17,
+          "total_pixels": 17,
+          "handle_contact_pixels": 12,
+          "wrist_overlap_pixels": 9
+        }
+      ],
+      "visible_guard_pixels": 10,
+      "guard_pixels": 10,
+      "visible_visor_pixels": 2,
+      "padding_px": 15
+    },
+    {
+      "phase": "raise",
+      "hands": [
+        {
+          "hand": "near-glove",
+          "armed": true,
+          "visible_pixels": 21,
+          "total_pixels": 21,
+          "handle_contact_pixels": 14,
+          "wrist_overlap_pixels": 9
+        },
+        {
+          "hand": "far-glove",
+          "armed": true,
+          "visible_pixels": 21,
+          "total_pixels": 21,
+          "handle_contact_pixels": 14,
+          "wrist_overlap_pixels": 10
+        }
+      ],
+      "visible_guard_pixels": 8,
+      "guard_pixels": 8,
+      "visible_visor_pixels": 2,
+      "padding_px": 1
+    },
+    {
+      "phase": "windup",
+      "hands": [
+        {
+          "hand": "near-glove",
+          "armed": true,
+          "visible_pixels": 17,
+          "total_pixels": 17,
+          "handle_contact_pixels": 16,
+          "wrist_overlap_pixels": 9
+        },
+        {
+          "hand": "far-glove",
+          "armed": true,
+          "visible_pixels": 17,
+          "total_pixels": 17,
+          "handle_contact_pixels": 16,
+          "wrist_overlap_pixels": 9
+        }
+      ],
+      "visible_guard_pixels": 7,
+      "guard_pixels": 10,
+      "visible_visor_pixels": 2,
+      "padding_px": 8
+    },
+    {
+      "phase": "cut",
+      "hands": [
+        {
+          "hand": "near-glove",
+          "armed": true,
+          "visible_pixels": 21,
+          "total_pixels": 21,
+          "handle_contact_pixels": 13,
+          "wrist_overlap_pixels": 9
+        },
+        {
+          "hand": "far-glove",
+          "armed": true,
+          "visible_pixels": 21,
+          "total_pixels": 21,
+          "handle_contact_pixels": 13,
+          "wrist_overlap_pixels": 11
+        }
+      ],
+      "visible_guard_pixels": 8,
+      "guard_pixels": 8,
+      "visible_visor_pixels": 2,
+      "padding_px": 4
+    },
+    {
+      "phase": "strike",
+      "hands": [
+        {
+          "hand": "near-glove",
+          "armed": true,
+          "visible_pixels": 21,
+          "total_pixels": 21,
+          "handle_contact_pixels": 11,
+          "wrist_overlap_pixels": 9
+        },
+        {
+          "hand": "far-glove",
+          "armed": true,
+          "visible_pixels": 21,
+          "total_pixels": 21,
+          "handle_contact_pixels": 11,
+          "wrist_overlap_pixels": 10
+        }
+      ],
+      "visible_guard_pixels": 8,
+      "guard_pixels": 8,
+      "visible_visor_pixels": 2,
+      "padding_px": 7
+    },
+    {
+      "phase": "drop",
+      "hands": [
+        {
+          "hand": "near-glove",
+          "armed": true,
+          "visible_pixels": 21,
+          "total_pixels": 21,
+          "handle_contact_pixels": 11,
+          "wrist_overlap_pixels": 11
+        },
+        {
+          "hand": "far-glove",
+          "armed": true,
+          "visible_pixels": 21,
+          "total_pixels": 21,
+          "handle_contact_pixels": 10,
+          "wrist_overlap_pixels": 9
+        }
+      ],
+      "visible_guard_pixels": 7,
+      "guard_pixels": 7,
+      "visible_visor_pixels": 2,
+      "padding_px": 5
+    },
+    {
+      "phase": "follow",
+      "hands": [
+        {
+          "hand": "near-glove",
+          "armed": true,
+          "visible_pixels": 21,
+          "total_pixels": 21,
+          "handle_contact_pixels": 11,
+          "wrist_overlap_pixels": 10
+        },
+        {
+          "hand": "far-glove",
+          "armed": true,
+          "visible_pixels": 21,
+          "total_pixels": 21,
+          "handle_contact_pixels": 11,
+          "wrist_overlap_pixels": 10
+        }
+      ],
+      "visible_guard_pixels": 7,
+      "guard_pixels": 7,
+      "visible_visor_pixels": 2,
+      "padding_px": 6
+    },
+    {
+      "phase": "brace",
+      "hands": [
+        {
+          "hand": "near-glove",
+          "armed": true,
+          "visible_pixels": 21,
+          "total_pixels": 21,
+          "handle_contact_pixels": 10,
+          "wrist_overlap_pixels": 10
+        },
+        {
+          "hand": "far-glove",
+          "armed": true,
+          "visible_pixels": 21,
+          "total_pixels": 21,
+          "handle_contact_pixels": 10,
+          "wrist_overlap_pixels": 10
+        }
+      ],
+      "visible_guard_pixels": 7,
+      "guard_pixels": 7,
+      "visible_visor_pixels": 2,
+      "padding_px": 8
+    },
+    {
+      "phase": "lift",
+      "hands": [
+        {
+          "hand": "near-glove",
+          "armed": true,
+          "visible_pixels": 21,
+          "total_pixels": 21,
+          "handle_contact_pixels": 15,
+          "wrist_overlap_pixels": 10
+        },
+        {
+          "hand": "far-glove",
+          "armed": true,
+          "visible_pixels": 21,
+          "total_pixels": 21,
+          "handle_contact_pixels": 15,
+          "wrist_overlap_pixels": 11
+        }
+      ],
+      "visible_guard_pixels": 7,
+      "guard_pixels": 7,
+      "visible_visor_pixels": 2,
+      "padding_px": 9
+    },
+    {
+      "phase": "recover",
+      "hands": [
+        {
+          "hand": "near-glove",
+          "armed": true,
+          "visible_pixels": 21,
+          "total_pixels": 21,
+          "handle_contact_pixels": 11,
+          "wrist_overlap_pixels": 11
+        },
+        {
+          "hand": "far-glove",
+          "armed": true,
+          "visible_pixels": 21,
+          "total_pixels": 21,
+          "handle_contact_pixels": 11,
+          "wrist_overlap_pixels": 10
+        }
+      ],
+      "visible_guard_pixels": 9,
+      "guard_pixels": 9,
+      "visible_visor_pixels": 2,
+      "padding_px": 12
+    },
+    {
+      "phase": "ready",
+      "hands": [
+        {
+          "hand": "near-glove",
+          "armed": true,
+          "visible_pixels": 17,
+          "total_pixels": 17,
+          "handle_contact_pixels": 16,
+          "wrist_overlap_pixels": 9
+        },
+        {
+          "hand": "far-glove",
+          "armed": true,
+          "visible_pixels": 17,
+          "total_pixels": 17,
+          "handle_contact_pixels": 16,
+          "wrist_overlap_pixels": 9
+        }
+      ],
+      "visible_guard_pixels": 10,
+      "guard_pixels": 10,
+      "visible_visor_pixels": 2,
+      "padding_px": 16
+    }
+  ]
+}

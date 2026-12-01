@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "clip_id": "walk",
+  "direction": "north",
+  "image": "rime-sentinel-walk-north.png",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor_px": [
+    32,
+    44
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          31
+        ],
+        "weapon_tip": [
+          38,
+          12
+        ],
+        "weapon_pommel": [
+          38,
+          40
+        ],
+        "shoulder": [
+          36,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          32
+        ],
+        "weapon_tip": [
+          38,
+          13
+        ],
+        "weapon_pommel": [
+          38,
+          41
+        ],
+        "shoulder": [
+          36,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          30
+        ],
+        "weapon_tip": [
+          38,
+          11
+        ],
+        "weapon_pommel": [
+          38,
+          39
+        ],
+        "shoulder": [
+          36,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          29
+        ],
+        "weapon_tip": [
+          38,
+          10
+        ],
+        "weapon_pommel": [
+          38,
+          38
+        ],
+        "shoulder": [
+          36,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        256,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          31
+        ],
+        "weapon_tip": [
+          38,
+          12
+        ],
+        "weapon_pommel": [
+          38,
+          40
+        ],
+        "shoulder": [
+          36,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        320,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          32
+        ],
+        "weapon_tip": [
+          38,
+          13
+        ],
+        "weapon_pommel": [
+          38,
+          41
+        ],
+        "shoulder": [
+          36,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        384,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          30
+        ],
+        "weapon_tip": [
+          38,
+          11
+        ],
+        "weapon_pommel": [
+          38,
+          39
+        ],
+        "shoulder": [
+          36,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        448,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          29
+        ],
+        "weapon_tip": [
+          38,
+          10
+        ],
+        "weapon_pommel": [
+          38,
+          38
+        ],
+        "shoulder": [
+          36,
+          29
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "rime-sentinel-walk-north.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "rime-sentinel-walk-north.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "rime-sentinel-walk-north.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "rime-sentinel-walk-north.layer-far-arm.png"
+    },
+    {
+      "id": "back-weapon",
+      "file": "rime-sentinel-walk-north.layer-back-weapon.png"
+    },
+    {
+      "id": "torso",
+      "file": "rime-sentinel-walk-north.layer-torso.png"
+    },
+    {
+      "id": "profile",
+      "file": "rime-sentinel-walk-north.layer-profile.png"
+    },
+    {
+      "id": "head",
+      "file": "rime-sentinel-walk-north.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "rime-sentinel-walk-north.layer-neck.png"
+    },
+    {
+      "id": "accessory",
+      "file": "rime-sentinel-walk-north.layer-accessory.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "rime-sentinel-walk-north.layer-near-arm.png"
+    },
+    {
+      "id": "front-weapon",
+      "file": "rime-sentinel-walk-north.layer-front-weapon.png"
+    },
+    {
+      "id": "grip",
+      "file": "rime-sentinel-walk-north.layer-grip.png"
+    }
+  ]
+}

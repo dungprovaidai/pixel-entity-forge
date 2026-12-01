@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "style": "outlined-adventure-v1",
+  "alpha_policy": "binary",
+  "palette": [
+    "#191722",
+    "#201820",
+    "#24535a",
+    "#25232e",
+    "#2c2934",
+    "#302c3c",
+    "#34323e",
+    "#344a39",
+    "#392731",
+    "#403b45",
+    "#42928c",
+    "#434c60",
+    "#473659",
+    "#48ac9e",
+    "#494554",
+    "#503638",
+    "#522536",
+    "#54505c",
+    "#573a32",
+    "#64794e",
+    "#66313f",
+    "#673040",
+    "#674339",
+    "#69616b",
+    "#696576",
+    "#785d95",
+    "#78899b",
+    "#84553f",
+    "#89333c",
+    "#8c542e",
+    "#93613b",
+    "#97919d",
+    "#98603f",
+    "#99d6bf",
+    "#9e7550",
+    "#9eae68",
+    "#a3e8ca",
+    "#a66f4e",
+    "#a74753",
+    "#b6755d",
+    "#b94f43",
+    "#bd97d3",
+    "#bdcdd5",
+    "#c08755",
+    "#c34c43",
+    "#c38a55",
+    "#c98b35",
+    "#d66d70",
+    "#d9aa58",
+    "#deb479",
+    "#e4aa78",
+    "#ed7450",
+    "#ee845d",
+    "#efc1fa",
+    "#f1ecdc",
+    "#f3c452",
+    "#fbe0a1",
+    "#ffad68",
+    "#ffd099",
+    "#ffe6a0",
+    "#fff0af"
+  ],
+  "assets": [
+    {
+      "id": "scavenger",
+      "kind": "character",
+      "file": "scavenger.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        29
+      ],
+      "source": "scripts/make_benchmark.py",
+      "clips": [
+        "scavenger-idle.json",
+        "scavenger-walk.json"
+      ]
+    },
+    {
+      "id": "knight",
+      "kind": "character",
+      "file": "knight.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        29
+      ],
+      "source": "scripts/make_benchmark.py",
+      "clips": [
+        "knight-idle.json",
+        "knight-walk.json"
+      ]
+    },
+    {
+      "id": "mage",
+      "kind": "character",
+      "file": "mage.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        29
+      ],
+      "source": "scripts/make_benchmark.py",
+      "clips": [
+        "mage-idle.json",
+        "mage-walk.json"
+      ]
+    },
+    {
+      "id": "slime",
+      "kind": "monster",
+      "file": "slime.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        28
+      ],
+      "source": "scripts/make_benchmark.py",
+      "clips": [
+        "slime-idle.json"
+      ]
+    },
+    {
+      "id": "bat",
+      "kind": "monster",
+      "file": "bat.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        24
+      ],
+      "source": "scripts/make_benchmark.py",
+      "clips": [
+        "bat-idle.json"
+      ]
+    },
+    {
+      "id": "rat",
+      "kind": "monster",
+      "file": "rat.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        26
+      ],
+      "source": "scripts/make_benchmark.py",
+      "clips": [
+        "rat-idle.json"
+      ]
+    },
+    {
+      "id": "dragon",
+      "kind": "boss",
+      "file": "dragon.png",
+      "size": [
+        64,
+        64
+      ],
+      "anchor_px": [
+        32,
+        50
+      ],
+      "source": "scripts/dragon_example.py",
+      "clips": [
+        "dragon-idle.json"
+      ]
+    },
+    {
+      "id": "sword",
+      "kind": "equipment",
+      "file": "sword.png",
+      "size": [
+        24,
+        24
+      ],
+      "anchor_px": [
+        12,
+        22
+      ],
+      "source": "scripts/make_benchmark.py",
+      "clips": []
+    },
+    {
+      "id": "axe",
+      "kind": "equipment",
+      "file": "axe.png",
+      "size": [
+        24,
+        24
+      ],
+      "anchor_px": [
+        12,
+        22
+      ],
+      "source": "scripts/make_benchmark.py",
+      "clips": []
+    },
+    {
+      "id": "dagger",
+      "kind": "equipment",
+      "file": "dagger.png",
+      "size": [
+        24,
+        24
+      ],
+      "anchor_px": [
+        12,
+        22
+      ],
+      "source": "scripts/make_benchmark.py",
+      "clips": []
+    },
+    {
+      "id": "staff",
+      "kind": "equipment",
+      "file": "staff.png",
+      "size": [
+        24,
+        24
+      ],
+      "anchor_px": [
+        12,
+        22
+      ],
+      "source": "scripts/make_benchmark.py",
+      "clips": []
+    },
+    {
+      "id": "bow",
+      "kind": "equipment",
+      "file": "bow.png",
+      "size": [
+        24,
+        24
+      ],
+      "anchor_px": [
+        12,
+        22
+      ],
+      "source": "scripts/make_benchmark.py",
+      "clips": []
+    },
+    {
+      "id": "shield",
+      "kind": "equipment",
+      "file": "shield.png",
+      "size": [
+        24,
+        24
+      ],
+      "anchor_px": [
+        12,
+        22
+      ],
+      "source": "scripts/make_benchmark.py",
+      "clips": []
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "clip_id": "attack",
+  "direction": "north",
+  "image": "dune-oracle-attack-north.png",
+  "frame_size": [
+    32,
+    32
+  ],
+  "anchor_px": [
+    16,
+    29
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 110,
+      "sockets_px": {
+        "hand_main": [
+          22,
+          18
+        ],
+        "hand_off": [
+          11,
+          20
+        ],
+        "head": [
+          16,
+          8
+        ],
+        "back": [
+          16,
+          16
+        ],
+        "effect_origin": [
+          22,
+          18
+        ]
+      }
+    },
+    {
+      "rect": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 90,
+      "sockets_px": {
+        "hand_main": [
+          20,
+          16
+        ],
+        "hand_off": [
+          11,
+          20
+        ],
+        "head": [
+          16,
+          8
+        ],
+        "back": [
+          16,
+          16
+        ],
+        "effect_origin": [
+          20,
+          16
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 75,
+      "sockets_px": {
+        "hand_main": [
+          19,
+          14
+        ],
+        "hand_off": [
+          11,
+          19
+        ],
+        "head": [
+          16,
+          7
+        ],
+        "back": [
+          16,
+          15
+        ],
+        "effect_origin": [
+          19,
+          14
+        ]
+      }
+    },
+    {
+      "rect": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 55,
+      "sockets_px": {
+        "hand_main": [
+          19,
+          12
+        ],
+        "hand_off": [
+          11,
+          19
+        ],
+        "head": [
+          16,
+          7
+        ],
+        "back": [
+          16,
+          15
+        ],
+        "effect_origin": [
+          19,
+          12
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          22,
+          15
+        ],
+        "hand_off": [
+          12,
+          20
+        ],
+        "head": [
+          17,
+          8
+        ],
+        "back": [
+          17,
+          16
+        ],
+        "effect_origin": [
+          22,
+          15
+        ]
+      }
+    },
+    {
+      "rect": [
+        160,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 160,
+      "sockets_px": {
+        "hand_main": [
+          22,
+          19
+        ],
+        "hand_off": [
+          11,
+          20
+        ],
+        "head": [
+          16,
+          8
+        ],
+        "back": [
+          16,
+          16
+        ],
+        "effect_origin": [
+          22,
+          19
+        ]
+      }
+    }
+  ],
+  "events": [
+    {
+      "frame": 3,
+      "type": "impact_window_start"
+    },
+    {
+      "frame": 4,
+      "type": "impact_window_end"
+    }
+  ]
+}

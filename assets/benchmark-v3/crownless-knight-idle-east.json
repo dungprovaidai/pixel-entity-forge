@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "clip_id": "idle",
+  "direction": "east",
+  "image": "crownless-knight-idle-east.png",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor_px": [
+    32,
+    44
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 240,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          35
+        ],
+        "weapon_tip": [
+          54,
+          24
+        ],
+        "weapon_pommel": [
+          34,
+          38
+        ],
+        "shoulder": [
+          35,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 180,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          34
+        ],
+        "weapon_tip": [
+          54,
+          23
+        ],
+        "weapon_pommel": [
+          34,
+          37
+        ],
+        "shoulder": [
+          35,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 220,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          34
+        ],
+        "weapon_tip": [
+          54,
+          23
+        ],
+        "weapon_pommel": [
+          34,
+          37
+        ],
+        "shoulder": [
+          35,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 200,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          36
+        ],
+        "weapon_tip": [
+          54,
+          25
+        ],
+        "weapon_pommel": [
+          34,
+          39
+        ],
+        "shoulder": [
+          35,
+          30
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "crownless-knight-idle-east.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "crownless-knight-idle-east.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "crownless-knight-idle-east.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "crownless-knight-idle-east.layer-far-arm.png"
+    },
+    {
+      "id": "back-weapon",
+      "file": "crownless-knight-idle-east.layer-back-weapon.png"
+    },
+    {
+      "id": "torso",
+      "file": "crownless-knight-idle-east.layer-torso.png"
+    },
+    {
+      "id": "profile",
+      "file": "crownless-knight-idle-east.layer-profile.png"
+    },
+    {
+      "id": "head",
+      "file": "crownless-knight-idle-east.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "crownless-knight-idle-east.layer-neck.png"
+    },
+    {
+      "id": "accessory",
+      "file": "crownless-knight-idle-east.layer-accessory.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "crownless-knight-idle-east.layer-near-arm.png"
+    },
+    {
+      "id": "front-weapon",
+      "file": "crownless-knight-idle-east.layer-front-weapon.png"
+    },
+    {
+      "id": "grip",
+      "file": "crownless-knight-idle-east.layer-grip.png"
+    }
+  ]
+}

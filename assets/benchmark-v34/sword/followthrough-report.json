@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "scope": "grounded profile downward slash only; mechanical, not aesthetic approval",
+  "hit_frame": 5,
+  "follow_frame": 7,
+  "low_hold_frame": 8,
+  "descent_time_ms": 75,
+  "low_hold_ms": 165,
+  "hands": [
+    {
+      "frame": 7,
+      "phase": "follow",
+      "hand": "grip",
+      "grip_y": 42,
+      "shoulder_y": 36,
+      "hip_y": 41,
+      "head_bottom_y": 39,
+      "elbow_y": 41,
+      "elbow_angle_deg": 90.0,
+      "descent_from_hit_px": 7
+    },
+    {
+      "frame": 8,
+      "phase": "settle",
+      "hand": "grip",
+      "grip_y": 42,
+      "shoulder_y": 35,
+      "hip_y": 41,
+      "head_bottom_y": 37,
+      "elbow_y": 40,
+      "elbow_angle_deg": 104.0,
+      "descent_from_hit_px": 7
+    }
+  ]
+}

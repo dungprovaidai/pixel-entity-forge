@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "alpha_policy": "binary",
+  "palette": [
+    "#211f2b",
+    "#353747",
+    "#414c5c",
+    "#687d8b",
+    "#9eafb8",
+    "#dce6db",
+    "#a76d58",
+    "#dcaa79",
+    "#f3d29b",
+    "#d9b06b",
+    "#50383c",
+    "#91604c",
+    "#c88c5d",
+    "#99633c",
+    "#e7b86e",
+    "#f5dfa0",
+    "#2c493f",
+    "#4a7860",
+    "#80a779",
+    "#b5cf96",
+    "#453755",
+    "#66517b",
+    "#9a80b1",
+    "#c0a9d2",
+    "#593a46",
+    "#a05258",
+    "#cd8071",
+    "#487c9e",
+    "#76cbd3",
+    "#e2fff0",
+    "#cebda1"
+  ],
+  "assets": [
+    {
+      "id": "shield-study",
+      "kind": "character",
+      "file": "entity.png",
+      "size": [
+        80,
+        64
+      ],
+      "anchor_px": [
+        30,
+        47
+      ],
+      "source": "poses.json",
+      "clips": [
+        "action-east.json"
+      ],
+      "required_clips": [
+        {
+          "id": "guard_bash",
+          "direction": "east"
+        }
+      ]
+    },
+    {
+      "id": "shield-equipment",
+      "kind": "equipment",
+      "file": "equipment-icon.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        16
+      ],
+      "source": "poses.json",
+      "clips": []
+    }
+  ]
+}

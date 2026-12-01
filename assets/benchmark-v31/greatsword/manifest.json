@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "alpha_policy": "binary",
+  "palette": [
+    "#191722",
+    "#24535a",
+    "#302c3c",
+    "#344a39",
+    "#38617a",
+    "#392731",
+    "#42928c",
+    "#434c60",
+    "#473659",
+    "#494554",
+    "#503638",
+    "#529ba9",
+    "#64794e",
+    "#673040",
+    "#674339",
+    "#696576",
+    "#785d95",
+    "#78899b",
+    "#84553f",
+    "#8d8c8b",
+    "#93613b",
+    "#97919d",
+    "#99d6bf",
+    "#9ce9de",
+    "#9eae68",
+    "#a45340",
+    "#a66f4e",
+    "#b0ecf2",
+    "#b6755d",
+    "#b94f43",
+    "#bd97d3",
+    "#bdcdd5",
+    "#c1c5b2",
+    "#c38a55",
+    "#d58b5a",
+    "#d9aa58",
+    "#e4aa78",
+    "#ee845d",
+    "#efc1fa",
+    "#f0e8cf",
+    "#f1ecdc",
+    "#f2bb69",
+    "#f4fff0",
+    "#ffd099",
+    "#ffe6a0"
+  ],
+  "assets": [
+    {
+      "id": "greatsword-holder",
+      "kind": "character",
+      "file": "entity.png",
+      "size": [
+        64,
+        64
+      ],
+      "anchor_px": [
+        32,
+        44
+      ],
+      "source": "config.json",
+      "clips": [
+        "idle-south.json",
+        "walk-south.json",
+        "attack-south.json",
+        "idle-east.json",
+        "walk-east.json",
+        "attack-east.json",
+        "idle-north.json",
+        "walk-north.json",
+        "attack-north.json",
+        "idle-west.json",
+        "walk-west.json",
+        "attack-west.json"
+      ],
+      "required_clips": [
+        {
+          "id": "idle",
+          "direction": "south"
+        },
+        {
+          "id": "walk",
+          "direction": "south"
+        },
+        {
+          "id": "attack",
+          "direction": "south"
+        },
+        {
+          "id": "idle",
+          "direction": "east"
+        },
+        {
+          "id": "walk",
+          "direction": "east"
+        },
+        {
+          "id": "attack",
+          "direction": "east"
+        },
+        {
+          "id": "idle",
+          "direction": "north"
+        },
+        {
+          "id": "walk",
+          "direction": "north"
+        },
+        {
+          "id": "attack",
+          "direction": "north"
+        },
+        {
+          "id": "idle",
+          "direction": "west"
+        },
+        {
+          "id": "walk",
+          "direction": "west"
+        },
+        {
+          "id": "attack",
+          "direction": "west"
+        }
+      ]
+    }
+  ]
+}

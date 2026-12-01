@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "clip_id": "idle",
+  "direction": "west",
+  "image": "idle-west.png",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor_px": [
+    32,
+    44
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 220,
+      "sockets_px": {
+        "shoulder_main": [
+          30,
+          30
+        ],
+        "elbow_main": [
+          29,
+          35
+        ],
+        "hand_main": [
+          24,
+          33
+        ],
+        "shoulder_off": [
+          33,
+          30
+        ],
+        "elbow_off": [
+          34,
+          35
+        ],
+        "hand_off": [
+          29,
+          34
+        ],
+        "weapon_tip": [
+          5,
+          30
+        ],
+        "weapon_pommel": [
+          34,
+          34
+        ],
+        "guard": [
+          15,
+          32
+        ],
+        "handle_primary": [
+          24,
+          33
+        ],
+        "handle_secondary": [
+          29,
+          34
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 180,
+      "sockets_px": {
+        "shoulder_main": [
+          30,
+          30
+        ],
+        "elbow_main": [
+          29,
+          35
+        ],
+        "hand_main": [
+          24,
+          33
+        ],
+        "shoulder_off": [
+          33,
+          30
+        ],
+        "elbow_off": [
+          34,
+          35
+        ],
+        "hand_off": [
+          29,
+          34
+        ],
+        "weapon_tip": [
+          5,
+          30
+        ],
+        "weapon_pommel": [
+          34,
+          34
+        ],
+        "guard": [
+          15,
+          32
+        ],
+        "handle_primary": [
+          24,
+          33
+        ],
+        "handle_secondary": [
+          29,
+          34
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 220,
+      "sockets_px": {
+        "shoulder_main": [
+          30,
+          29
+        ],
+        "elbow_main": [
+          29,
+          34
+        ],
+        "hand_main": [
+          24,
+          32
+        ],
+        "shoulder_off": [
+          33,
+          29
+        ],
+        "elbow_off": [
+          34,
+          34
+        ],
+        "hand_off": [
+          29,
+          33
+        ],
+        "weapon_tip": [
+          5,
+          29
+        ],
+        "weapon_pommel": [
+          34,
+          33
+        ],
+        "guard": [
+          15,
+          31
+        ],
+        "handle_primary": [
+          24,
+          32
+        ],
+        "handle_secondary": [
+          29,
+          33
+        ]
+      }
+    },
+    {
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 200,
+      "sockets_px": {
+        "shoulder_main": [
+          30,
+          30
+        ],
+        "elbow_main": [
+          29,
+          35
+        ],
+        "hand_main": [
+          24,
+          33
+        ],
+        "shoulder_off": [
+          33,
+          30
+        ],
+        "elbow_off": [
+          34,
+          35
+        ],
+        "hand_off": [
+          29,
+          34
+        ],
+        "weapon_tip": [
+          5,
+          30
+        ],
+        "weapon_pommel": [
+          34,
+          34
+        ],
+        "guard": [
+          15,
+          32
+        ],
+        "handle_primary": [
+          24,
+          33
+        ],
+        "handle_secondary": [
+          29,
+          34
+        ]
+      }
+    }
+  ],
+  "weapon": "spear",
+  "grip_count": 2,
+  "layer_order_by_frame": [
+    [
+      "body-ink",
+      "cape",
+      "legs",
+      "off-upper",
+      "torso",
+      "head",
+      "neck",
+      "accessory",
+      "main-upper",
+      "off-forearm",
+      "main-forearm",
+      "weapon",
+      "off-hand",
+      "main-hand"
+    ],
+    [
+      "body-ink",
+      "cape",
+      "legs",
+      "off-upper",
+      "torso",
+      "head",
+      "neck",
+      "accessory",
+      "main-upper",
+      "off-forearm",
+      "main-forearm",
+      "weapon",
+      "off-hand",
+      "main-hand"
+    ],
+    [
+      "body-ink",
+      "cape",
+      "legs",
+      "off-upper",
+      "torso",
+      "head",
+      "neck",
+      "accessory",
+      "main-upper",
+      "off-forearm",
+      "main-forearm",
+      "weapon",
+      "off-hand",
+      "main-hand"
+    ],
+    [
+      "body-ink",
+      "cape",
+      "legs",
+      "off-upper",
+      "torso",
+      "head",
+      "neck",
+      "accessory",
+      "main-upper",
+      "off-forearm",
+      "main-forearm",
+      "weapon",
+      "off-hand",
+      "main-hand"
+    ]
+  ],
+  "layer_files": {
+    "body-ink": "idle-west.layer-body-ink.png",
+    "cape": "idle-west.layer-cape.png",
+    "legs": "idle-west.layer-legs.png",
+    "off-upper": "idle-west.layer-off-upper.png",
+    "torso": "idle-west.layer-torso.png",
+    "head": "idle-west.layer-head.png",
+    "neck": "idle-west.layer-neck.png",
+    "accessory": "idle-west.layer-accessory.png",
+    "main-upper": "idle-west.layer-main-upper.png",
+    "off-forearm": "idle-west.layer-off-forearm.png",
+    "main-forearm": "idle-west.layer-main-forearm.png",
+    "weapon": "idle-west.layer-weapon.png",
+    "off-hand": "idle-west.layer-off-hand.png",
+    "main-hand": "idle-west.layer-main-hand.png"
+  }
+}

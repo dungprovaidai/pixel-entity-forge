@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "clip_id": "interact",
+  "direction": "north",
+  "image": "crownless-knight-interact-north.png",
+  "frame_size": [
+    32,
+    32
+  ],
+  "anchor_px": [
+    16,
+    29
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 140,
+      "sockets_px": {
+        "hand_main": [
+          20,
+          20
+        ],
+        "hand_off": [
+          12,
+          19
+        ],
+        "head": [
+          16,
+          8
+        ],
+        "back": [
+          16,
+          16
+        ],
+        "effect_origin": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "rect": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          20,
+          22
+        ],
+        "hand_off": [
+          12,
+          20
+        ],
+        "head": [
+          16,
+          9
+        ],
+        "back": [
+          16,
+          17
+        ],
+        "effect_origin": [
+          20,
+          22
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 220,
+      "sockets_px": {
+        "hand_main": [
+          20,
+          22
+        ],
+        "hand_off": [
+          12,
+          20
+        ],
+        "head": [
+          16,
+          9
+        ],
+        "back": [
+          16,
+          17
+        ],
+        "effect_origin": [
+          20,
+          22
+        ]
+      }
+    },
+    {
+      "rect": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 140,
+      "sockets_px": {
+        "hand_main": [
+          20,
+          20
+        ],
+        "hand_off": [
+          12,
+          19
+        ],
+        "head": [
+          16,
+          8
+        ],
+        "back": [
+          16,
+          16
+        ],
+        "effect_origin": [
+          20,
+          20
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "crownless-knight-interact-north.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "crownless-knight-interact-north.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "crownless-knight-interact-north.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "crownless-knight-interact-north.layer-far-arm.png"
+    },
+    {
+      "id": "torso",
+      "file": "crownless-knight-interact-north.layer-torso.png"
+    },
+    {
+      "id": "head",
+      "file": "crownless-knight-interact-north.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "crownless-knight-interact-north.layer-neck.png"
+    },
+    {
+      "id": "weapon",
+      "file": "crownless-knight-interact-north.layer-weapon.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "crownless-knight-interact-north.layer-near-arm.png"
+    },
+    {
+      "id": "accessory",
+      "file": "crownless-knight-interact-north.layer-accessory.png"
+    }
+  ]
+}

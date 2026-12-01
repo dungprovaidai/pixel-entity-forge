@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "clip_id": "hurt",
+  "direction": "west",
+  "image": "scavenger-v2-hurt-west.png",
+  "frame_size": [
+    32,
+    32
+  ],
+  "anchor_px": [
+    16,
+    29
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 90,
+      "sockets_px": {
+        "hand_main": [
+          11,
+          19
+        ],
+        "hand_off": [
+          21,
+          20
+        ],
+        "head": [
+          16,
+          8
+        ],
+        "back": [
+          16,
+          16
+        ],
+        "effect_origin": [
+          11,
+          19
+        ]
+      }
+    },
+    {
+      "rect": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 110,
+      "sockets_px": {
+        "hand_main": [
+          11,
+          18
+        ],
+        "hand_off": [
+          21,
+          19
+        ],
+        "head": [
+          16,
+          7
+        ],
+        "back": [
+          16,
+          15
+        ],
+        "effect_origin": [
+          11,
+          18
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 170,
+      "sockets_px": {
+        "hand_main": [
+          10,
+          19
+        ],
+        "hand_off": [
+          20,
+          20
+        ],
+        "head": [
+          15,
+          8
+        ],
+        "back": [
+          15,
+          16
+        ],
+        "effect_origin": [
+          10,
+          19
+        ]
+      }
+    }
+  ]
+}

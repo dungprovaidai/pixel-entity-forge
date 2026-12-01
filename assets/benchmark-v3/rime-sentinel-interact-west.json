@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "clip_id": "interact",
+  "direction": "west",
+  "image": "rime-sentinel-interact-west.png",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor_px": [
+    32,
+    44
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 140,
+      "sockets_px": {
+        "hand_main": [
+          26,
+          35
+        ],
+        "weapon_tip": [
+          7,
+          35
+        ],
+        "weapon_pommel": [
+          35,
+          35
+        ],
+        "shoulder": [
+          29,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          25,
+          36
+        ],
+        "weapon_tip": [
+          6,
+          36
+        ],
+        "weapon_pommel": [
+          34,
+          36
+        ],
+        "shoulder": [
+          28,
+          31
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 220,
+      "sockets_px": {
+        "hand_main": [
+          25,
+          36
+        ],
+        "weapon_tip": [
+          6,
+          36
+        ],
+        "weapon_pommel": [
+          34,
+          36
+        ],
+        "shoulder": [
+          28,
+          31
+        ]
+      }
+    },
+    {
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 140,
+      "sockets_px": {
+        "hand_main": [
+          26,
+          35
+        ],
+        "weapon_tip": [
+          7,
+          35
+        ],
+        "weapon_pommel": [
+          35,
+          35
+        ],
+        "shoulder": [
+          29,
+          30
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "rime-sentinel-interact-west.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "rime-sentinel-interact-west.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "rime-sentinel-interact-west.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "rime-sentinel-interact-west.layer-far-arm.png"
+    },
+    {
+      "id": "back-weapon",
+      "file": "rime-sentinel-interact-west.layer-back-weapon.png"
+    },
+    {
+      "id": "torso",
+      "file": "rime-sentinel-interact-west.layer-torso.png"
+    },
+    {
+      "id": "profile",
+      "file": "rime-sentinel-interact-west.layer-profile.png"
+    },
+    {
+      "id": "head",
+      "file": "rime-sentinel-interact-west.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "rime-sentinel-interact-west.layer-neck.png"
+    },
+    {
+      "id": "accessory",
+      "file": "rime-sentinel-interact-west.layer-accessory.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "rime-sentinel-interact-west.layer-near-arm.png"
+    },
+    {
+      "id": "front-weapon",
+      "file": "rime-sentinel-interact-west.layer-front-weapon.png"
+    },
+    {
+      "id": "grip",
+      "file": "rime-sentinel-interact-west.layer-grip.png"
+    }
+  ]
+}

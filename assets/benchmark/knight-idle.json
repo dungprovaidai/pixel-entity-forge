@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "clip_id": "idle",
+  "direction": "south",
+  "image": "knight-idle.png",
+  "frame_size": [
+    32,
+    32
+  ],
+  "anchor_px": [
+    16,
+    29
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 240
+    },
+    {
+      "rect": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 240
+    },
+    {
+      "rect": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 180
+    },
+    {
+      "rect": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 240
+    }
+  ]
+}

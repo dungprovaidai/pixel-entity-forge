@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "clip_id": "run",
+  "direction": "south",
+  "image": "dune-raider-run-south.png",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor_px": [
+    32,
+    44
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 75,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          35
+        ],
+        "weapon_tip": [
+          49,
+          44
+        ],
+        "weapon_pommel": [
+          33,
+          31
+        ],
+        "shoulder": [
+          37,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 75,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          35
+        ],
+        "weapon_tip": [
+          49,
+          44
+        ],
+        "weapon_pommel": [
+          33,
+          31
+        ],
+        "shoulder": [
+          37,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 75,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          34
+        ],
+        "weapon_tip": [
+          49,
+          43
+        ],
+        "weapon_pommel": [
+          33,
+          30
+        ],
+        "shoulder": [
+          37,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 75,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          34
+        ],
+        "weapon_tip": [
+          49,
+          43
+        ],
+        "weapon_pommel": [
+          33,
+          30
+        ],
+        "shoulder": [
+          37,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        256,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 75,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          34
+        ],
+        "weapon_tip": [
+          49,
+          43
+        ],
+        "weapon_pommel": [
+          33,
+          30
+        ],
+        "shoulder": [
+          37,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        320,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 75,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          35
+        ],
+        "weapon_tip": [
+          49,
+          44
+        ],
+        "weapon_pommel": [
+          33,
+          31
+        ],
+        "shoulder": [
+          37,
+          29
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "dune-raider-run-south.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "dune-raider-run-south.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "dune-raider-run-south.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "dune-raider-run-south.layer-far-arm.png"
+    },
+    {
+      "id": "back-weapon",
+      "file": "dune-raider-run-south.layer-back-weapon.png"
+    },
+    {
+      "id": "torso",
+      "file": "dune-raider-run-south.layer-torso.png"
+    },
+    {
+      "id": "profile",
+      "file": "dune-raider-run-south.layer-profile.png"
+    },
+    {
+      "id": "head",
+      "file": "dune-raider-run-south.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "dune-raider-run-south.layer-neck.png"
+    },
+    {
+      "id": "accessory",
+      "file": "dune-raider-run-south.layer-accessory.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "dune-raider-run-south.layer-near-arm.png"
+    },
+    {
+      "id": "front-weapon",
+      "file": "dune-raider-run-south.layer-front-weapon.png"
+    },
+    {
+      "id": "grip",
+      "file": "dune-raider-run-south.layer-grip.png"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "preset": "scavenger-v2",
+  "overrides": {
+    "build": "light",
+    "cloth": "sand",
+    "accent": "red",
+    "cape": true,
+    "head_matrices": {
+      "south": [
+        "...JJJJJJ....",
+        "..JJHHHHJJ...",
+        ".JHHHHHHHHJ..",
+        "hJJJJJJJJJJh.",
+        "hHHHHHHHHHHh.",
+        "hHhSSSSSShHh.",
+        "hHhSKSSKShHh.",
+        ".hhDSSSSLhh..",
+        "..hDSSSLh....",
+        "...hDDDhh....",
+        "....hhhh....."
+      ],
+      "north": [
+        "...JJJJJJ....",
+        "..JJHHHHJJ...",
+        ".JHHHHHHHHJ..",
+        "hJJJJJJJJJJh.",
+        "hHHHHHHHHHHh.",
+        "hHhJJJJJJhHh.",
+        "hHHHHHHHHHHh.",
+        ".hhHHHHHHhh..",
+        "..hHHHhHh....",
+        "...hHHhhh....",
+        "....hhhh....."
+      ],
+      "east": [
+        "...JJJJJJ....",
+        "..JJHHHHJJ...",
+        ".JHHHHHHHHJ..",
+        "hJJJJJJJJJJh.",
+        "hHHHHHHHHHHh.",
+        "hHhHhSSSSSh..",
+        "hHhHhSSSKSL..",
+        ".hhHhDSSSSL..",
+        "..hHhDSSL....",
+        "...hhDDhh....",
+        "....hhhh....."
+      ]
+    },
+    "palette_override": {
+      "hair_dark": "#734638",
+      "hair": "#c78d53",
+      "hair_light": "#f0c88a"
+    },
+    "shape_profile": "raider"
+  },
+  "weapon": "axe",
+  "actions": [
+    "idle",
+    "walk",
+    "run",
+    "attack",
+    "interact",
+    "hurt"
+  ],
+  "directions": [
+    "south",
+    "north",
+    "east",
+    "west"
+  ],
+  "id": "dune-raider"
+}

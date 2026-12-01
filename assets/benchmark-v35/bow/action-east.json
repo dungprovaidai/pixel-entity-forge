@@ -1,0 +1,612 @@
+{
+  "schema_version": 1,
+  "clip_id": "shoot",
+  "direction": "east",
+  "image": "action-east.png",
+  "frame_size": [
+    80,
+    64
+  ],
+  "anchor_px": [
+    30,
+    47
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 180,
+      "sockets_px": {
+        "near_hand": [
+          33,
+          37
+        ],
+        "far_hand": [
+          39,
+          34
+        ],
+        "near_wrist": [
+          33,
+          36
+        ],
+        "far_wrist": [
+          38,
+          34
+        ],
+        "near_elbow": [
+          33,
+          35
+        ],
+        "far_elbow": [
+          35,
+          32
+        ],
+        "near_shoulder": [
+          30,
+          31
+        ],
+        "far_shoulder": [
+          32,
+          31
+        ],
+        "bow_top": [
+          33,
+          22
+        ],
+        "bow_bottom": [
+          33,
+          46
+        ],
+        "nock": [
+          33,
+          33
+        ],
+        "projectile_origin": [
+          34,
+          33
+        ]
+      }
+    },
+    {
+      "rect": [
+        80,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 120,
+      "sockets_px": {
+        "near_hand": [
+          34,
+          33
+        ],
+        "far_hand": [
+          41,
+          34
+        ],
+        "near_wrist": [
+          33,
+          33
+        ],
+        "far_wrist": [
+          40,
+          34
+        ],
+        "near_elbow": [
+          31,
+          34
+        ],
+        "far_elbow": [
+          36,
+          32
+        ],
+        "near_shoulder": [
+          30,
+          31
+        ],
+        "far_shoulder": [
+          32,
+          31
+        ],
+        "bow_top": [
+          33,
+          23
+        ],
+        "bow_bottom": [
+          33,
+          45
+        ],
+        "nock": [
+          34,
+          33
+        ],
+        "projectile_origin": [
+          36,
+          33
+        ]
+      }
+    },
+    {
+      "rect": [
+        160,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 120,
+      "sockets_px": {
+        "near_hand": [
+          35,
+          29
+        ],
+        "far_hand": [
+          43,
+          30
+        ],
+        "near_wrist": [
+          34,
+          30
+        ],
+        "far_wrist": [
+          42,
+          30
+        ],
+        "near_elbow": [
+          31,
+          33
+        ],
+        "far_elbow": [
+          38,
+          30
+        ],
+        "near_shoulder": [
+          30,
+          31
+        ],
+        "far_shoulder": [
+          32,
+          31
+        ],
+        "bow_top": [
+          35,
+          19
+        ],
+        "bow_bottom": [
+          35,
+          41
+        ],
+        "nock": [
+          35,
+          29
+        ],
+        "projectile_origin": [
+          38,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        240,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 145,
+      "sockets_px": {
+        "near_hand": [
+          33,
+          29
+        ],
+        "far_hand": [
+          43,
+          30
+        ],
+        "near_wrist": [
+          32,
+          29
+        ],
+        "far_wrist": [
+          42,
+          30
+        ],
+        "near_elbow": [
+          26,
+          32
+        ],
+        "far_elbow": [
+          37,
+          30
+        ],
+        "near_shoulder": [
+          29,
+          31
+        ],
+        "far_shoulder": [
+          31,
+          31
+        ],
+        "bow_top": [
+          35,
+          19
+        ],
+        "bow_bottom": [
+          35,
+          41
+        ],
+        "nock": [
+          33,
+          29
+        ],
+        "projectile_origin": [
+          38,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        320,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 220,
+      "sockets_px": {
+        "near_hand": [
+          31,
+          29
+        ],
+        "far_hand": [
+          44,
+          30
+        ],
+        "near_wrist": [
+          30,
+          29
+        ],
+        "far_wrist": [
+          43,
+          30
+        ],
+        "near_elbow": [
+          24,
+          30
+        ],
+        "far_elbow": [
+          37,
+          30
+        ],
+        "near_shoulder": [
+          29,
+          31
+        ],
+        "far_shoulder": [
+          31,
+          31
+        ],
+        "bow_top": [
+          35,
+          19
+        ],
+        "bow_bottom": [
+          35,
+          41
+        ],
+        "nock": [
+          31,
+          29
+        ],
+        "projectile_origin": [
+          39,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        400,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 60,
+      "sockets_px": {
+        "near_hand": [
+          27,
+          30
+        ],
+        "far_hand": [
+          44,
+          30
+        ],
+        "near_wrist": [
+          26,
+          30
+        ],
+        "far_wrist": [
+          43,
+          30
+        ],
+        "near_elbow": [
+          23,
+          32
+        ],
+        "far_elbow": [
+          37,
+          30
+        ],
+        "near_shoulder": [
+          29,
+          31
+        ],
+        "far_shoulder": [
+          31,
+          31
+        ],
+        "bow_top": [
+          38,
+          18
+        ],
+        "bow_bottom": [
+          38,
+          42
+        ],
+        "nock": [
+          38,
+          29
+        ],
+        "projectile_origin": [
+          39,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        480,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 85,
+      "sockets_px": {
+        "near_hand": [
+          27,
+          32
+        ],
+        "far_hand": [
+          43,
+          31
+        ],
+        "near_wrist": [
+          26,
+          33
+        ],
+        "far_wrist": [
+          42,
+          31
+        ],
+        "near_elbow": [
+          25,
+          35
+        ],
+        "far_elbow": [
+          37,
+          31
+        ],
+        "near_shoulder": [
+          30,
+          31
+        ],
+        "far_shoulder": [
+          32,
+          31
+        ],
+        "bow_top": [
+          37,
+          19
+        ],
+        "bow_bottom": [
+          37,
+          43
+        ],
+        "nock": [
+          37,
+          30
+        ],
+        "projectile_origin": [
+          38,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        560,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 140,
+      "sockets_px": {
+        "near_hand": [
+          30,
+          36
+        ],
+        "far_hand": [
+          41,
+          33
+        ],
+        "near_wrist": [
+          29,
+          36
+        ],
+        "far_wrist": [
+          40,
+          33
+        ],
+        "near_elbow": [
+          27,
+          35
+        ],
+        "far_elbow": [
+          36,
+          32
+        ],
+        "near_shoulder": [
+          30,
+          31
+        ],
+        "far_shoulder": [
+          32,
+          31
+        ],
+        "bow_top": [
+          35,
+          21
+        ],
+        "bow_bottom": [
+          35,
+          45
+        ],
+        "nock": [
+          35,
+          32
+        ],
+        "projectile_origin": [
+          36,
+          32
+        ]
+      }
+    },
+    {
+      "rect": [
+        640,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 180,
+      "sockets_px": {
+        "near_hand": [
+          33,
+          37
+        ],
+        "far_hand": [
+          39,
+          34
+        ],
+        "near_wrist": [
+          33,
+          36
+        ],
+        "far_wrist": [
+          38,
+          34
+        ],
+        "near_elbow": [
+          33,
+          35
+        ],
+        "far_elbow": [
+          35,
+          32
+        ],
+        "near_shoulder": [
+          30,
+          31
+        ],
+        "far_shoulder": [
+          32,
+          31
+        ],
+        "bow_top": [
+          33,
+          22
+        ],
+        "bow_bottom": [
+          33,
+          46
+        ],
+        "nock": [
+          33,
+          33
+        ],
+        "projectile_origin": [
+          34,
+          33
+        ]
+      }
+    }
+  ],
+  "phases": [
+    "ready",
+    "nock",
+    "raise",
+    "draw",
+    "aim",
+    "release",
+    "recoil",
+    "lower",
+    "ready"
+  ],
+  "events": [
+    {
+      "frame": 5,
+      "type": "projectile_release"
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "back",
+      "file": "layer-back.png"
+    },
+    {
+      "id": "legs",
+      "file": "layer-legs.png"
+    },
+    {
+      "id": "far_arm",
+      "file": "layer-far_arm.png"
+    },
+    {
+      "id": "torso",
+      "file": "layer-torso.png"
+    },
+    {
+      "id": "head",
+      "file": "layer-head.png"
+    },
+    {
+      "id": "near_arm",
+      "file": "layer-near_arm.png"
+    },
+    {
+      "id": "attachment",
+      "file": "layer-attachment.png"
+    },
+    {
+      "id": "equipment",
+      "file": "layer-equipment.png"
+    },
+    {
+      "id": "arrow",
+      "file": "layer-arrow.png"
+    },
+    {
+      "id": "far_hand",
+      "file": "layer-far_hand.png"
+    },
+    {
+      "id": "near_hand",
+      "file": "layer-near_hand.png"
+    }
+  ],
+  "optional_fx": "optional-fx.png"
+}

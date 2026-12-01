@@ -1,0 +1,150 @@
+{
+  "status": "PASS",
+  "counts": {
+    "assets": 9,
+    "sheets": 77,
+    "frames": 408
+  },
+  "errors": [],
+  "warnings": [
+    "ember-mimic/idle/profile: 3/6 unique frames (holds may be intentional)",
+    "ember-mimic/attack/profile: 6/8 unique frames (holds may be intentional)",
+    "mossback-scarab/walk/profile: 5/8 unique frames (holds may be intentional)",
+    "bonehound/idle/profile: 2/6 unique frames (holds may be intentional)",
+    "bonehound/run/profile: 7/8 unique frames (holds may be intentional)",
+    "scavenger-v2/walk/south: 7/8 unique frames (holds may be intentional)",
+    "scavenger-v2/run/south: 5/6 unique frames (holds may be intentional)",
+    "scavenger-v2/interact/south: 2/4 unique frames (holds may be intentional)",
+    "scavenger-v2/hurt/south: 2/3 unique frames (holds may be intentional)",
+    "scavenger-v2/walk/north: 7/8 unique frames (holds may be intentional)",
+    "scavenger-v2/run/north: 5/6 unique frames (holds may be intentional)",
+    "scavenger-v2/interact/north: 2/4 unique frames (holds may be intentional)",
+    "scavenger-v2/hurt/north: 2/3 unique frames (holds may be intentional)",
+    "scavenger-v2/walk/east: 7/8 unique frames (holds may be intentional)",
+    "scavenger-v2/run/east: 5/6 unique frames (holds may be intentional)",
+    "scavenger-v2/interact/east: 2/4 unique frames (holds may be intentional)",
+    "scavenger-v2/walk/west: 7/8 unique frames (holds may be intentional)",
+    "scavenger-v2/run/west: 5/6 unique frames (holds may be intentional)",
+    "scavenger-v2/interact/west: 2/4 unique frames (holds may be intentional)",
+    "crownless-knight/walk/south: 7/8 unique frames (holds may be intentional)",
+    "crownless-knight/run/south: 5/6 unique frames (holds may be intentional)",
+    "crownless-knight/interact/south: 2/4 unique frames (holds may be intentional)",
+    "crownless-knight/hurt/south: 2/3 unique frames (holds may be intentional)",
+    "crownless-knight/walk/north: 7/8 unique frames (holds may be intentional)",
+    "crownless-knight/run/north: 5/6 unique frames (holds may be intentional)",
+    "crownless-knight/interact/north: 2/4 unique frames (holds may be intentional)",
+    "crownless-knight/hurt/north: 2/3 unique frames (holds may be intentional)",
+    "crownless-knight/walk/east: 7/8 unique frames (holds may be intentional)",
+    "crownless-knight/run/east: 5/6 unique frames (holds may be intentional)",
+    "crownless-knight/interact/east: 2/4 unique frames (holds may be intentional)",
+    "crownless-knight/walk/west: 7/8 unique frames (holds may be intentional)",
+    "crownless-knight/run/west: 5/6 unique frames (holds may be intentional)",
+    "crownless-knight/interact/west: 2/4 unique frames (holds may be intentional)",
+    "dune-oracle/walk/south: 7/8 unique frames (holds may be intentional)",
+    "dune-oracle/run/south: 5/6 unique frames (holds may be intentional)",
+    "dune-oracle/interact/south: 2/4 unique frames (holds may be intentional)",
+    "dune-oracle/hurt/south: 2/3 unique frames (holds may be intentional)",
+    "dune-oracle/walk/north: 7/8 unique frames (holds may be intentional)",
+    "dune-oracle/run/north: 5/6 unique frames (holds may be intentional)",
+    "dune-oracle/interact/north: 2/4 unique frames (holds may be intentional)",
+    "dune-oracle/hurt/north: 2/3 unique frames (holds may be intentional)",
+    "dune-oracle/walk/east: 7/8 unique frames (holds may be intentional)",
+    "dune-oracle/run/east: 5/6 unique frames (holds may be intentional)",
+    "dune-oracle/interact/east: 2/4 unique frames (holds may be intentional)",
+    "dune-oracle/walk/west: 7/8 unique frames (holds may be intentional)",
+    "dune-oracle/run/west: 5/6 unique frames (holds may be intentional)",
+    "dune-oracle/interact/west: 2/4 unique frames (holds may be intentional)"
+  ],
+  "details": [
+    {
+      "id": "ember-mimic",
+      "visible_colors": 9,
+      "bounds_px": [
+        3,
+        10,
+        29,
+        29
+      ]
+    },
+    {
+      "id": "mossback-scarab",
+      "visible_colors": 11,
+      "bounds_px": [
+        1,
+        6,
+        29,
+        29
+      ]
+    },
+    {
+      "id": "bonehound",
+      "visible_colors": 8,
+      "bounds_px": [
+        3,
+        6,
+        46,
+        30
+      ]
+    },
+    {
+      "id": "broken-iron",
+      "visible_colors": 7,
+      "bounds_px": [
+        4,
+        9,
+        22,
+        28
+      ]
+    },
+    {
+      "id": "tempered-steel",
+      "visible_colors": 9,
+      "bounds_px": [
+        4,
+        2,
+        30,
+        31
+      ]
+    },
+    {
+      "id": "crownfall-relic",
+      "visible_colors": 11,
+      "bounds_px": [
+        4,
+        2,
+        31,
+        31
+      ]
+    },
+    {
+      "id": "scavenger-v2",
+      "visible_colors": 20,
+      "bounds_px": [
+        7,
+        2,
+        26,
+        30
+      ]
+    },
+    {
+      "id": "crownless-knight",
+      "visible_colors": 15,
+      "bounds_px": [
+        7,
+        2,
+        31,
+        30
+      ]
+    },
+    {
+      "id": "dune-oracle",
+      "visible_colors": 11,
+      "bounds_px": [
+        9,
+        2,
+        28,
+        30
+      ]
+    }
+  ]
+}

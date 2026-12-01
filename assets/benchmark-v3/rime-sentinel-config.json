@@ -1,0 +1,72 @@
+{
+  "preset": "crownless-knight",
+  "overrides": {
+    "build": "slim",
+    "accent": "teal",
+    "cape": false,
+    "head_matrices": {
+      "south": [
+        ".....E.......",
+        "....EEE......",
+        "...hEVEh.....",
+        "..hJJJJJh....",
+        ".hJJHHHJJh...",
+        "hJJHHHHHJJh..",
+        "hHKEEEEKHHh..",
+        "hHHKhhhKHHh..",
+        ".hHHhHhHHh...",
+        "..hHHHHHh....",
+        "...hhhhh....."
+      ],
+      "north": [
+        ".....E.......",
+        "....EEE......",
+        "...hEVEh.....",
+        "..hJJJJJh....",
+        ".hJJHHHJJh...",
+        "hJJHHHHHJJh..",
+        "hHHHJHHHHHh..",
+        "hHHHJHHHHHh..",
+        ".hHHHJHHHh...",
+        "..hHHHHHh....",
+        "...hhhhh....."
+      ],
+      "east": [
+        "....EE.......",
+        "...EVEE......",
+        "...hEEhh.....",
+        "..hJJJJJh....",
+        ".hJJHHHJJh...",
+        "hJJHHHHHJJh..",
+        "hHHHHhKEESh..",
+        "hHHHHhKhhhH..",
+        ".hHHHhHHHh...",
+        "..hHHHHHh....",
+        "...hhhhh....."
+      ]
+    },
+    "skin": "bone",
+    "palette_override": {
+      "teal_dark": "#285663",
+      "teal": "#397e96",
+      "teal_light": "#ace7ee"
+    },
+    "shape_profile": "sentinel"
+  },
+  "weapon": "spear",
+  "actions": [
+    "idle",
+    "walk",
+    "run",
+    "attack",
+    "interact",
+    "hurt"
+  ],
+  "directions": [
+    "south",
+    "north",
+    "east",
+    "west"
+  ],
+  "id": "rime-sentinel"
+}

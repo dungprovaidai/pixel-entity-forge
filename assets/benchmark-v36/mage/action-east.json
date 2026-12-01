@@ -1,0 +1,664 @@
+{
+  "schema_version": 1,
+  "clip_id": "cast",
+  "direction": "east",
+  "image": "action-east.png",
+  "frame_size": [
+    80,
+    64
+  ],
+  "anchor_px": [
+    30,
+    47
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 180,
+      "sockets_px": {
+        "near_hand": [
+          38,
+          33
+        ],
+        "far_hand": [
+          24,
+          36
+        ],
+        "near_wrist": [
+          37,
+          33
+        ],
+        "far_wrist": [
+          24,
+          35
+        ],
+        "near_elbow": [
+          34,
+          35
+        ],
+        "far_elbow": [
+          25,
+          34
+        ],
+        "near_shoulder": [
+          30,
+          31
+        ],
+        "far_shoulder": [
+          27,
+          31
+        ],
+        "staff_grip": [
+          38,
+          33
+        ],
+        "staff_butt": [
+          38,
+          44
+        ],
+        "staff_gem": [
+          38,
+          16
+        ],
+        "staff_tip": [
+          38,
+          11
+        ],
+        "spell_origin": [
+          38,
+          10
+        ]
+      }
+    },
+    {
+      "rect": [
+        80,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 125,
+      "sockets_px": {
+        "near_hand": [
+          38,
+          30
+        ],
+        "far_hand": [
+          27,
+          36
+        ],
+        "near_wrist": [
+          37,
+          31
+        ],
+        "far_wrist": [
+          26,
+          36
+        ],
+        "near_elbow": [
+          33,
+          33
+        ],
+        "far_elbow": [
+          25,
+          35
+        ],
+        "near_shoulder": [
+          29,
+          31
+        ],
+        "far_shoulder": [
+          26,
+          31
+        ],
+        "staff_grip": [
+          38,
+          30
+        ],
+        "staff_butt": [
+          41,
+          41
+        ],
+        "staff_gem": [
+          34,
+          14
+        ],
+        "staff_tip": [
+          32,
+          9
+        ],
+        "spell_origin": [
+          32,
+          8
+        ]
+      }
+    },
+    {
+      "rect": [
+        160,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 200,
+      "sockets_px": {
+        "near_hand": [
+          38,
+          27
+        ],
+        "far_hand": [
+          27,
+          37
+        ],
+        "near_wrist": [
+          37,
+          27
+        ],
+        "far_wrist": [
+          26,
+          36
+        ],
+        "near_elbow": [
+          32,
+          28
+        ],
+        "far_elbow": [
+          25,
+          34
+        ],
+        "near_shoulder": [
+          28,
+          30
+        ],
+        "far_shoulder": [
+          25,
+          30
+        ],
+        "staff_grip": [
+          38,
+          27
+        ],
+        "staff_butt": [
+          37,
+          38
+        ],
+        "staff_gem": [
+          39,
+          10
+        ],
+        "staff_tip": [
+          40,
+          5
+        ],
+        "spell_origin": [
+          40,
+          4
+        ]
+      }
+    },
+    {
+      "rect": [
+        240,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 95,
+      "sockets_px": {
+        "near_hand": [
+          41,
+          31
+        ],
+        "far_hand": [
+          26,
+          36
+        ],
+        "near_wrist": [
+          40,
+          31
+        ],
+        "far_wrist": [
+          26,
+          35
+        ],
+        "near_elbow": [
+          35,
+          32
+        ],
+        "far_elbow": [
+          25,
+          34
+        ],
+        "near_shoulder": [
+          30,
+          30
+        ],
+        "far_shoulder": [
+          27,
+          30
+        ],
+        "staff_grip": [
+          41,
+          31
+        ],
+        "staff_butt": [
+          32,
+          37
+        ],
+        "staff_gem": [
+          55,
+          21
+        ],
+        "staff_tip": [
+          59,
+          18
+        ],
+        "spell_origin": [
+          60,
+          18
+        ]
+      }
+    },
+    {
+      "rect": [
+        320,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 70,
+      "sockets_px": {
+        "near_hand": [
+          43,
+          34
+        ],
+        "far_hand": [
+          27,
+          36
+        ],
+        "near_wrist": [
+          42,
+          34
+        ],
+        "far_wrist": [
+          27,
+          35
+        ],
+        "near_elbow": [
+          37,
+          33
+        ],
+        "far_elbow": [
+          27,
+          34
+        ],
+        "near_shoulder": [
+          32,
+          31
+        ],
+        "far_shoulder": [
+          29,
+          31
+        ],
+        "staff_grip": [
+          43,
+          34
+        ],
+        "staff_butt": [
+          32,
+          34
+        ],
+        "staff_gem": [
+          60,
+          34
+        ],
+        "staff_tip": [
+          65,
+          34
+        ],
+        "spell_origin": [
+          66,
+          34
+        ]
+      }
+    },
+    {
+      "rect": [
+        400,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 110,
+      "sockets_px": {
+        "near_hand": [
+          42,
+          38
+        ],
+        "far_hand": [
+          27,
+          37
+        ],
+        "near_wrist": [
+          41,
+          37
+        ],
+        "far_wrist": [
+          27,
+          36
+        ],
+        "near_elbow": [
+          37,
+          35
+        ],
+        "far_elbow": [
+          28,
+          35
+        ],
+        "near_shoulder": [
+          33,
+          32
+        ],
+        "far_shoulder": [
+          30,
+          32
+        ],
+        "staff_grip": [
+          42,
+          38
+        ],
+        "staff_butt": [
+          31,
+          36
+        ],
+        "staff_gem": [
+          59,
+          42
+        ],
+        "staff_tip": [
+          64,
+          43
+        ],
+        "spell_origin": [
+          64,
+          43
+        ]
+      }
+    },
+    {
+      "rect": [
+        480,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 150,
+      "sockets_px": {
+        "near_hand": [
+          39,
+          35
+        ],
+        "far_hand": [
+          25,
+          37
+        ],
+        "near_wrist": [
+          38,
+          35
+        ],
+        "far_wrist": [
+          25,
+          36
+        ],
+        "near_elbow": [
+          35,
+          35
+        ],
+        "far_elbow": [
+          26,
+          35
+        ],
+        "near_shoulder": [
+          31,
+          32
+        ],
+        "far_shoulder": [
+          28,
+          32
+        ],
+        "staff_grip": [
+          39,
+          35
+        ],
+        "staff_butt": [
+          29,
+          40
+        ],
+        "staff_gem": [
+          54,
+          27
+        ],
+        "staff_tip": [
+          58,
+          24
+        ],
+        "spell_origin": [
+          59,
+          23
+        ]
+      }
+    },
+    {
+      "rect": [
+        560,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "near_hand": [
+          38,
+          34
+        ],
+        "far_hand": [
+          24,
+          36
+        ],
+        "near_wrist": [
+          37,
+          34
+        ],
+        "far_wrist": [
+          24,
+          35
+        ],
+        "near_elbow": [
+          34,
+          35
+        ],
+        "far_elbow": [
+          25,
+          34
+        ],
+        "near_shoulder": [
+          30,
+          31
+        ],
+        "far_shoulder": [
+          27,
+          31
+        ],
+        "staff_grip": [
+          38,
+          34
+        ],
+        "staff_butt": [
+          34,
+          44
+        ],
+        "staff_gem": [
+          44,
+          18
+        ],
+        "staff_tip": [
+          46,
+          13
+        ],
+        "spell_origin": [
+          46,
+          12
+        ]
+      }
+    },
+    {
+      "rect": [
+        640,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 180,
+      "sockets_px": {
+        "near_hand": [
+          38,
+          33
+        ],
+        "far_hand": [
+          24,
+          36
+        ],
+        "near_wrist": [
+          37,
+          33
+        ],
+        "far_wrist": [
+          24,
+          35
+        ],
+        "near_elbow": [
+          34,
+          35
+        ],
+        "far_elbow": [
+          25,
+          34
+        ],
+        "near_shoulder": [
+          30,
+          31
+        ],
+        "far_shoulder": [
+          27,
+          31
+        ],
+        "staff_grip": [
+          38,
+          33
+        ],
+        "staff_butt": [
+          38,
+          44
+        ],
+        "staff_gem": [
+          38,
+          16
+        ],
+        "staff_tip": [
+          38,
+          11
+        ],
+        "spell_origin": [
+          38,
+          10
+        ]
+      }
+    }
+  ],
+  "phases": [
+    "ready",
+    "gather",
+    "charge",
+    "aim",
+    "cast",
+    "follow",
+    "settle",
+    "recover",
+    "ready"
+  ],
+  "events": [
+    {
+      "frame": 4,
+      "type": "spell_release"
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "back",
+      "file": "layer-back.png"
+    },
+    {
+      "id": "legs",
+      "file": "layer-legs.png"
+    },
+    {
+      "id": "far_arm",
+      "file": "layer-far_arm.png"
+    },
+    {
+      "id": "torso",
+      "file": "layer-torso.png"
+    },
+    {
+      "id": "head",
+      "file": "layer-head.png"
+    },
+    {
+      "id": "near_arm",
+      "file": "layer-near_arm.png"
+    },
+    {
+      "id": "far_hand",
+      "file": "layer-far_hand.png"
+    },
+    {
+      "id": "attachment",
+      "file": "layer-attachment.png"
+    },
+    {
+      "id": "equipment",
+      "file": "layer-equipment.png"
+    },
+    {
+      "id": "near_hand",
+      "file": "layer-near_hand.png"
+    },
+    {
+      "id": "arrow",
+      "file": "layer-arrow.png"
+    }
+  ],
+  "optional_fx": "optional-fx.png",
+  "emission_contract": {
+    "mode": "staff_focus",
+    "event": "spell_release",
+    "origin_socket": "spell_origin",
+    "direction_from": [
+      "staff_grip",
+      "staff_tip"
+    ],
+    "runtime_projectile": true,
+    "preview_fx_only": true,
+    "projectile_sprite": "spell-projectile.png",
+    "projectile_anchor_px": [
+      5,
+      4
+    ]
+  }
+}

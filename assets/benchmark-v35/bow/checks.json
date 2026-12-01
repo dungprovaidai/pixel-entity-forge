@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "scope": "local mechanical heuristics; not visual or gameplay approval",
+  "frames": [
+    {
+      "phase": "ready",
+      "grip_contact": true,
+      "padding": 16
+    },
+    {
+      "phase": "nock",
+      "grip_contact": true,
+      "padding": 16
+    },
+    {
+      "phase": "raise",
+      "grip_contact": true,
+      "padding": 16
+    },
+    {
+      "phase": "draw",
+      "grip_contact": true,
+      "padding": 16
+    },
+    {
+      "phase": "aim",
+      "grip_contact": true,
+      "padding": 16
+    },
+    {
+      "phase": "release",
+      "grip_contact": true,
+      "padding": 16
+    },
+    {
+      "phase": "recoil",
+      "grip_contact": true,
+      "padding": 16
+    },
+    {
+      "phase": "lower",
+      "grip_contact": true,
+      "padding": 16
+    },
+    {
+      "phase": "ready",
+      "grip_contact": true,
+      "padding": 16
+    }
+  ]
+}

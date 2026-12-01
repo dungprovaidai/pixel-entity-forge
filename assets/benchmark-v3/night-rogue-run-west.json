@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "clip_id": "run",
+  "direction": "west",
+  "image": "night-rogue-run-west.png",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor_px": [
+    32,
+    44
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 75,
+      "sockets_px": {
+        "hand_main": [
+          26,
+          35
+        ],
+        "weapon_tip": [
+          19,
+          30
+        ],
+        "weapon_pommel": [
+          28,
+          37
+        ],
+        "shoulder": [
+          29,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 75,
+      "sockets_px": {
+        "hand_main": [
+          26,
+          35
+        ],
+        "weapon_tip": [
+          19,
+          30
+        ],
+        "weapon_pommel": [
+          28,
+          37
+        ],
+        "shoulder": [
+          29,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 75,
+      "sockets_px": {
+        "hand_main": [
+          26,
+          34
+        ],
+        "weapon_tip": [
+          19,
+          29
+        ],
+        "weapon_pommel": [
+          28,
+          36
+        ],
+        "shoulder": [
+          29,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 75,
+      "sockets_px": {
+        "hand_main": [
+          26,
+          34
+        ],
+        "weapon_tip": [
+          19,
+          29
+        ],
+        "weapon_pommel": [
+          28,
+          36
+        ],
+        "shoulder": [
+          29,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        256,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 75,
+      "sockets_px": {
+        "hand_main": [
+          26,
+          34
+        ],
+        "weapon_tip": [
+          19,
+          29
+        ],
+        "weapon_pommel": [
+          28,
+          36
+        ],
+        "shoulder": [
+          29,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        320,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 75,
+      "sockets_px": {
+        "hand_main": [
+          26,
+          35
+        ],
+        "weapon_tip": [
+          19,
+          30
+        ],
+        "weapon_pommel": [
+          28,
+          37
+        ],
+        "shoulder": [
+          29,
+          29
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "night-rogue-run-west.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "night-rogue-run-west.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "night-rogue-run-west.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "night-rogue-run-west.layer-far-arm.png"
+    },
+    {
+      "id": "back-weapon",
+      "file": "night-rogue-run-west.layer-back-weapon.png"
+    },
+    {
+      "id": "torso",
+      "file": "night-rogue-run-west.layer-torso.png"
+    },
+    {
+      "id": "profile",
+      "file": "night-rogue-run-west.layer-profile.png"
+    },
+    {
+      "id": "head",
+      "file": "night-rogue-run-west.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "night-rogue-run-west.layer-neck.png"
+    },
+    {
+      "id": "accessory",
+      "file": "night-rogue-run-west.layer-accessory.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "night-rogue-run-west.layer-near-arm.png"
+    },
+    {
+      "id": "front-weapon",
+      "file": "night-rogue-run-west.layer-front-weapon.png"
+    },
+    {
+      "id": "grip",
+      "file": "night-rogue-run-west.layer-grip.png"
+    }
+  ]
+}

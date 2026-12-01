@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "alpha_policy": "binary",
+  "palette": [
+    "#24212b",
+    "#353747",
+    "#424858",
+    "#667b8b",
+    "#9fbbc3",
+    "#d5e4df",
+    "#f5f4de",
+    "#422e3e",
+    "#78404e",
+    "#ac5a54",
+    "#49313a",
+    "#80534a",
+    "#b07b59",
+    "#9a603e",
+    "#e0b56c",
+    "#f5dd96",
+    "#83d2c3",
+    "#44353a",
+    "#88624d",
+    "#bd9069",
+    "#dcb18a",
+    "#3c353e",
+    "#6e5046",
+    "#a17959"
+  ],
+  "assets": [
+    {
+      "id": "sword-handcraft",
+      "kind": "character",
+      "file": "entity.png",
+      "size": [
+        80,
+        72
+      ],
+      "anchor_px": [
+        36,
+        48
+      ],
+      "source": "poses.json",
+      "clips": [
+        "attack-east.json"
+      ],
+      "required_clips": [
+        {
+          "id": "attack",
+          "direction": "east"
+        }
+      ]
+    }
+  ]
+}

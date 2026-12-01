@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "counts": {
+    "assets": 2,
+    "sheets": 1,
+    "frames": 9
+  },
+  "errors": [],
+  "warnings": [
+    "mage-study/cast/east: 8/9 unique frames (holds may be intentional)"
+  ],
+  "details": [
+    {
+      "id": "mage-study",
+      "visible_colors": 15,
+      "bounds_px": [
+        18,
+        12,
+        39,
+        48
+      ]
+    },
+    {
+      "id": "mage-equipment",
+      "visible_colors": 7,
+      "bounds_px": [
+        15,
+        3,
+        24,
+        37
+      ]
+    }
+  ]
+}

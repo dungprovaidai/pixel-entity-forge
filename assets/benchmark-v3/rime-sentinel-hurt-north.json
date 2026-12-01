@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "clip_id": "hurt",
+  "direction": "north",
+  "image": "rime-sentinel-hurt-north.png",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor_px": [
+    32,
+    44
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 90,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          31
+        ],
+        "weapon_tip": [
+          38,
+          12
+        ],
+        "weapon_pommel": [
+          38,
+          40
+        ],
+        "shoulder": [
+          36,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 110,
+      "sockets_px": {
+        "hand_main": [
+          36,
+          28
+        ],
+        "weapon_tip": [
+          36,
+          9
+        ],
+        "weapon_pommel": [
+          36,
+          37
+        ],
+        "shoulder": [
+          36,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 170,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          31
+        ],
+        "weapon_tip": [
+          38,
+          12
+        ],
+        "weapon_pommel": [
+          38,
+          40
+        ],
+        "shoulder": [
+          36,
+          30
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "rime-sentinel-hurt-north.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "rime-sentinel-hurt-north.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "rime-sentinel-hurt-north.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "rime-sentinel-hurt-north.layer-far-arm.png"
+    },
+    {
+      "id": "back-weapon",
+      "file": "rime-sentinel-hurt-north.layer-back-weapon.png"
+    },
+    {
+      "id": "torso",
+      "file": "rime-sentinel-hurt-north.layer-torso.png"
+    },
+    {
+      "id": "profile",
+      "file": "rime-sentinel-hurt-north.layer-profile.png"
+    },
+    {
+      "id": "head",
+      "file": "rime-sentinel-hurt-north.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "rime-sentinel-hurt-north.layer-neck.png"
+    },
+    {
+      "id": "accessory",
+      "file": "rime-sentinel-hurt-north.layer-accessory.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "rime-sentinel-hurt-north.layer-near-arm.png"
+    },
+    {
+      "id": "front-weapon",
+      "file": "rime-sentinel-hurt-north.layer-front-weapon.png"
+    },
+    {
+      "id": "grip",
+      "file": "rime-sentinel-hurt-north.layer-grip.png"
+    }
+  ]
+}

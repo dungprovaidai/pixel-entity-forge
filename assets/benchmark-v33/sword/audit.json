@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "counts": {
+    "assets": 1,
+    "sheets": 1,
+    "frames": 10
+  },
+  "errors": [],
+  "warnings": [
+    "sword-handcraft/attack/east: 9/10 unique frames (holds may be intentional)"
+  ],
+  "details": [
+    {
+      "id": "sword-handcraft",
+      "visible_colors": 20,
+      "bounds_px": [
+        27,
+        21,
+        59,
+        49
+      ]
+    }
+  ]
+}

@@ -1,0 +1,613 @@
+{
+  "asset": "crownless-knight",
+  "static": {
+    "size": [
+      32,
+      32
+    ],
+    "bounds_px": [
+      7,
+      2,
+      31,
+      30
+    ],
+    "visible_pixels": 435,
+    "colors": [
+      {
+        "hex": "#191722",
+        "pixels": 95
+      },
+      {
+        "hex": "#434c60",
+        "pixels": 80
+      },
+      {
+        "hex": "#78899b",
+        "pixels": 64
+      },
+      {
+        "hex": "#bdcdd5",
+        "pixels": 38
+      },
+      {
+        "hex": "#24535a",
+        "pixels": 27
+      },
+      {
+        "hex": "#d9aa58",
+        "pixels": 25
+      },
+      {
+        "hex": "#302c3c",
+        "pixels": 24
+      },
+      {
+        "hex": "#503638",
+        "pixels": 24
+      },
+      {
+        "hex": "#93613b",
+        "pixels": 18
+      },
+      {
+        "hex": "#494554",
+        "pixels": 10
+      },
+      {
+        "hex": "#c1c5b2",
+        "pixels": 8
+      },
+      {
+        "hex": "#8d8c8b",
+        "pixels": 6
+      },
+      {
+        "hex": "#42928c",
+        "pixels": 6
+      },
+      {
+        "hex": "#99d6bf",
+        "pixels": 5
+      },
+      {
+        "hex": "#c38a55",
+        "pixels": 5
+      }
+    ],
+    "binary_alpha": true
+  },
+  "visual_verdict": "NOT REVIEWED",
+  "engine_verdict": "NOT VERIFIED",
+  "clips": [
+    {
+      "action": "attack",
+      "direction": "east",
+      "filmstrip": "attack-east-filmstrip.png",
+      "unique_frames": 6,
+      "frames": [
+        {
+          "size": [
+            32,
+            32
+          ],
+          "bounds_px": [
+            7,
+            2,
+            26,
+            30
+          ],
+          "visible_pixels": 384,
+          "colors": [
+            {
+              "hex": "#191722",
+              "pixels": 80
+            },
+            {
+              "hex": "#434c60",
+              "pixels": 73
+            },
+            {
+              "hex": "#78899b",
+              "pixels": 57
+            },
+            {
+              "hex": "#bdcdd5",
+              "pixels": 34
+            },
+            {
+              "hex": "#24535a",
+              "pixels": 30
+            },
+            {
+              "hex": "#d9aa58",
+              "pixels": 25
+            },
+            {
+              "hex": "#503638",
+              "pixels": 20
+            },
+            {
+              "hex": "#302c3c",
+              "pixels": 18
+            },
+            {
+              "hex": "#93613b",
+              "pixels": 12
+            },
+            {
+              "hex": "#8d8c8b",
+              "pixels": 8
+            },
+            {
+              "hex": "#494554",
+              "pixels": 7
+            },
+            {
+              "hex": "#99d6bf",
+              "pixels": 5
+            },
+            {
+              "hex": "#c1c5b2",
+              "pixels": 5
+            },
+            {
+              "hex": "#84553f",
+              "pixels": 5
+            },
+            {
+              "hex": "#42928c",
+              "pixels": 3
+            },
+            {
+              "hex": "#f0e8cf",
+              "pixels": 1
+            },
+            {
+              "hex": "#c38a55",
+              "pixels": 1
+            }
+          ],
+          "binary_alpha": true,
+          "duration_ms": 110,
+          "rgba_sha256": "26b87cfb68e97c9515456f52dabe303d521db85933d2eff94d7353c647a9c39d",
+          "pixels_changed_from_previous": null
+        },
+        {
+          "size": [
+            32,
+            32
+          ],
+          "bounds_px": [
+            6,
+            2,
+            25,
+            30
+          ],
+          "visible_pixels": 384,
+          "colors": [
+            {
+              "hex": "#191722",
+              "pixels": 80
+            },
+            {
+              "hex": "#434c60",
+              "pixels": 64
+            },
+            {
+              "hex": "#78899b",
+              "pixels": 55
+            },
+            {
+              "hex": "#bdcdd5",
+              "pixels": 38
+            },
+            {
+              "hex": "#24535a",
+              "pixels": 32
+            },
+            {
+              "hex": "#d9aa58",
+              "pixels": 26
+            },
+            {
+              "hex": "#503638",
+              "pixels": 21
+            },
+            {
+              "hex": "#302c3c",
+              "pixels": 19
+            },
+            {
+              "hex": "#93613b",
+              "pixels": 14
+            },
+            {
+              "hex": "#8d8c8b",
+              "pixels": 7
+            },
+            {
+              "hex": "#494554",
+              "pixels": 7
+            },
+            {
+              "hex": "#99d6bf",
+              "pixels": 5
+            },
+            {
+              "hex": "#c1c5b2",
+              "pixels": 5
+            },
+            {
+              "hex": "#84553f",
+              "pixels": 5
+            },
+            {
+              "hex": "#42928c",
+              "pixels": 4
+            },
+            {
+              "hex": "#f0e8cf",
+              "pixels": 1
+            },
+            {
+              "hex": "#c38a55",
+              "pixels": 1
+            }
+          ],
+          "binary_alpha": true,
+          "duration_ms": 90,
+          "rgba_sha256": "0ccfcc234858d2762ae85123ae02c03c53c1bf918136a6af36f262b5d7e58c3d",
+          "pixels_changed_from_previous": 229
+        },
+        {
+          "size": [
+            32,
+            32
+          ],
+          "bounds_px": [
+            6,
+            1,
+            28,
+            30
+          ],
+          "visible_pixels": 411,
+          "colors": [
+            {
+              "hex": "#191722",
+              "pixels": 89
+            },
+            {
+              "hex": "#434c60",
+              "pixels": 70
+            },
+            {
+              "hex": "#78899b",
+              "pixels": 58
+            },
+            {
+              "hex": "#bdcdd5",
+              "pixels": 39
+            },
+            {
+              "hex": "#24535a",
+              "pixels": 30
+            },
+            {
+              "hex": "#d9aa58",
+              "pixels": 25
+            },
+            {
+              "hex": "#302c3c",
+              "pixels": 23
+            },
+            {
+              "hex": "#503638",
+              "pixels": 20
+            },
+            {
+              "hex": "#93613b",
+              "pixels": 16
+            },
+            {
+              "hex": "#494554",
+              "pixels": 12
+            },
+            {
+              "hex": "#8d8c8b",
+              "pixels": 8
+            },
+            {
+              "hex": "#99d6bf",
+              "pixels": 6
+            },
+            {
+              "hex": "#c1c5b2",
+              "pixels": 5
+            },
+            {
+              "hex": "#84553f",
+              "pixels": 5
+            },
+            {
+              "hex": "#42928c",
+              "pixels": 3
+            },
+            {
+              "hex": "#f0e8cf",
+              "pixels": 1
+            },
+            {
+              "hex": "#c38a55",
+              "pixels": 1
+            }
+          ],
+          "binary_alpha": true,
+          "duration_ms": 75,
+          "rgba_sha256": "26fa542429299d9dee4b199bb0ad4eb864980980a0dc071a9ce72fde4ae232fc",
+          "pixels_changed_from_previous": 231
+        },
+        {
+          "size": [
+            32,
+            32
+          ],
+          "bounds_px": [
+            8,
+            1,
+            31,
+            30
+          ],
+          "visible_pixels": 430,
+          "colors": [
+            {
+              "hex": "#191722",
+              "pixels": 95
+            },
+            {
+              "hex": "#434c60",
+              "pixels": 69
+            },
+            {
+              "hex": "#78899b",
+              "pixels": 62
+            },
+            {
+              "hex": "#bdcdd5",
+              "pixels": 41
+            },
+            {
+              "hex": "#d9aa58",
+              "pixels": 26
+            },
+            {
+              "hex": "#24535a",
+              "pixels": 26
+            },
+            {
+              "hex": "#302c3c",
+              "pixels": 26
+            },
+            {
+              "hex": "#503638",
+              "pixels": 25
+            },
+            {
+              "hex": "#494554",
+              "pixels": 16
+            },
+            {
+              "hex": "#93613b",
+              "pixels": 14
+            },
+            {
+              "hex": "#8d8c8b",
+              "pixels": 8
+            },
+            {
+              "hex": "#84553f",
+              "pixels": 6
+            },
+            {
+              "hex": "#c1c5b2",
+              "pixels": 5
+            },
+            {
+              "hex": "#42928c",
+              "pixels": 5
+            },
+            {
+              "hex": "#99d6bf",
+              "pixels": 4
+            },
+            {
+              "hex": "#f0e8cf",
+              "pixels": 1
+            },
+            {
+              "hex": "#c38a55",
+              "pixels": 1
+            }
+          ],
+          "binary_alpha": true,
+          "duration_ms": 55,
+          "rgba_sha256": "3598ab8549e6c62fd8a43377d60914810810db2da47a4ba113a6351c89deebc7",
+          "pixels_changed_from_previous": 414
+        },
+        {
+          "size": [
+            32,
+            32
+          ],
+          "bounds_px": [
+            8,
+            2,
+            30,
+            30
+          ],
+          "visible_pixels": 405,
+          "colors": [
+            {
+              "hex": "#191722",
+              "pixels": 88
+            },
+            {
+              "hex": "#434c60",
+              "pixels": 73
+            },
+            {
+              "hex": "#78899b",
+              "pixels": 61
+            },
+            {
+              "hex": "#bdcdd5",
+              "pixels": 40
+            },
+            {
+              "hex": "#302c3c",
+              "pixels": 27
+            },
+            {
+              "hex": "#d9aa58",
+              "pixels": 25
+            },
+            {
+              "hex": "#503638",
+              "pixels": 24
+            },
+            {
+              "hex": "#24535a",
+              "pixels": 16
+            },
+            {
+              "hex": "#93613b",
+              "pixels": 12
+            },
+            {
+              "hex": "#494554",
+              "pixels": 9
+            },
+            {
+              "hex": "#8d8c8b",
+              "pixels": 8
+            },
+            {
+              "hex": "#84553f",
+              "pixels": 6
+            },
+            {
+              "hex": "#c1c5b2",
+              "pixels": 5
+            },
+            {
+              "hex": "#42928c",
+              "pixels": 5
+            },
+            {
+              "hex": "#99d6bf",
+              "pixels": 4
+            },
+            {
+              "hex": "#f0e8cf",
+              "pixels": 1
+            },
+            {
+              "hex": "#c38a55",
+              "pixels": 1
+            }
+          ],
+          "binary_alpha": true,
+          "duration_ms": 100,
+          "rgba_sha256": "ffc2df2b89a4b7e87e95b7c38cb6246414c9fb2aeb9a6723c459e5533d743a2d",
+          "pixels_changed_from_previous": 280
+        },
+        {
+          "size": [
+            32,
+            32
+          ],
+          "bounds_px": [
+            7,
+            2,
+            26,
+            30
+          ],
+          "visible_pixels": 393,
+          "colors": [
+            {
+              "hex": "#191722",
+              "pixels": 81
+            },
+            {
+              "hex": "#434c60",
+              "pixels": 75
+            },
+            {
+              "hex": "#78899b",
+              "pixels": 62
+            },
+            {
+              "hex": "#bdcdd5",
+              "pixels": 42
+            },
+            {
+              "hex": "#d9aa58",
+              "pixels": 26
+            },
+            {
+              "hex": "#302c3c",
+              "pixels": 21
+            },
+            {
+              "hex": "#503638",
+              "pixels": 19
+            },
+            {
+              "hex": "#24535a",
+              "pixels": 18
+            },
+            {
+              "hex": "#93613b",
+              "pixels": 13
+            },
+            {
+              "hex": "#8d8c8b",
+              "pixels": 8
+            },
+            {
+              "hex": "#494554",
+              "pixels": 7
+            },
+            {
+              "hex": "#99d6bf",
+              "pixels": 6
+            },
+            {
+              "hex": "#c1c5b2",
+              "pixels": 5
+            },
+            {
+              "hex": "#84553f",
+              "pixels": 5
+            },
+            {
+              "hex": "#42928c",
+              "pixels": 3
+            },
+            {
+              "hex": "#f0e8cf",
+              "pixels": 1
+            },
+            {
+              "hex": "#c38a55",
+              "pixels": 1
+            }
+          ],
+          "binary_alpha": true,
+          "duration_ms": 160,
+          "rgba_sha256": "ed90aba65fe24fb1e287b71a878cf5729fc4ad57ad39fae9e1c388510154ed30",
+          "pixels_changed_from_previous": 373
+        }
+      ]
+    }
+  ]
+}

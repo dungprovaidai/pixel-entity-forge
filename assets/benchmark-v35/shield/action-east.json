@@ -1,0 +1,508 @@
+{
+  "schema_version": 1,
+  "clip_id": "guard_bash",
+  "direction": "east",
+  "image": "action-east.png",
+  "frame_size": [
+    80,
+    64
+  ],
+  "anchor_px": [
+    30,
+    47
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 180,
+      "sockets_px": {
+        "near_hand": [
+          39,
+          36
+        ],
+        "far_hand": [
+          23,
+          37
+        ],
+        "near_wrist": [
+          38,
+          36
+        ],
+        "far_wrist": [
+          24,
+          36
+        ],
+        "near_elbow": [
+          35,
+          35
+        ],
+        "far_elbow": [
+          26,
+          34
+        ],
+        "near_shoulder": [
+          30,
+          31
+        ],
+        "far_shoulder": [
+          27,
+          31
+        ],
+        "shield_face": [
+          48,
+          36
+        ]
+      }
+    },
+    {
+      "rect": [
+        80,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 120,
+      "sockets_px": {
+        "near_hand": [
+          39,
+          32
+        ],
+        "far_hand": [
+          23,
+          36
+        ],
+        "near_wrist": [
+          38,
+          32
+        ],
+        "far_wrist": [
+          24,
+          35
+        ],
+        "near_elbow": [
+          34,
+          32
+        ],
+        "far_elbow": [
+          26,
+          34
+        ],
+        "near_shoulder": [
+          29,
+          31
+        ],
+        "far_shoulder": [
+          26,
+          31
+        ],
+        "shield_face": [
+          48,
+          32
+        ]
+      }
+    },
+    {
+      "rect": [
+        160,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 180,
+      "sockets_px": {
+        "near_hand": [
+          39,
+          28
+        ],
+        "far_hand": [
+          23,
+          37
+        ],
+        "near_wrist": [
+          38,
+          28
+        ],
+        "far_wrist": [
+          24,
+          36
+        ],
+        "near_elbow": [
+          34,
+          30
+        ],
+        "far_elbow": [
+          26,
+          34
+        ],
+        "near_shoulder": [
+          29,
+          30
+        ],
+        "far_shoulder": [
+          26,
+          30
+        ],
+        "shield_face": [
+          48,
+          28
+        ]
+      }
+    },
+    {
+      "rect": [
+        240,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 70,
+      "sockets_px": {
+        "near_hand": [
+          37,
+          29
+        ],
+        "far_hand": [
+          21,
+          37
+        ],
+        "near_wrist": [
+          36,
+          29
+        ],
+        "far_wrist": [
+          22,
+          36
+        ],
+        "near_elbow": [
+          33,
+          31
+        ],
+        "far_elbow": [
+          24,
+          34
+        ],
+        "near_shoulder": [
+          27,
+          31
+        ],
+        "far_shoulder": [
+          24,
+          31
+        ],
+        "shield_face": [
+          46,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        320,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 130,
+      "sockets_px": {
+        "near_hand": [
+          38,
+          30
+        ],
+        "far_hand": [
+          22,
+          37
+        ],
+        "near_wrist": [
+          37,
+          30
+        ],
+        "far_wrist": [
+          23,
+          36
+        ],
+        "near_elbow": [
+          33,
+          32
+        ],
+        "far_elbow": [
+          25,
+          35
+        ],
+        "near_shoulder": [
+          28,
+          32
+        ],
+        "far_shoulder": [
+          25,
+          32
+        ],
+        "shield_face": [
+          47,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        400,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 70,
+      "sockets_px": {
+        "near_hand": [
+          45,
+          31
+        ],
+        "far_hand": [
+          26,
+          35
+        ],
+        "near_wrist": [
+          44,
+          31
+        ],
+        "far_wrist": [
+          27,
+          35
+        ],
+        "near_elbow": [
+          39,
+          31
+        ],
+        "far_elbow": [
+          28,
+          34
+        ],
+        "near_shoulder": [
+          33,
+          32
+        ],
+        "far_shoulder": [
+          30,
+          32
+        ],
+        "shield_face": [
+          54,
+          31
+        ]
+      }
+    },
+    {
+      "rect": [
+        480,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "near_hand": [
+          44,
+          34
+        ],
+        "far_hand": [
+          27,
+          37
+        ],
+        "near_wrist": [
+          43,
+          34
+        ],
+        "far_wrist": [
+          28,
+          36
+        ],
+        "near_elbow": [
+          39,
+          33
+        ],
+        "far_elbow": [
+          29,
+          35
+        ],
+        "near_shoulder": [
+          34,
+          33
+        ],
+        "far_shoulder": [
+          31,
+          33
+        ],
+        "shield_face": [
+          53,
+          34
+        ]
+      }
+    },
+    {
+      "rect": [
+        560,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 140,
+      "sockets_px": {
+        "near_hand": [
+          40,
+          36
+        ],
+        "far_hand": [
+          24,
+          37
+        ],
+        "near_wrist": [
+          39,
+          36
+        ],
+        "far_wrist": [
+          25,
+          36
+        ],
+        "near_elbow": [
+          36,
+          34
+        ],
+        "far_elbow": [
+          27,
+          34
+        ],
+        "near_shoulder": [
+          31,
+          32
+        ],
+        "far_shoulder": [
+          28,
+          32
+        ],
+        "shield_face": [
+          49,
+          36
+        ]
+      }
+    },
+    {
+      "rect": [
+        640,
+        0,
+        80,
+        64
+      ],
+      "duration_ms": 180,
+      "sockets_px": {
+        "near_hand": [
+          39,
+          36
+        ],
+        "far_hand": [
+          23,
+          37
+        ],
+        "near_wrist": [
+          38,
+          36
+        ],
+        "far_wrist": [
+          24,
+          36
+        ],
+        "near_elbow": [
+          35,
+          35
+        ],
+        "far_elbow": [
+          26,
+          34
+        ],
+        "near_shoulder": [
+          30,
+          31
+        ],
+        "far_shoulder": [
+          27,
+          31
+        ],
+        "shield_face": [
+          48,
+          36
+        ]
+      }
+    }
+  ],
+  "phases": [
+    "ready",
+    "raise",
+    "guard",
+    "block",
+    "brace",
+    "bash",
+    "follow",
+    "lower",
+    "ready"
+  ],
+  "events": [
+    {
+      "frame": 3,
+      "type": "block_contact"
+    },
+    {
+      "frame": 5,
+      "type": "bash_contact"
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "back",
+      "file": "layer-back.png"
+    },
+    {
+      "id": "legs",
+      "file": "layer-legs.png"
+    },
+    {
+      "id": "far_arm",
+      "file": "layer-far_arm.png"
+    },
+    {
+      "id": "torso",
+      "file": "layer-torso.png"
+    },
+    {
+      "id": "head",
+      "file": "layer-head.png"
+    },
+    {
+      "id": "near_arm",
+      "file": "layer-near_arm.png"
+    },
+    {
+      "id": "far_hand",
+      "file": "layer-far_hand.png"
+    },
+    {
+      "id": "attachment",
+      "file": "layer-attachment.png"
+    },
+    {
+      "id": "near_hand",
+      "file": "layer-near_hand.png"
+    },
+    {
+      "id": "equipment",
+      "file": "layer-equipment.png"
+    },
+    {
+      "id": "arrow",
+      "file": "layer-arrow.png"
+    }
+  ],
+  "optional_fx": "optional-fx.png"
+}

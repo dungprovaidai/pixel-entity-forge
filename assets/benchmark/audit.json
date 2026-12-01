@@ -1,0 +1,153 @@
+{
+  "status": "PASS",
+  "counts": {
+    "assets": 13,
+    "sheets": 10,
+    "frames": 62
+  },
+  "errors": [],
+  "warnings": [
+    "scavenger/idle/south: 2/4 unique frames (holds may be intentional)",
+    "scavenger/walk/south: 7/8 unique frames (holds may be intentional)",
+    "knight/idle/south: 2/4 unique frames (holds may be intentional)",
+    "knight/walk/south: 7/8 unique frames (holds may be intentional)",
+    "mage/idle/south: 2/4 unique frames (holds may be intentional)",
+    "mage/walk/south: 7/8 unique frames (holds may be intentional)",
+    "slime/idle/profile: 4/6 unique frames (holds may be intentional)",
+    "bat/idle/profile: 4/6 unique frames (holds may be intentional)",
+    "rat/idle/profile: 4/6 unique frames (holds may be intentional)",
+    "dragon/idle/profile: 4/8 unique frames (holds may be intentional)"
+  ],
+  "details": [
+    {
+      "id": "scavenger",
+      "visible_colors": 19,
+      "bounds_px": [
+        6,
+        2,
+        28,
+        30
+      ]
+    },
+    {
+      "id": "knight",
+      "visible_colors": 13,
+      "bounds_px": [
+        6,
+        2,
+        31,
+        30
+      ]
+    },
+    {
+      "id": "mage",
+      "visible_colors": 17,
+      "bounds_px": [
+        7,
+        2,
+        29,
+        30
+      ]
+    },
+    {
+      "id": "slime",
+      "visible_colors": 5,
+      "bounds_px": [
+        5,
+        9,
+        28,
+        29
+      ]
+    },
+    {
+      "id": "bat",
+      "visible_colors": 8,
+      "bounds_px": [
+        2,
+        5,
+        31,
+        26
+      ]
+    },
+    {
+      "id": "rat",
+      "visible_colors": 8,
+      "bounds_px": [
+        2,
+        8,
+        30,
+        27
+      ]
+    },
+    {
+      "id": "dragon",
+      "visible_colors": 12,
+      "bounds_px": [
+        3,
+        5,
+        63,
+        51
+      ]
+    },
+    {
+      "id": "sword",
+      "visible_colors": 9,
+      "bounds_px": [
+        3,
+        2,
+        23,
+        23
+      ]
+    },
+    {
+      "id": "axe",
+      "visible_colors": 7,
+      "bounds_px": [
+        5,
+        2,
+        23,
+        23
+      ]
+    },
+    {
+      "id": "dagger",
+      "visible_colors": 8,
+      "bounds_px": [
+        3,
+        3,
+        21,
+        23
+      ]
+    },
+    {
+      "id": "staff",
+      "visible_colors": 9,
+      "bounds_px": [
+        4,
+        1,
+        23,
+        23
+      ]
+    },
+    {
+      "id": "bow",
+      "visible_colors": 5,
+      "bounds_px": [
+        3,
+        2,
+        23,
+        23
+      ]
+    },
+    {
+      "id": "shield",
+      "visible_colors": 9,
+      "bounds_px": [
+        2,
+        2,
+        23,
+        23
+      ]
+    }
+  ]
+}

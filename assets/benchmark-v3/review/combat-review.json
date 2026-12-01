@@ -1,0 +1,761 @@
+{
+  "technical_audit": {
+    "status": "PASS",
+    "counts": {
+      "assets": 4,
+      "sheets": 96,
+      "frames": 528
+    },
+    "errors": [],
+    "warnings": [
+      "crownless-knight/walk/south: 7/8 unique frames (holds may be intentional)",
+      "crownless-knight/attack/south: 7/8 unique frames (holds may be intentional)",
+      "crownless-knight/interact/south: 2/4 unique frames (holds may be intentional)",
+      "crownless-knight/hurt/south: 2/3 unique frames (holds may be intentional)",
+      "crownless-knight/walk/north: 7/8 unique frames (holds may be intentional)",
+      "crownless-knight/attack/north: 7/8 unique frames (holds may be intentional)",
+      "crownless-knight/interact/north: 2/4 unique frames (holds may be intentional)",
+      "crownless-knight/hurt/north: 2/3 unique frames (holds may be intentional)",
+      "crownless-knight/walk/east: 7/8 unique frames (holds may be intentional)",
+      "crownless-knight/attack/east: 7/8 unique frames (holds may be intentional)",
+      "crownless-knight/interact/east: 2/4 unique frames (holds may be intentional)",
+      "crownless-knight/walk/west: 7/8 unique frames (holds may be intentional)",
+      "crownless-knight/attack/west: 7/8 unique frames (holds may be intentional)",
+      "crownless-knight/interact/west: 2/4 unique frames (holds may be intentional)",
+      "dune-raider/walk/south: 7/8 unique frames (holds may be intentional)",
+      "dune-raider/attack/south: 7/8 unique frames (holds may be intentional)",
+      "dune-raider/interact/south: 3/4 unique frames (holds may be intentional)",
+      "dune-raider/hurt/south: 2/3 unique frames (holds may be intentional)",
+      "dune-raider/walk/north: 7/8 unique frames (holds may be intentional)",
+      "dune-raider/attack/north: 7/8 unique frames (holds may be intentional)",
+      "dune-raider/interact/north: 2/4 unique frames (holds may be intentional)",
+      "dune-raider/hurt/north: 2/3 unique frames (holds may be intentional)",
+      "dune-raider/walk/east: 7/8 unique frames (holds may be intentional)",
+      "dune-raider/attack/east: 7/8 unique frames (holds may be intentional)",
+      "dune-raider/interact/east: 3/4 unique frames (holds may be intentional)",
+      "dune-raider/walk/west: 7/8 unique frames (holds may be intentional)",
+      "dune-raider/attack/west: 7/8 unique frames (holds may be intentional)",
+      "dune-raider/interact/west: 3/4 unique frames (holds may be intentional)",
+      "rime-sentinel/walk/south: 7/8 unique frames (holds may be intentional)",
+      "rime-sentinel/attack/south: 7/8 unique frames (holds may be intentional)",
+      "rime-sentinel/interact/south: 3/4 unique frames (holds may be intentional)",
+      "rime-sentinel/hurt/south: 2/3 unique frames (holds may be intentional)",
+      "rime-sentinel/walk/north: 7/8 unique frames (holds may be intentional)",
+      "rime-sentinel/attack/north: 7/8 unique frames (holds may be intentional)",
+      "rime-sentinel/interact/north: 2/4 unique frames (holds may be intentional)",
+      "rime-sentinel/hurt/north: 2/3 unique frames (holds may be intentional)",
+      "rime-sentinel/walk/east: 7/8 unique frames (holds may be intentional)",
+      "rime-sentinel/attack/east: 7/8 unique frames (holds may be intentional)",
+      "rime-sentinel/interact/east: 2/4 unique frames (holds may be intentional)",
+      "rime-sentinel/walk/west: 7/8 unique frames (holds may be intentional)",
+      "rime-sentinel/attack/west: 7/8 unique frames (holds may be intentional)",
+      "rime-sentinel/interact/west: 2/4 unique frames (holds may be intentional)",
+      "night-rogue/walk/south: 7/8 unique frames (holds may be intentional)",
+      "night-rogue/attack/south: 7/8 unique frames (holds may be intentional)",
+      "night-rogue/interact/south: 3/4 unique frames (holds may be intentional)",
+      "night-rogue/hurt/south: 2/3 unique frames (holds may be intentional)",
+      "night-rogue/walk/north: 7/8 unique frames (holds may be intentional)",
+      "night-rogue/attack/north: 7/8 unique frames (holds may be intentional)",
+      "night-rogue/interact/north: 2/4 unique frames (holds may be intentional)",
+      "night-rogue/hurt/north: 2/3 unique frames (holds may be intentional)",
+      "night-rogue/walk/east: 7/8 unique frames (holds may be intentional)",
+      "night-rogue/attack/east: 7/8 unique frames (holds may be intentional)",
+      "night-rogue/interact/east: 2/4 unique frames (holds may be intentional)",
+      "night-rogue/walk/west: 7/8 unique frames (holds may be intentional)",
+      "night-rogue/attack/west: 7/8 unique frames (holds may be intentional)",
+      "night-rogue/interact/west: 2/4 unique frames (holds may be intentional)"
+    ],
+    "details": [
+      {
+        "id": "crownless-knight",
+        "visible_colors": 17,
+        "bounds_px": [
+          21,
+          17,
+          55,
+          50
+        ]
+      },
+      {
+        "id": "dune-raider",
+        "visible_colors": 20,
+        "bounds_px": [
+          18,
+          17,
+          54,
+          46
+        ]
+      },
+      {
+        "id": "rime-sentinel",
+        "visible_colors": 15,
+        "bounds_px": [
+          24,
+          11,
+          47,
+          46
+        ]
+      },
+      {
+        "id": "night-rogue",
+        "visible_colors": 22,
+        "bounds_px": [
+          21,
+          17,
+          47,
+          45
+        ]
+      }
+    ]
+  },
+  "clips": [
+    {
+      "asset": "crownless-knight",
+      "direction": "south",
+      "errors": [],
+      "notes": [],
+      "reach_px": [
+        19.21,
+        19.1,
+        19.42,
+        19.42,
+        19.24,
+        19.0,
+        18.36,
+        19.21
+      ],
+      "angle_deg": [
+        38.7,
+        -84.0,
+        -34.5,
+        78.1,
+        152.1,
+        180.0,
+        60.6,
+        38.7
+      ],
+      "weapon_outside_body_fraction": [
+        0.63,
+        0.665,
+        0.647,
+        0.569,
+        0.532,
+        0.575,
+        0.524,
+        0.63
+      ],
+      "windup_to_strike_deg": 112.60000000000002,
+      "distinct_frames": 7
+    },
+    {
+      "asset": "crownless-knight",
+      "direction": "north",
+      "errors": [],
+      "notes": [],
+      "reach_px": [
+        19.42,
+        18.87,
+        19.42,
+        19.1,
+        18.38,
+        19.0,
+        18.97,
+        19.42
+      ],
+      "angle_deg": [
+        -55.5,
+        32.0,
+        -11.9,
+        -96.0,
+        -157.6,
+        180.0,
+        -71.6,
+        -55.5
+      ],
+      "weapon_outside_body_fraction": [
+        0.63,
+        0.687,
+        0.736,
+        0.662,
+        0.615,
+        0.628,
+        0.495,
+        0.63
+      ],
+      "windup_to_strike_deg": 84.1,
+      "distinct_frames": 7
+    },
+    {
+      "asset": "crownless-knight",
+      "direction": "east",
+      "errors": [],
+      "notes": [],
+      "reach_px": [
+        19.42,
+        18.79,
+        18.79,
+        18.97,
+        19.21,
+        18.97,
+        19.1,
+        19.42
+      ],
+      "angle_deg": [
+        -34.5,
+        -154.8,
+        -115.2,
+        -18.4,
+        38.7,
+        71.6,
+        6.0,
+        -34.5
+      ],
+      "weapon_outside_body_fraction": [
+        0.667,
+        0.478,
+        0.446,
+        0.693,
+        0.645,
+        0.533,
+        0.612,
+        0.667
+      ],
+      "windup_to_strike_deg": 96.80000000000001,
+      "distinct_frames": 7
+    },
+    {
+      "asset": "crownless-knight",
+      "direction": "west",
+      "errors": [],
+      "notes": [],
+      "reach_px": [
+        19.42,
+        18.79,
+        18.79,
+        18.97,
+        19.21,
+        18.97,
+        19.1,
+        19.42
+      ],
+      "angle_deg": [
+        -145.5,
+        -25.2,
+        -64.8,
+        -161.6,
+        141.3,
+        108.4,
+        174.0,
+        -145.5
+      ],
+      "weapon_outside_body_fraction": [
+        0.667,
+        0.478,
+        0.446,
+        0.693,
+        0.645,
+        0.533,
+        0.612,
+        0.667
+      ],
+      "windup_to_strike_deg": 96.8,
+      "distinct_frames": 7
+    },
+    {
+      "asset": "dune-raider",
+      "direction": "south",
+      "errors": [],
+      "notes": [],
+      "reach_px": [
+        14.21,
+        14.04,
+        13.6,
+        14.32,
+        13.89,
+        14.0,
+        13.89,
+        14.21
+      ],
+      "angle_deg": [
+        39.3,
+        -85.9,
+        -36.0,
+        77.9,
+        149.7,
+        180.0,
+        59.7,
+        39.3
+      ],
+      "weapon_outside_body_fraction": [
+        0.679,
+        0.53,
+        0.707,
+        0.626,
+        0.573,
+        0.575,
+        0.576,
+        0.679
+      ],
+      "windup_to_strike_deg": 113.89999999999998,
+      "distinct_frames": 7
+    },
+    {
+      "asset": "dune-raider",
+      "direction": "north",
+      "errors": [],
+      "notes": [],
+      "reach_px": [
+        13.6,
+        13.89,
+        14.32,
+        14.04,
+        13.93,
+        14.0,
+        13.93,
+        13.6
+      ],
+      "angle_deg": [
+        -54.0,
+        30.3,
+        -12.1,
+        -94.1,
+        -159.0,
+        180.0,
+        -69.0,
+        -54.0
+      ],
+      "weapon_outside_body_fraction": [
+        0.602,
+        0.755,
+        0.745,
+        0.604,
+        0.665,
+        0.545,
+        0.389,
+        0.602
+      ],
+      "windup_to_strike_deg": 82.0,
+      "distinct_frames": 7
+    },
+    {
+      "asset": "dune-raider",
+      "direction": "east",
+      "errors": [],
+      "notes": [],
+      "reach_px": [
+        13.6,
+        14.32,
+        14.32,
+        13.6,
+        14.21,
+        13.6,
+        14.04,
+        13.6
+      ],
+      "angle_deg": [
+        -36.0,
+        -155.2,
+        -114.8,
+        -17.1,
+        39.3,
+        72.9,
+        4.1,
+        -36.0
+      ],
+      "weapon_outside_body_fraction": [
+        0.713,
+        0.487,
+        0.453,
+        0.729,
+        0.687,
+        0.553,
+        0.734,
+        0.713
+      ],
+      "windup_to_strike_deg": 97.69999999999999,
+      "distinct_frames": 7
+    },
+    {
+      "asset": "dune-raider",
+      "direction": "west",
+      "errors": [],
+      "notes": [],
+      "reach_px": [
+        13.6,
+        14.32,
+        14.32,
+        13.6,
+        14.21,
+        13.6,
+        14.04,
+        13.6
+      ],
+      "angle_deg": [
+        -144.0,
+        -24.8,
+        -65.2,
+        -162.9,
+        140.7,
+        107.1,
+        175.9,
+        -144.0
+      ],
+      "weapon_outside_body_fraction": [
+        0.713,
+        0.487,
+        0.453,
+        0.729,
+        0.687,
+        0.553,
+        0.734,
+        0.713
+      ],
+      "windup_to_strike_deg": 97.7,
+      "distinct_frames": 7
+    },
+    {
+      "asset": "rime-sentinel",
+      "direction": "south",
+      "errors": [],
+      "notes": [],
+      "reach_px": [
+        19.1,
+        18.36,
+        19.0,
+        19.0,
+        19.0,
+        19.0,
+        18.97,
+        19.1
+      ],
+      "angle_deg": [
+        -84.0,
+        29.4,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        -18.4,
+        -84.0
+      ],
+      "weapon_outside_body_fraction": [
+        0.826,
+        0.644,
+        0.347,
+        0.524,
+        0.524,
+        0.524,
+        0.639,
+        0.826
+      ],
+      "windup_to_strike_deg": null,
+      "distinct_frames": 7
+    },
+    {
+      "asset": "rime-sentinel",
+      "direction": "north",
+      "errors": [],
+      "notes": [],
+      "reach_px": [
+        19.0,
+        19.0,
+        19.0,
+        19.0,
+        19.0,
+        19.0,
+        19.0,
+        19.0
+      ],
+      "angle_deg": [
+        -90.0,
+        -90.0,
+        -90.0,
+        -90.0,
+        -90.0,
+        -90.0,
+        -90.0,
+        -90.0
+      ],
+      "weapon_outside_body_fraction": [
+        0.612,
+        0.367,
+        0.218,
+        0.558,
+        0.558,
+        0.646,
+        0.408,
+        0.612
+      ],
+      "windup_to_strike_deg": null,
+      "distinct_frames": 7
+    },
+    {
+      "asset": "rime-sentinel",
+      "direction": "east",
+      "errors": [],
+      "notes": [],
+      "reach_px": [
+        19.0,
+        19.0,
+        19.0,
+        19.0,
+        19.0,
+        19.0,
+        19.0,
+        19.0
+      ],
+      "angle_deg": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weapon_outside_body_fraction": [
+        0.627,
+        0.62,
+        0.601,
+        0.627,
+        0.627,
+        0.62,
+        0.608,
+        0.627
+      ],
+      "windup_to_strike_deg": null,
+      "distinct_frames": 7
+    },
+    {
+      "asset": "rime-sentinel",
+      "direction": "west",
+      "errors": [],
+      "notes": [],
+      "reach_px": [
+        19.0,
+        19.0,
+        19.0,
+        19.0,
+        19.0,
+        19.0,
+        19.0,
+        19.0
+      ],
+      "angle_deg": [
+        180.0,
+        180.0,
+        180.0,
+        180.0,
+        180.0,
+        180.0,
+        180.0,
+        180.0
+      ],
+      "weapon_outside_body_fraction": [
+        0.627,
+        0.62,
+        0.601,
+        0.627,
+        0.627,
+        0.62,
+        0.608,
+        0.627
+      ],
+      "windup_to_strike_deg": null,
+      "distinct_frames": 7
+    },
+    {
+      "asset": "night-rogue",
+      "direction": "south",
+      "errors": [],
+      "notes": [],
+      "reach_px": [
+        9.22,
+        9.06,
+        8.6,
+        9.22,
+        8.94,
+        9.0,
+        9.43,
+        9.22
+      ],
+      "angle_deg": [
+        40.6,
+        -83.7,
+        -35.5,
+        77.5,
+        153.4,
+        180.0,
+        58.0,
+        40.6
+      ],
+      "weapon_outside_body_fraction": [
+        0.478,
+        0.609,
+        0.494,
+        0.446,
+        0.185,
+        0.267,
+        0.411,
+        0.478
+      ],
+      "windup_to_strike_deg": 113.0,
+      "distinct_frames": 7
+    },
+    {
+      "asset": "night-rogue",
+      "direction": "north",
+      "errors": [],
+      "notes": [],
+      "reach_px": [
+        8.6,
+        8.94,
+        9.22,
+        9.06,
+        8.94,
+        9.0,
+        8.54,
+        8.6
+      ],
+      "angle_deg": [
+        -54.5,
+        26.6,
+        -12.5,
+        -96.3,
+        -153.4,
+        180.0,
+        -69.4,
+        -54.5
+      ],
+      "weapon_outside_body_fraction": [
+        0.523,
+        0.578,
+        0.649,
+        0.528,
+        0.413,
+        0.278,
+        0.462,
+        0.523
+      ],
+      "windup_to_strike_deg": 83.8,
+      "distinct_frames": 7
+    },
+    {
+      "asset": "night-rogue",
+      "direction": "east",
+      "errors": [],
+      "notes": [],
+      "reach_px": [
+        8.6,
+        8.94,
+        8.94,
+        9.49,
+        9.22,
+        9.49,
+        9.06,
+        8.6
+      ],
+      "angle_deg": [
+        -35.5,
+        -153.4,
+        -116.6,
+        -18.4,
+        40.6,
+        71.6,
+        6.3,
+        -35.5
+      ],
+      "weapon_outside_body_fraction": [
+        0.494,
+        0.12,
+        0.112,
+        0.559,
+        0.522,
+        0.326,
+        0.505,
+        0.494
+      ],
+      "windup_to_strike_deg": 98.19999999999999,
+      "distinct_frames": 7
+    },
+    {
+      "asset": "night-rogue",
+      "direction": "west",
+      "errors": [],
+      "notes": [],
+      "reach_px": [
+        8.6,
+        8.94,
+        8.94,
+        9.49,
+        9.22,
+        9.49,
+        9.06,
+        8.6
+      ],
+      "angle_deg": [
+        -144.5,
+        -26.6,
+        -63.4,
+        -161.6,
+        139.4,
+        108.4,
+        173.7,
+        -144.5
+      ],
+      "weapon_outside_body_fraction": [
+        0.494,
+        0.12,
+        0.112,
+        0.559,
+        0.522,
+        0.326,
+        0.505,
+        0.494
+      ],
+      "windup_to_strike_deg": 98.19999999999999,
+      "distinct_frames": 7
+    }
+  ],
+  "silhouette_pairwise_iou": [
+    {
+      "a": "crownless-knight",
+      "b": "dune-raider",
+      "iou_same_anchor": 0.838,
+      "interpretation": "manual review; not semantic distinctness"
+    },
+    {
+      "a": "crownless-knight",
+      "b": "rime-sentinel",
+      "iou_same_anchor": 0.663,
+      "interpretation": "manual review; not semantic distinctness"
+    },
+    {
+      "a": "crownless-knight",
+      "b": "night-rogue",
+      "iou_same_anchor": 0.791,
+      "interpretation": "manual review; not semantic distinctness"
+    },
+    {
+      "a": "dune-raider",
+      "b": "rime-sentinel",
+      "iou_same_anchor": 0.675,
+      "interpretation": "manual review; not semantic distinctness"
+    },
+    {
+      "a": "dune-raider",
+      "b": "night-rogue",
+      "iou_same_anchor": 0.816,
+      "interpretation": "manual review; not semantic distinctness"
+    },
+    {
+      "a": "rime-sentinel",
+      "b": "night-rogue",
+      "iou_same_anchor": 0.727,
+      "interpretation": "manual review; not semantic distinctness"
+    }
+  ],
+  "visual_review": "PENDING: inspect boards and playback. No automatic beauty grade.",
+  "status": "PASS"
+}

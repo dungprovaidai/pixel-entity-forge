@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "clip_id": "walk",
+  "direction": "south",
+  "image": "crownless-knight-walk-south.png",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor_px": [
+    32,
+    44
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          35
+        ],
+        "weapon_tip": [
+          53,
+          47
+        ],
+        "weapon_pommel": [
+          34,
+          32
+        ],
+        "shoulder": [
+          38,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          36
+        ],
+        "weapon_tip": [
+          53,
+          48
+        ],
+        "weapon_pommel": [
+          34,
+          33
+        ],
+        "shoulder": [
+          38,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          34
+        ],
+        "weapon_tip": [
+          53,
+          46
+        ],
+        "weapon_pommel": [
+          34,
+          31
+        ],
+        "shoulder": [
+          38,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          33
+        ],
+        "weapon_tip": [
+          53,
+          45
+        ],
+        "weapon_pommel": [
+          34,
+          30
+        ],
+        "shoulder": [
+          38,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        256,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          35
+        ],
+        "weapon_tip": [
+          53,
+          47
+        ],
+        "weapon_pommel": [
+          34,
+          32
+        ],
+        "shoulder": [
+          38,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        320,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          36
+        ],
+        "weapon_tip": [
+          53,
+          48
+        ],
+        "weapon_pommel": [
+          34,
+          33
+        ],
+        "shoulder": [
+          38,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        384,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          34
+        ],
+        "weapon_tip": [
+          53,
+          46
+        ],
+        "weapon_pommel": [
+          34,
+          31
+        ],
+        "shoulder": [
+          38,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        448,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          33
+        ],
+        "weapon_tip": [
+          53,
+          45
+        ],
+        "weapon_pommel": [
+          34,
+          30
+        ],
+        "shoulder": [
+          38,
+          29
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "crownless-knight-walk-south.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "crownless-knight-walk-south.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "crownless-knight-walk-south.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "crownless-knight-walk-south.layer-far-arm.png"
+    },
+    {
+      "id": "back-weapon",
+      "file": "crownless-knight-walk-south.layer-back-weapon.png"
+    },
+    {
+      "id": "torso",
+      "file": "crownless-knight-walk-south.layer-torso.png"
+    },
+    {
+      "id": "profile",
+      "file": "crownless-knight-walk-south.layer-profile.png"
+    },
+    {
+      "id": "head",
+      "file": "crownless-knight-walk-south.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "crownless-knight-walk-south.layer-neck.png"
+    },
+    {
+      "id": "accessory",
+      "file": "crownless-knight-walk-south.layer-accessory.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "crownless-knight-walk-south.layer-near-arm.png"
+    },
+    {
+      "id": "front-weapon",
+      "file": "crownless-knight-walk-south.layer-front-weapon.png"
+    },
+    {
+      "id": "grip",
+      "file": "crownless-knight-walk-south.layer-grip.png"
+    }
+  ]
+}

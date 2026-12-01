@@ -1,0 +1,50 @@
+test_invalid_coordinates_color_padding (__main__.Tests.test_invalid_coordinates_color_padding) ... ok
+test_layers_sheet_recipe (__main__.Tests.test_layers_sheet_recipe) ... ok
+test_native_matrix_outline (__main__.Tests.test_native_matrix_outline) ... ok
+test_negative_manifest (__main__.Tests.test_negative_manifest) ... ok
+test_reproduce_benchmark (__main__.Tests.test_reproduce_benchmark) ... Built 13 assets and 10 animation sheets in /tmp/tmp5bxponnz
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.067s
+
+OK
+test_all_equipment_pose_combinations (__main__.V2Tests.test_all_equipment_pose_combinations) ... ok
+test_creatures (__main__.V2Tests.test_creatures) ... ok
+test_custom_layer_and_matrix (__main__.V2Tests.test_custom_layer_and_matrix) ... ok
+test_direction_and_pose_not_static (__main__.V2Tests.test_direction_and_pose_not_static) ... ok
+test_export_coverage_layer_event_negative (__main__.V2Tests.test_export_coverage_layer_event_negative) ... /mnt/data/entity-forge-v3-build/pixel-entity-forge/scripts/review_board.py:11: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=im.convert('RGBA');colors=Counter(p[:3] for p in im.getdata() if p[3]);bounds=im.getbbox()
+/mnt/data/entity-forge-v3-build/pixel-entity-forge/scripts/review_board.py:12: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  return {'size':list(im.size),'bounds_px':list(bounds) if bounds else None,'visible_pixels':sum(colors.values()),'colors':[{'hex':'#'+bytes(rgb).hex(),'pixels':n} for rgb,n in colors.most_common()],'binary_alpha':all(a in (0,255) for a in im.getchannel('A').getdata())}
+/mnt/data/entity-forge-v3-build/pixel-entity-forge/scripts/review_board.py:39: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  info['pixels_changed_from_previous']=None if prev is None else sum(p!=q for p,q in zip(prev.getdata(),fi.getdata()));prev=fi;stats.append(info)
+ok
+test_invalid_config (__main__.V2Tests.test_invalid_config) ... ok
+test_patch_and_negative (__main__.V2Tests.test_patch_and_negative) ... /mnt/data/entity-forge-v3-build/pixel-entity-forge/scripts/cluster_edit.py:15: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  if any(a not in (0,255) for a in im.getchannel('A').getdata()):raise ValueError('Source has nonbinary alpha')
+ok
+test_shipped_benchmark (__main__.V2Tests.test_shipped_benchmark) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 3.982s
+
+OK
+test_all_presets_directions_frames (__main__.Tests.test_all_presets_directions_frames) ... /mnt/data/entity-forge-v3-build/pixel-entity-forge/scripts/selftest_v3.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  self.assertLessEqual(set(v.getchannel('A').getdata()),{0,255})
+ok
+test_all_weapon_geometry_angles (__main__.Tests.test_all_weapon_geometry_angles) ... ok
+test_export_review_and_reproducibility (__main__.Tests.test_export_review_and_reproducibility) ... /mnt/data/entity-forge-v3-build/pixel-entity-forge/scripts/combat_review.py:35: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  for px in effect.getdata():
+/mnt/data/entity-forge-v3-build/pixel-entity-forge/scripts/combat_review.py:45: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  outside=sum(p[3]>0 and b[3]==0 for p,b in zip(wp.getdata(),body.getdata()));total=sum(p[3]>0 for p in wp.getdata());vis.append(round(outside/max(1,total),3))
+ok
+test_hound (__main__.Tests.test_hound) ... ok
+test_icon_shapes_not_recolors (__main__.Tests.test_icon_shapes_not_recolors) ... ok
+test_ready_transition (__main__.Tests.test_ready_transition) ... ok
+test_silhouette_profiles (__main__.Tests.test_silhouette_profiles) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.470s
+
+OK

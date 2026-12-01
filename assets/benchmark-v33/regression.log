@@ -1,0 +1,61 @@
+=== selftest.py ===
+test_invalid_coordinates_color_padding (__main__.Tests.test_invalid_coordinates_color_padding) ... ok
+test_layers_sheet_recipe (__main__.Tests.test_layers_sheet_recipe) ... ok
+test_native_matrix_outline (__main__.Tests.test_native_matrix_outline) ... ok
+test_negative_manifest (__main__.Tests.test_negative_manifest) ... ok
+test_reproduce_benchmark (__main__.Tests.test_reproduce_benchmark) ... Built 13 assets and 10 animation sheets in /tmp/tmp88ev85f_
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.103s
+
+OK
+=== selftest_v2.py ===
+test_all_equipment_pose_combinations (__main__.V2Tests.test_all_equipment_pose_combinations) ... ok
+test_creatures (__main__.V2Tests.test_creatures) ... ok
+test_custom_layer_and_matrix (__main__.V2Tests.test_custom_layer_and_matrix) ... ok
+test_direction_and_pose_not_static (__main__.V2Tests.test_direction_and_pose_not_static) ... ok
+test_export_coverage_layer_event_negative (__main__.V2Tests.test_export_coverage_layer_event_negative) ... ok
+test_invalid_config (__main__.V2Tests.test_invalid_config) ... ok
+test_patch_and_negative (__main__.V2Tests.test_patch_and_negative) ... ok
+test_shipped_benchmark (__main__.V2Tests.test_shipped_benchmark) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 3.788s
+
+OK
+=== selftest_v3.py ===
+test_all_presets_directions_frames (__main__.Tests.test_all_presets_directions_frames) ... ok
+test_all_weapon_geometry_angles (__main__.Tests.test_all_weapon_geometry_angles) ... ok
+test_export_review_and_reproducibility (__main__.Tests.test_export_review_and_reproducibility) ... ok
+test_hound (__main__.Tests.test_hound) ... ok
+test_icon_shapes_not_recolors (__main__.Tests.test_icon_shapes_not_recolors) ... ok
+test_ready_transition (__main__.Tests.test_ready_transition) ... ok
+test_silhouette_profiles (__main__.Tests.test_silhouette_profiles) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.667s
+
+OK
+=== selftest_grip.py ===
+test_all_contacts_and_anatomy (__main__.GripTests.test_all_contacts_and_anatomy) ... ok
+test_export_and_layer_rebuild (__main__.GripTests.test_export_and_layer_rebuild) ... ok
+test_held_icon_geometry (__main__.GripTests.test_held_icon_geometry) ... ok
+test_ready_transition (__main__.GripTests.test_ready_transition) ... ok
+test_unreachable_target (__main__.GripTests.test_unreachable_target) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 4.638s
+
+OK
+=== selftest_keypose.py ===
+test_contacts_and_ground (__main__.KeyposeTests.test_contacts_and_ground) ... ok
+test_different_timing_and_measured_reach (__main__.KeyposeTests.test_different_timing_and_measured_reach) ... ok
+test_export_reload (__main__.KeyposeTests.test_export_reload) ... ok
+test_pose_changes_without_weapon (__main__.KeyposeTests.test_pose_changes_without_weapon) ... ok
+test_reject_bad_pose_contract (__main__.KeyposeTests.test_reject_bad_pose_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.298s
+
+OK

@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "scope": "grounded profile mechanical checks only",
+  "frames": [
+    {
+      "phase": "ready",
+      "grip_reach_px": 17.205,
+      "weapon_bottom_px": 40,
+      "padding_px": 21,
+      "hands": 1
+    },
+    {
+      "phase": "load",
+      "grip_reach_px": 16.492,
+      "weapon_bottom_px": 40,
+      "padding_px": 19,
+      "hands": 1
+    },
+    {
+      "phase": "raise",
+      "grip_reach_px": 17.088,
+      "weapon_bottom_px": 29,
+      "padding_px": 8,
+      "hands": 1
+    },
+    {
+      "phase": "windup",
+      "grip_reach_px": 17.493,
+      "weapon_bottom_px": 29,
+      "padding_px": 13,
+      "hands": 1
+    },
+    {
+      "phase": "cut",
+      "grip_reach_px": 16.553,
+      "weapon_bottom_px": 31,
+      "padding_px": 11,
+      "hands": 1
+    },
+    {
+      "phase": "strike",
+      "grip_reach_px": 17.464,
+      "weapon_bottom_px": 38,
+      "padding_px": 14,
+      "hands": 1
+    },
+    {
+      "phase": "follow",
+      "grip_reach_px": 17.464,
+      "weapon_bottom_px": 46,
+      "padding_px": 14,
+      "hands": 1
+    },
+    {
+      "phase": "settle",
+      "grip_reach_px": 17.0,
+      "weapon_bottom_px": 46,
+      "padding_px": 18,
+      "hands": 1
+    },
+    {
+      "phase": "recover",
+      "grip_reach_px": 16.492,
+      "weapon_bottom_px": 43,
+      "padding_px": 18,
+      "hands": 1
+    },
+    {
+      "phase": "ready",
+      "grip_reach_px": 17.205,
+      "weapon_bottom_px": 40,
+      "padding_px": 21,
+      "hands": 1
+    }
+  ]
+}

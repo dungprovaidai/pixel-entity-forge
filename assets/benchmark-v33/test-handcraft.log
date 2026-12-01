@@ -1,0 +1,12 @@
+test_all_rendered_contacts_and_visibility (__main__.HandcraftTests.test_all_rendered_contacts_and_visibility) ... ok
+test_native_stamps_octants (__main__.HandcraftTests.test_native_stamps_octants) ... ok
+test_reject_detached_arm (__main__.HandcraftTests.test_reject_detached_arm) ... ok
+test_reject_guard_overlap (__main__.HandcraftTests.test_reject_guard_overlap) ... ok
+test_reject_hidden_hand (__main__.HandcraftTests.test_reject_hidden_hand) ... ok
+test_reject_hidden_visor (__main__.HandcraftTests.test_reject_hidden_visor) ... ok
+test_reproducible_exports_and_layer_recomposition (__main__.HandcraftTests.test_reproducible_exports_and_layer_recomposition) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.472s
+
+OK

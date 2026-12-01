@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "clip_id": "hurt",
+  "direction": "east",
+  "image": "crownless-knight-hurt-east.png",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor_px": [
+    32,
+    44
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 90,
+      "sockets_px": {
+        "hand_main": [
+          37,
+          35
+        ],
+        "weapon_tip": [
+          53,
+          24
+        ],
+        "weapon_pommel": [
+          33,
+          38
+        ],
+        "shoulder": [
+          34,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 110,
+      "sockets_px": {
+        "hand_main": [
+          35,
+          32
+        ],
+        "weapon_tip": [
+          51,
+          21
+        ],
+        "weapon_pommel": [
+          31,
+          35
+        ],
+        "shoulder": [
+          34,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 170,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          35
+        ],
+        "weapon_tip": [
+          54,
+          24
+        ],
+        "weapon_pommel": [
+          34,
+          38
+        ],
+        "shoulder": [
+          35,
+          30
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "crownless-knight-hurt-east.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "crownless-knight-hurt-east.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "crownless-knight-hurt-east.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "crownless-knight-hurt-east.layer-far-arm.png"
+    },
+    {
+      "id": "back-weapon",
+      "file": "crownless-knight-hurt-east.layer-back-weapon.png"
+    },
+    {
+      "id": "torso",
+      "file": "crownless-knight-hurt-east.layer-torso.png"
+    },
+    {
+      "id": "profile",
+      "file": "crownless-knight-hurt-east.layer-profile.png"
+    },
+    {
+      "id": "head",
+      "file": "crownless-knight-hurt-east.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "crownless-knight-hurt-east.layer-neck.png"
+    },
+    {
+      "id": "accessory",
+      "file": "crownless-knight-hurt-east.layer-accessory.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "crownless-knight-hurt-east.layer-near-arm.png"
+    },
+    {
+      "id": "front-weapon",
+      "file": "crownless-knight-hurt-east.layer-front-weapon.png"
+    },
+    {
+      "id": "grip",
+      "file": "crownless-knight-hurt-east.layer-grip.png"
+    }
+  ]
+}

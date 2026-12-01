@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "counts": {
+    "assets": 1,
+    "sheets": 6,
+    "frames": 40
+  },
+  "errors": [],
+  "warnings": [
+    "ironjaw-hound/idle/east: 3/4 unique frames (holds may be intentional)",
+    "ironjaw-hound/attack/east: 7/8 unique frames (holds may be intentional)",
+    "ironjaw-hound/idle/west: 3/4 unique frames (holds may be intentional)",
+    "ironjaw-hound/attack/west: 7/8 unique frames (holds may be intentional)"
+  ],
+  "details": [
+    {
+      "id": "ironjaw-hound",
+      "visible_colors": 10,
+      "bounds_px": [
+        4,
+        9,
+        53,
+        40
+      ]
+    }
+  ]
+}

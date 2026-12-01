@@ -1,0 +1,625 @@
+{
+  "schema_version": 1,
+  "clip_id": "attack",
+  "direction": "west",
+  "image": "attack-west.png",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor_px": [
+    32,
+    44
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "shoulder_main": [
+          30,
+          30
+        ],
+        "elbow_main": [
+          29,
+          35
+        ],
+        "hand_main": [
+          24,
+          33
+        ],
+        "shoulder_off": [
+          35,
+          30
+        ],
+        "elbow_off": [
+          40,
+          32
+        ],
+        "hand_off": [
+          37,
+          36
+        ],
+        "weapon_tip": [
+          13,
+          20
+        ],
+        "weapon_pommel": [
+          27,
+          36
+        ],
+        "guard": [
+          21,
+          30
+        ],
+        "handle_primary": [
+          24,
+          33
+        ],
+        "handle_secondary": [
+          27,
+          37
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 90,
+      "sockets_px": {
+        "shoulder_main": [
+          31,
+          30
+        ],
+        "elbow_main": [
+          28,
+          34
+        ],
+        "hand_main": [
+          25,
+          30
+        ],
+        "shoulder_off": [
+          36,
+          30
+        ],
+        "elbow_off": [
+          41,
+          32
+        ],
+        "hand_off": [
+          38,
+          36
+        ],
+        "weapon_tip": [
+          20,
+          14
+        ],
+        "weapon_pommel": [
+          26,
+          34
+        ],
+        "guard": [
+          24,
+          26
+        ],
+        "handle_primary": [
+          25,
+          30
+        ],
+        "handle_secondary": [
+          27,
+          35
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 140,
+      "sockets_px": {
+        "shoulder_main": [
+          31,
+          29
+        ],
+        "elbow_main": [
+          26,
+          31
+        ],
+        "hand_main": [
+          25,
+          26
+        ],
+        "shoulder_off": [
+          36,
+          29
+        ],
+        "elbow_off": [
+          41,
+          31
+        ],
+        "hand_off": [
+          38,
+          35
+        ],
+        "weapon_tip": [
+          29,
+          10
+        ],
+        "weapon_pommel": [
+          24,
+          30
+        ],
+        "guard": [
+          26,
+          22
+        ],
+        "handle_primary": [
+          25,
+          26
+        ],
+        "handle_secondary": [
+          24,
+          31
+        ]
+      }
+    },
+    {
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 50,
+      "sockets_px": {
+        "shoulder_main": [
+          27,
+          30
+        ],
+        "elbow_main": [
+          25,
+          34
+        ],
+        "hand_main": [
+          21,
+          31
+        ],
+        "shoulder_off": [
+          32,
+          30
+        ],
+        "elbow_off": [
+          37,
+          32
+        ],
+        "hand_off": [
+          34,
+          36
+        ],
+        "weapon_tip": [
+          5,
+          27
+        ],
+        "weapon_pommel": [
+          25,
+          32
+        ],
+        "guard": [
+          17,
+          30
+        ],
+        "handle_primary": [
+          21,
+          31
+        ],
+        "handle_secondary": [
+          26,
+          32
+        ]
+      }
+    },
+    {
+      "rect": [
+        256,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 70,
+      "sockets_px": {
+        "shoulder_main": [
+          27,
+          31
+        ],
+        "elbow_main": [
+          27,
+          36
+        ],
+        "hand_main": [
+          22,
+          36
+        ],
+        "shoulder_off": [
+          32,
+          31
+        ],
+        "elbow_off": [
+          37,
+          33
+        ],
+        "hand_off": [
+          34,
+          37
+        ],
+        "weapon_tip": [
+          10,
+          48
+        ],
+        "weapon_pommel": [
+          25,
+          33
+        ],
+        "guard": [
+          19,
+          39
+        ],
+        "handle_primary": [
+          22,
+          36
+        ],
+        "handle_secondary": [
+          26,
+          32
+        ]
+      }
+    },
+    {
+      "rect": [
+        320,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 90,
+      "sockets_px": {
+        "shoulder_main": [
+          28,
+          31
+        ],
+        "elbow_main": [
+          29,
+          36
+        ],
+        "hand_main": [
+          24,
+          36
+        ],
+        "shoulder_off": [
+          33,
+          31
+        ],
+        "elbow_off": [
+          38,
+          33
+        ],
+        "hand_off": [
+          35,
+          37
+        ],
+        "weapon_tip": [
+          20,
+          52
+        ],
+        "weapon_pommel": [
+          25,
+          32
+        ],
+        "guard": [
+          23,
+          40
+        ],
+        "handle_primary": [
+          24,
+          36
+        ],
+        "handle_secondary": [
+          25,
+          31
+        ]
+      }
+    },
+    {
+      "rect": [
+        384,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "shoulder_main": [
+          29,
+          30
+        ],
+        "elbow_main": [
+          29,
+          35
+        ],
+        "hand_main": [
+          24,
+          34
+        ],
+        "shoulder_off": [
+          34,
+          30
+        ],
+        "elbow_off": [
+          39,
+          32
+        ],
+        "hand_off": [
+          36,
+          36
+        ],
+        "weapon_tip": [
+          7,
+          34
+        ],
+        "weapon_pommel": [
+          28,
+          34
+        ],
+        "guard": [
+          20,
+          34
+        ],
+        "handle_primary": [
+          24,
+          34
+        ],
+        "handle_secondary": [
+          29,
+          34
+        ]
+      }
+    },
+    {
+      "rect": [
+        448,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 110,
+      "sockets_px": {
+        "shoulder_main": [
+          30,
+          30
+        ],
+        "elbow_main": [
+          29,
+          35
+        ],
+        "hand_main": [
+          24,
+          33
+        ],
+        "shoulder_off": [
+          35,
+          30
+        ],
+        "elbow_off": [
+          40,
+          32
+        ],
+        "hand_off": [
+          37,
+          36
+        ],
+        "weapon_tip": [
+          13,
+          20
+        ],
+        "weapon_pommel": [
+          27,
+          36
+        ],
+        "guard": [
+          21,
+          30
+        ],
+        "handle_primary": [
+          24,
+          33
+        ],
+        "handle_secondary": [
+          27,
+          37
+        ]
+      }
+    }
+  ],
+  "weapon": "sword",
+  "grip_count": 1,
+  "layer_order_by_frame": [
+    [
+      "body-ink",
+      "cape",
+      "legs",
+      "off-upper",
+      "off-forearm",
+      "off-hand",
+      "torso",
+      "head",
+      "neck",
+      "accessory",
+      "main-upper",
+      "main-forearm",
+      "weapon",
+      "main-hand"
+    ],
+    [
+      "body-ink",
+      "cape",
+      "legs",
+      "off-upper",
+      "off-forearm",
+      "off-hand",
+      "torso",
+      "head",
+      "neck",
+      "accessory",
+      "main-upper",
+      "main-forearm",
+      "weapon",
+      "main-hand"
+    ],
+    [
+      "body-ink",
+      "cape",
+      "legs",
+      "off-upper",
+      "off-forearm",
+      "off-hand",
+      "torso",
+      "head",
+      "neck",
+      "accessory",
+      "main-upper",
+      "main-forearm",
+      "weapon",
+      "main-hand"
+    ],
+    [
+      "body-ink",
+      "cape",
+      "legs",
+      "off-upper",
+      "off-forearm",
+      "off-hand",
+      "torso",
+      "head",
+      "neck",
+      "accessory",
+      "main-upper",
+      "main-forearm",
+      "weapon",
+      "main-hand"
+    ],
+    [
+      "body-ink",
+      "cape",
+      "legs",
+      "off-upper",
+      "off-forearm",
+      "off-hand",
+      "torso",
+      "head",
+      "neck",
+      "accessory",
+      "main-upper",
+      "main-forearm",
+      "weapon",
+      "main-hand"
+    ],
+    [
+      "body-ink",
+      "cape",
+      "legs",
+      "off-upper",
+      "off-forearm",
+      "off-hand",
+      "torso",
+      "head",
+      "neck",
+      "accessory",
+      "main-upper",
+      "main-forearm",
+      "weapon",
+      "main-hand"
+    ],
+    [
+      "body-ink",
+      "cape",
+      "legs",
+      "off-upper",
+      "off-forearm",
+      "off-hand",
+      "torso",
+      "head",
+      "neck",
+      "accessory",
+      "main-upper",
+      "main-forearm",
+      "weapon",
+      "main-hand"
+    ],
+    [
+      "body-ink",
+      "cape",
+      "legs",
+      "off-upper",
+      "off-forearm",
+      "off-hand",
+      "torso",
+      "head",
+      "neck",
+      "accessory",
+      "main-upper",
+      "main-forearm",
+      "weapon",
+      "main-hand"
+    ]
+  ],
+  "layer_files": {
+    "body-ink": "attack-west.layer-body-ink.png",
+    "cape": "attack-west.layer-cape.png",
+    "legs": "attack-west.layer-legs.png",
+    "off-upper": "attack-west.layer-off-upper.png",
+    "off-forearm": "attack-west.layer-off-forearm.png",
+    "off-hand": "attack-west.layer-off-hand.png",
+    "torso": "attack-west.layer-torso.png",
+    "head": "attack-west.layer-head.png",
+    "neck": "attack-west.layer-neck.png",
+    "accessory": "attack-west.layer-accessory.png",
+    "main-upper": "attack-west.layer-main-upper.png",
+    "main-forearm": "attack-west.layer-main-forearm.png",
+    "weapon": "attack-west.layer-weapon.png",
+    "main-hand": "attack-west.layer-main-hand.png"
+  },
+  "phases": [
+    "ready",
+    "anticipate",
+    "windup",
+    "strike",
+    "follow",
+    "settle",
+    "recover",
+    "ready"
+  ],
+  "events": [
+    {
+      "frame": 3,
+      "type": "impact_window_start"
+    },
+    {
+      "frame": 4,
+      "type": "impact_window_end"
+    }
+  ]
+}

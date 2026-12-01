@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "clip_id": "attack",
+  "direction": "north",
+  "image": "crownless-knight-attack-north.png",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor_px": [
+    32,
+    44
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          31
+        ],
+        "weapon_tip": [
+          49,
+          15
+        ],
+        "weapon_pommel": [
+          35,
+          35
+        ],
+        "shoulder": [
+          38,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          40,
+          32
+        ],
+        "weapon_tip": [
+          56,
+          42
+        ],
+        "weapon_pommel": [
+          36,
+          30
+        ],
+        "shoulder": [
+          39,
+          31
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 145,
+      "sockets_px": {
+        "hand_main": [
+          41,
+          27
+        ],
+        "weapon_tip": [
+          60,
+          23
+        ],
+        "weapon_pommel": [
+          36,
+          28
+        ],
+        "shoulder": [
+          39,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 45,
+      "sockets_px": {
+        "hand_main": [
+          37,
+          21
+        ],
+        "weapon_tip": [
+          35,
+          2
+        ],
+        "weapon_pommel": [
+          37,
+          26
+        ],
+        "shoulder": [
+          38,
+          28
+        ]
+      }
+    },
+    {
+      "rect": [
+        256,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 65,
+      "sockets_px": {
+        "hand_main": [
+          27,
+          22
+        ],
+        "weapon_tip": [
+          10,
+          15
+        ],
+        "weapon_pommel": [
+          32,
+          24
+        ],
+        "shoulder": [
+          36,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        320,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          25,
+          28
+        ],
+        "weapon_tip": [
+          6,
+          28
+        ],
+        "weapon_pommel": [
+          30,
+          28
+        ],
+        "shoulder": [
+          37,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        384,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 115,
+      "sockets_px": {
+        "hand_main": [
+          37,
+          31
+        ],
+        "weapon_tip": [
+          43,
+          13
+        ],
+        "weapon_pommel": [
+          35,
+          36
+        ],
+        "shoulder": [
+          38,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        448,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 125,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          31
+        ],
+        "weapon_tip": [
+          49,
+          15
+        ],
+        "weapon_pommel": [
+          35,
+          35
+        ],
+        "shoulder": [
+          38,
+          30
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "crownless-knight-attack-north.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "crownless-knight-attack-north.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "crownless-knight-attack-north.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "crownless-knight-attack-north.layer-far-arm.png"
+    },
+    {
+      "id": "back-weapon",
+      "file": "crownless-knight-attack-north.layer-back-weapon.png"
+    },
+    {
+      "id": "torso",
+      "file": "crownless-knight-attack-north.layer-torso.png"
+    },
+    {
+      "id": "profile",
+      "file": "crownless-knight-attack-north.layer-profile.png"
+    },
+    {
+      "id": "head",
+      "file": "crownless-knight-attack-north.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "crownless-knight-attack-north.layer-neck.png"
+    },
+    {
+      "id": "accessory",
+      "file": "crownless-knight-attack-north.layer-accessory.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "crownless-knight-attack-north.layer-near-arm.png"
+    },
+    {
+      "id": "front-weapon",
+      "file": "crownless-knight-attack-north.layer-front-weapon.png"
+    },
+    {
+      "id": "grip",
+      "file": "crownless-knight-attack-north.layer-grip.png"
+    }
+  ],
+  "phases": [
+    "ready",
+    "anticipation",
+    "windup",
+    "strike",
+    "follow-through",
+    "settle",
+    "recover",
+    "ready"
+  ],
+  "events": [
+    {
+      "frame": 3,
+      "type": "impact_window_start"
+    },
+    {
+      "frame": 4,
+      "type": "impact_window_end"
+    }
+  ],
+  "hitstop_hint_ms": 45,
+  "fx_sheet": "crownless-knight-attack-north.fx.png",
+  "weapon": "greatsword",
+  "weapon_reach_px": 19
+}

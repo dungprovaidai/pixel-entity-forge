@@ -1,0 +1,107 @@
+{
+  "sword": {
+    "status": "PASS",
+    "counts": {
+      "assets": 1,
+      "sheets": 12,
+      "frames": 80
+    },
+    "errors": [],
+    "warnings": [
+      "sword-holder/idle/south: 2/4 unique frames (holds may be intentional)",
+      "sword-holder/walk/south: 7/8 unique frames (holds may be intentional)",
+      "sword-holder/attack/south: 7/8 unique frames (holds may be intentional)",
+      "sword-holder/idle/east: 2/4 unique frames (holds may be intentional)",
+      "sword-holder/walk/east: 7/8 unique frames (holds may be intentional)",
+      "sword-holder/attack/east: 7/8 unique frames (holds may be intentional)",
+      "sword-holder/idle/north: 2/4 unique frames (holds may be intentional)",
+      "sword-holder/walk/north: 7/8 unique frames (holds may be intentional)",
+      "sword-holder/attack/north: 7/8 unique frames (holds may be intentional)",
+      "sword-holder/idle/west: 2/4 unique frames (holds may be intentional)",
+      "sword-holder/walk/west: 7/8 unique frames (holds may be intentional)",
+      "sword-holder/attack/west: 7/8 unique frames (holds may be intentional)"
+    ],
+    "details": [
+      {
+        "id": "sword-holder",
+        "visible_colors": 16,
+        "bounds_px": [
+          12,
+          17,
+          44,
+          45
+        ]
+      }
+    ]
+  },
+  "greatsword": {
+    "status": "PASS",
+    "counts": {
+      "assets": 1,
+      "sheets": 12,
+      "frames": 80
+    },
+    "errors": [],
+    "warnings": [
+      "greatsword-holder/idle/south: 2/4 unique frames (holds may be intentional)",
+      "greatsword-holder/walk/south: 7/8 unique frames (holds may be intentional)",
+      "greatsword-holder/attack/south: 7/8 unique frames (holds may be intentional)",
+      "greatsword-holder/idle/east: 2/4 unique frames (holds may be intentional)",
+      "greatsword-holder/walk/east: 7/8 unique frames (holds may be intentional)",
+      "greatsword-holder/attack/east: 7/8 unique frames (holds may be intentional)",
+      "greatsword-holder/idle/north: 2/4 unique frames (holds may be intentional)",
+      "greatsword-holder/walk/north: 7/8 unique frames (holds may be intentional)",
+      "greatsword-holder/attack/north: 7/8 unique frames (holds may be intentional)",
+      "greatsword-holder/idle/west: 2/4 unique frames (holds may be intentional)",
+      "greatsword-holder/walk/west: 7/8 unique frames (holds may be intentional)",
+      "greatsword-holder/attack/west: 7/8 unique frames (holds may be intentional)"
+    ],
+    "details": [
+      {
+        "id": "greatsword-holder",
+        "visible_colors": 16,
+        "bounds_px": [
+          10,
+          17,
+          42,
+          46
+        ]
+      }
+    ]
+  },
+  "spear": {
+    "status": "PASS",
+    "counts": {
+      "assets": 1,
+      "sheets": 12,
+      "frames": 80
+    },
+    "errors": [],
+    "warnings": [
+      "spear-holder/idle/south: 2/4 unique frames (holds may be intentional)",
+      "spear-holder/walk/south: 7/8 unique frames (holds may be intentional)",
+      "spear-holder/attack/south: 6/8 unique frames (holds may be intentional)",
+      "spear-holder/idle/east: 2/4 unique frames (holds may be intentional)",
+      "spear-holder/walk/east: 7/8 unique frames (holds may be intentional)",
+      "spear-holder/attack/east: 6/8 unique frames (holds may be intentional)",
+      "spear-holder/idle/north: 2/4 unique frames (holds may be intentional)",
+      "spear-holder/walk/north: 7/8 unique frames (holds may be intentional)",
+      "spear-holder/attack/north: 6/8 unique frames (holds may be intentional)",
+      "spear-holder/idle/west: 2/4 unique frames (holds may be intentional)",
+      "spear-holder/walk/west: 7/8 unique frames (holds may be intentional)",
+      "spear-holder/attack/west: 6/8 unique frames (holds may be intentional)"
+    ],
+    "details": [
+      {
+        "id": "spear-holder",
+        "visible_colors": 15,
+        "bounds_px": [
+          23,
+          17,
+          42,
+          52
+        ]
+      }
+    ]
+  }
+}

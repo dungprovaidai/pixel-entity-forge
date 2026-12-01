@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "clip_id": "run",
+  "direction": "west",
+  "image": "ironjaw-hound-run-west.png",
+  "frame_size": [
+    64,
+    48
+  ],
+  "anchor_px": [
+    32,
+    39
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        48
+      ],
+      "duration_ms": 90,
+      "sockets_px": {
+        "jaw_tip": [
+          14,
+          24
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        48
+      ],
+      "duration_ms": 90,
+      "sockets_px": {
+        "jaw_tip": [
+          14,
+          23
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        48
+      ],
+      "duration_ms": 90,
+      "sockets_px": {
+        "jaw_tip": [
+          14,
+          22
+        ]
+      }
+    },
+    {
+      "rect": [
+        192,
+        0,
+        64,
+        48
+      ],
+      "duration_ms": 90,
+      "sockets_px": {
+        "jaw_tip": [
+          14,
+          23
+        ]
+      }
+    },
+    {
+      "rect": [
+        256,
+        0,
+        64,
+        48
+      ],
+      "duration_ms": 90,
+      "sockets_px": {
+        "jaw_tip": [
+          14,
+          24
+        ]
+      }
+    },
+    {
+      "rect": [
+        320,
+        0,
+        64,
+        48
+      ],
+      "duration_ms": 90,
+      "sockets_px": {
+        "jaw_tip": [
+          14,
+          23
+        ]
+      }
+    },
+    {
+      "rect": [
+        384,
+        0,
+        64,
+        48
+      ],
+      "duration_ms": 90,
+      "sockets_px": {
+        "jaw_tip": [
+          14,
+          22
+        ]
+      }
+    },
+    {
+      "rect": [
+        448,
+        0,
+        64,
+        48
+      ],
+      "duration_ms": 90,
+      "sockets_px": {
+        "jaw_tip": [
+          14,
+          23
+        ]
+      }
+    }
+  ]
+}

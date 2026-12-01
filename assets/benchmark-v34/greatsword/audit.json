@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "counts": {
+    "assets": 1,
+    "sheets": 1,
+    "frames": 12
+  },
+  "errors": [],
+  "warnings": [
+    "greatsword-handcraft/attack/east: 11/12 unique frames (holds may be intentional)"
+  ],
+  "details": [
+    {
+      "id": "greatsword-handcraft",
+      "visible_colors": 20,
+      "bounds_px": [
+        27,
+        21,
+        64,
+        49
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "clip_id": "interact",
+  "direction": "east",
+  "image": "dune-raider-interact-east.png",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor_px": [
+    32,
+    44
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 140,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          35
+        ],
+        "weapon_tip": [
+          49,
+          27
+        ],
+        "weapon_pommel": [
+          33,
+          38
+        ],
+        "shoulder": [
+          35,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          39,
+          36
+        ],
+        "weapon_tip": [
+          50,
+          28
+        ],
+        "weapon_pommel": [
+          34,
+          39
+        ],
+        "shoulder": [
+          36,
+          31
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 220,
+      "sockets_px": {
+        "hand_main": [
+          39,
+          36
+        ],
+        "weapon_tip": [
+          50,
+          28
+        ],
+        "weapon_pommel": [
+          34,
+          39
+        ],
+        "shoulder": [
+          36,
+          31
+        ]
+      }
+    },
+    {
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 140,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          35
+        ],
+        "weapon_tip": [
+          49,
+          27
+        ],
+        "weapon_pommel": [
+          33,
+          38
+        ],
+        "shoulder": [
+          35,
+          30
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "dune-raider-interact-east.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "dune-raider-interact-east.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "dune-raider-interact-east.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "dune-raider-interact-east.layer-far-arm.png"
+    },
+    {
+      "id": "back-weapon",
+      "file": "dune-raider-interact-east.layer-back-weapon.png"
+    },
+    {
+      "id": "torso",
+      "file": "dune-raider-interact-east.layer-torso.png"
+    },
+    {
+      "id": "profile",
+      "file": "dune-raider-interact-east.layer-profile.png"
+    },
+    {
+      "id": "head",
+      "file": "dune-raider-interact-east.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "dune-raider-interact-east.layer-neck.png"
+    },
+    {
+      "id": "accessory",
+      "file": "dune-raider-interact-east.layer-accessory.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "dune-raider-interact-east.layer-near-arm.png"
+    },
+    {
+      "id": "front-weapon",
+      "file": "dune-raider-interact-east.layer-front-weapon.png"
+    },
+    {
+      "id": "grip",
+      "file": "dune-raider-interact-east.layer-grip.png"
+    }
+  ]
+}

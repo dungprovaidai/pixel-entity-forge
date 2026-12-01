@@ -1,0 +1,883 @@
+{
+  "schema_version": 1,
+  "clip_id": "attack",
+  "direction": "east",
+  "image": "attack-east.png",
+  "frame_size": [
+    80,
+    72
+  ],
+  "anchor_px": [
+    36,
+    48
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        80,
+        72
+      ],
+      "duration_ms": 130,
+      "sockets_px": {
+        "grip": [
+          44,
+          36
+        ],
+        "off_grip": [
+          40,
+          39
+        ],
+        "tip": [
+          58,
+          26
+        ],
+        "guard": [
+          47,
+          34
+        ],
+        "pommel": [
+          40,
+          39
+        ],
+        "shoulder": [
+          37,
+          32
+        ],
+        "elbow": [
+          39,
+          36
+        ],
+        "off_shoulder": [
+          32,
+          32
+        ],
+        "off_elbow": [
+          30,
+          36
+        ],
+        "off_hand": [
+          29,
+          40
+        ],
+        "foot_anchor": [
+          36,
+          48
+        ],
+        "rear_foot": [
+          31,
+          48
+        ],
+        "front_foot": [
+          40,
+          48
+        ],
+        "wrist": [
+          43,
+          36
+        ],
+        "off_wrist": [
+          30,
+          39
+        ]
+      }
+    },
+    {
+      "rect": [
+        80,
+        0,
+        80,
+        72
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "grip": [
+          40,
+          35
+        ],
+        "off_grip": [
+          39,
+          40
+        ],
+        "tip": [
+          44,
+          19
+        ],
+        "guard": [
+          41,
+          31
+        ],
+        "pommel": [
+          39,
+          40
+        ],
+        "shoulder": [
+          35,
+          34
+        ],
+        "elbow": [
+          36,
+          38
+        ],
+        "off_shoulder": [
+          30,
+          34
+        ],
+        "off_elbow": [
+          28,
+          37
+        ],
+        "off_hand": [
+          30,
+          41
+        ],
+        "foot_anchor": [
+          36,
+          48
+        ],
+        "rear_foot": [
+          30,
+          48
+        ],
+        "front_foot": [
+          41,
+          48
+        ],
+        "wrist": [
+          39,
+          36
+        ],
+        "off_wrist": [
+          29,
+          40
+        ]
+      }
+    },
+    {
+      "rect": [
+        160,
+        0,
+        80,
+        72
+      ],
+      "duration_ms": 85,
+      "sockets_px": {
+        "grip": [
+          41,
+          24
+        ],
+        "off_grip": [
+          43,
+          29
+        ],
+        "tip": [
+          35,
+          8
+        ],
+        "guard": [
+          40,
+          20
+        ],
+        "pommel": [
+          43,
+          29
+        ],
+        "shoulder": [
+          35,
+          32
+        ],
+        "elbow": [
+          38,
+          27
+        ],
+        "off_shoulder": [
+          30,
+          32
+        ],
+        "off_elbow": [
+          28,
+          35
+        ],
+        "off_hand": [
+          31,
+          39
+        ],
+        "foot_anchor": [
+          36,
+          48
+        ],
+        "rear_foot": [
+          30,
+          48
+        ],
+        "front_foot": [
+          41,
+          48
+        ],
+        "wrist": [
+          40,
+          25
+        ],
+        "off_wrist": [
+          30,
+          38
+        ]
+      }
+    },
+    {
+      "rect": [
+        240,
+        0,
+        80,
+        72
+      ],
+      "duration_ms": 120,
+      "sockets_px": {
+        "grip": [
+          28,
+          25
+        ],
+        "off_grip": [
+          32,
+          28
+        ],
+        "tip": [
+          13,
+          16
+        ],
+        "guard": [
+          25,
+          23
+        ],
+        "pommel": [
+          32,
+          28
+        ],
+        "shoulder": [
+          34,
+          32
+        ],
+        "elbow": [
+          30,
+          29
+        ],
+        "off_shoulder": [
+          29,
+          32
+        ],
+        "off_elbow": [
+          30,
+          36
+        ],
+        "off_hand": [
+          34,
+          38
+        ],
+        "foot_anchor": [
+          36,
+          48
+        ],
+        "rear_foot": [
+          30,
+          48
+        ],
+        "front_foot": [
+          41,
+          48
+        ],
+        "wrist": [
+          29,
+          26
+        ],
+        "off_wrist": [
+          33,
+          37
+        ]
+      }
+    },
+    {
+      "rect": [
+        320,
+        0,
+        80,
+        72
+      ],
+      "duration_ms": 35,
+      "sockets_px": {
+        "grip": [
+          42,
+          26
+        ],
+        "off_grip": [
+          40,
+          31
+        ],
+        "tip": [
+          49,
+          11
+        ],
+        "guard": [
+          44,
+          22
+        ],
+        "pommel": [
+          40,
+          31
+        ],
+        "shoulder": [
+          38,
+          32
+        ],
+        "elbow": [
+          39,
+          28
+        ],
+        "off_shoulder": [
+          33,
+          32
+        ],
+        "off_elbow": [
+          32,
+          36
+        ],
+        "off_hand": [
+          30,
+          40
+        ],
+        "foot_anchor": [
+          36,
+          48
+        ],
+        "rear_foot": [
+          30,
+          48
+        ],
+        "front_foot": [
+          43,
+          48
+        ],
+        "wrist": [
+          41,
+          27
+        ],
+        "off_wrist": [
+          31,
+          39
+        ]
+      }
+    },
+    {
+      "rect": [
+        400,
+        0,
+        80,
+        72
+      ],
+      "duration_ms": 45,
+      "sockets_px": {
+        "grip": [
+          48,
+          35
+        ],
+        "off_grip": [
+          43,
+          36
+        ],
+        "tip": [
+          65,
+          31
+        ],
+        "guard": [
+          52,
+          34
+        ],
+        "pommel": [
+          43,
+          36
+        ],
+        "shoulder": [
+          41,
+          33
+        ],
+        "elbow": [
+          45,
+          32
+        ],
+        "off_shoulder": [
+          36,
+          33
+        ],
+        "off_elbow": [
+          33,
+          35
+        ],
+        "off_hand": [
+          31,
+          39
+        ],
+        "foot_anchor": [
+          36,
+          48
+        ],
+        "rear_foot": [
+          30,
+          48
+        ],
+        "front_foot": [
+          45,
+          48
+        ],
+        "wrist": [
+          47,
+          34
+        ],
+        "off_wrist": [
+          32,
+          38
+        ]
+      }
+    },
+    {
+      "rect": [
+        480,
+        0,
+        80,
+        72
+      ],
+      "duration_ms": 75,
+      "sockets_px": {
+        "grip": [
+          49,
+          39
+        ],
+        "off_grip": [
+          44,
+          37
+        ],
+        "tip": [
+          65,
+          46
+        ],
+        "guard": [
+          53,
+          41
+        ],
+        "pommel": [
+          44,
+          37
+        ],
+        "shoulder": [
+          43,
+          36
+        ],
+        "elbow": [
+          45,
+          39
+        ],
+        "off_shoulder": [
+          38,
+          36
+        ],
+        "off_elbow": [
+          35,
+          34
+        ],
+        "off_hand": [
+          33,
+          38
+        ],
+        "foot_anchor": [
+          36,
+          48
+        ],
+        "rear_foot": [
+          30,
+          48
+        ],
+        "front_foot": [
+          46,
+          48
+        ],
+        "wrist": [
+          48,
+          39
+        ],
+        "off_wrist": [
+          34,
+          37
+        ]
+      }
+    },
+    {
+      "rect": [
+        560,
+        0,
+        80,
+        72
+      ],
+      "duration_ms": 90,
+      "sockets_px": {
+        "grip": [
+          46,
+          38
+        ],
+        "off_grip": [
+          42,
+          36
+        ],
+        "tip": [
+          61,
+          46
+        ],
+        "guard": [
+          50,
+          40
+        ],
+        "pommel": [
+          42,
+          36
+        ],
+        "shoulder": [
+          41,
+          35
+        ],
+        "elbow": [
+          42,
+          39
+        ],
+        "off_shoulder": [
+          36,
+          35
+        ],
+        "off_elbow": [
+          32,
+          36
+        ],
+        "off_hand": [
+          32,
+          40
+        ],
+        "foot_anchor": [
+          36,
+          48
+        ],
+        "rear_foot": [
+          31,
+          48
+        ],
+        "front_foot": [
+          45,
+          48
+        ],
+        "wrist": [
+          45,
+          38
+        ],
+        "off_wrist": [
+          32,
+          39
+        ]
+      }
+    },
+    {
+      "rect": [
+        640,
+        0,
+        80,
+        72
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "grip": [
+          45,
+          38
+        ],
+        "off_grip": [
+          40,
+          37
+        ],
+        "tip": [
+          61,
+          42
+        ],
+        "guard": [
+          49,
+          39
+        ],
+        "pommel": [
+          40,
+          37
+        ],
+        "shoulder": [
+          39,
+          33
+        ],
+        "elbow": [
+          41,
+          37
+        ],
+        "off_shoulder": [
+          34,
+          33
+        ],
+        "off_elbow": [
+          32,
+          36
+        ],
+        "off_hand": [
+          30,
+          40
+        ],
+        "foot_anchor": [
+          36,
+          48
+        ],
+        "rear_foot": [
+          31,
+          48
+        ],
+        "front_foot": [
+          42,
+          48
+        ],
+        "wrist": [
+          44,
+          37
+        ],
+        "off_wrist": [
+          31,
+          39
+        ]
+      }
+    },
+    {
+      "rect": [
+        720,
+        0,
+        80,
+        72
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "grip": [
+          44,
+          36
+        ],
+        "off_grip": [
+          40,
+          39
+        ],
+        "tip": [
+          58,
+          26
+        ],
+        "guard": [
+          47,
+          34
+        ],
+        "pommel": [
+          40,
+          39
+        ],
+        "shoulder": [
+          37,
+          32
+        ],
+        "elbow": [
+          39,
+          36
+        ],
+        "off_shoulder": [
+          32,
+          32
+        ],
+        "off_elbow": [
+          30,
+          36
+        ],
+        "off_hand": [
+          29,
+          40
+        ],
+        "foot_anchor": [
+          36,
+          48
+        ],
+        "rear_foot": [
+          31,
+          48
+        ],
+        "front_foot": [
+          40,
+          48
+        ],
+        "wrist": [
+          43,
+          36
+        ],
+        "off_wrist": [
+          30,
+          39
+        ]
+      }
+    }
+  ],
+  "phases": [
+    "ready",
+    "load",
+    "raise",
+    "windup",
+    "cut",
+    "strike",
+    "follow",
+    "settle",
+    "recover",
+    "ready"
+  ],
+  "events": [
+    {
+      "frame": 5,
+      "type": "impact_window_start"
+    },
+    {
+      "frame": 6,
+      "type": "impact_window_end"
+    }
+  ],
+  "layer_order_by_frame": [
+    [
+      "cape",
+      "rear-leg",
+      "far-arm",
+      "far-glove",
+      "front-leg",
+      "chest",
+      "near-arm",
+      "head",
+      "weapon",
+      "near-glove"
+    ],
+    [
+      "cape",
+      "rear-leg",
+      "far-arm",
+      "far-glove",
+      "front-leg",
+      "chest",
+      "near-arm",
+      "head",
+      "weapon",
+      "near-glove"
+    ],
+    [
+      "cape",
+      "rear-leg",
+      "far-arm",
+      "far-glove",
+      "front-leg",
+      "chest",
+      "near-arm",
+      "head",
+      "weapon",
+      "near-glove"
+    ],
+    [
+      "cape",
+      "rear-leg",
+      "far-arm",
+      "far-glove",
+      "front-leg",
+      "chest",
+      "near-arm",
+      "weapon",
+      "head",
+      "near-glove"
+    ],
+    [
+      "cape",
+      "rear-leg",
+      "far-arm",
+      "far-glove",
+      "front-leg",
+      "chest",
+      "near-arm",
+      "head",
+      "weapon",
+      "near-glove"
+    ],
+    [
+      "cape",
+      "rear-leg",
+      "far-arm",
+      "far-glove",
+      "front-leg",
+      "chest",
+      "near-arm",
+      "head",
+      "weapon",
+      "near-glove"
+    ],
+    [
+      "cape",
+      "rear-leg",
+      "far-arm",
+      "far-glove",
+      "front-leg",
+      "chest",
+      "near-arm",
+      "head",
+      "weapon",
+      "near-glove"
+    ],
+    [
+      "cape",
+      "rear-leg",
+      "far-arm",
+      "far-glove",
+      "front-leg",
+      "chest",
+      "near-arm",
+      "head",
+      "weapon",
+      "near-glove"
+    ],
+    [
+      "cape",
+      "rear-leg",
+      "far-arm",
+      "far-glove",
+      "front-leg",
+      "chest",
+      "near-arm",
+      "head",
+      "weapon",
+      "near-glove"
+    ],
+    [
+      "cape",
+      "rear-leg",
+      "far-arm",
+      "far-glove",
+      "front-leg",
+      "chest",
+      "near-arm",
+      "head",
+      "weapon",
+      "near-glove"
+    ]
+  ],
+  "layer_files": {
+    "cape": "attack-east.layer-cape.png",
+    "rear-leg": "attack-east.layer-rear-leg.png",
+    "far-arm": "attack-east.layer-far-arm.png",
+    "far-glove": "attack-east.layer-far-glove.png",
+    "front-leg": "attack-east.layer-front-leg.png",
+    "chest": "attack-east.layer-chest.png",
+    "near-arm": "attack-east.layer-near-arm.png",
+    "head": "attack-east.layer-head.png",
+    "weapon": "attack-east.layer-weapon.png",
+    "near-glove": "attack-east.layer-near-glove.png"
+  }
+}

@@ -1,0 +1,701 @@
+{
+  "schema_version": 1,
+  "alpha_policy": "binary",
+  "style": "outlined-adventure-v2",
+  "palette": [
+    "#191722",
+    "#24535a",
+    "#263d36",
+    "#302c3c",
+    "#344a39",
+    "#392731",
+    "#42928c",
+    "#434c60",
+    "#473659",
+    "#494554",
+    "#503638",
+    "#52765b",
+    "#64794e",
+    "#673040",
+    "#674339",
+    "#696576",
+    "#785d95",
+    "#78899b",
+    "#84553f",
+    "#8d8c8b",
+    "#93613b",
+    "#97919d",
+    "#99d6bf",
+    "#9bb96b",
+    "#9bc9d8",
+    "#9ce9de",
+    "#9eae68",
+    "#a45340",
+    "#a66f4e",
+    "#b6755d",
+    "#b94f43",
+    "#bd97d3",
+    "#bdcdd5",
+    "#c1c5b2",
+    "#c38a55",
+    "#d26777",
+    "#d58b5a",
+    "#d9aa58",
+    "#e4aa78",
+    "#e6d477",
+    "#ee845d",
+    "#eee3b7",
+    "#efc1fa",
+    "#f0e8cf",
+    "#f1ecdc",
+    "#f2bb69",
+    "#ffd099",
+    "#ffe6a0"
+  ],
+  "assets": [
+    {
+      "id": "ember-mimic",
+      "kind": "monster",
+      "file": "ember-mimic.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        29
+      ],
+      "source": "scripts/creature_lab.py",
+      "clips": [
+        "ember-mimic-idle.json",
+        "ember-mimic-attack.json"
+      ]
+    },
+    {
+      "id": "mossback-scarab",
+      "kind": "monster",
+      "file": "mossback-scarab.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        29
+      ],
+      "source": "scripts/creature_lab.py",
+      "clips": [
+        "mossback-scarab-walk.json"
+      ]
+    },
+    {
+      "id": "bonehound",
+      "kind": "monster",
+      "file": "bonehound.png",
+      "size": [
+        48,
+        32
+      ],
+      "anchor_px": [
+        24,
+        30
+      ],
+      "source": "scripts/creature_lab.py",
+      "clips": [
+        "bonehound-idle.json",
+        "bonehound-run.json"
+      ]
+    },
+    {
+      "id": "broken-iron",
+      "kind": "equipment",
+      "file": "broken-iron.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor_px": [
+        10,
+        25
+      ],
+      "source": "scripts/creature_lab.py",
+      "clips": []
+    },
+    {
+      "id": "tempered-steel",
+      "kind": "equipment",
+      "file": "tempered-steel.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor_px": [
+        10,
+        25
+      ],
+      "source": "scripts/creature_lab.py",
+      "clips": []
+    },
+    {
+      "id": "crownfall-relic",
+      "kind": "equipment",
+      "file": "crownfall-relic.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor_px": [
+        10,
+        25
+      ],
+      "source": "scripts/creature_lab.py",
+      "clips": []
+    },
+    {
+      "id": "scavenger-v2",
+      "kind": "character",
+      "file": "scavenger-v2.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        29
+      ],
+      "source": "scripts/pose_engine.py",
+      "clips": [
+        "scavenger-v2-idle-south.json",
+        "scavenger-v2-walk-south.json",
+        "scavenger-v2-run-south.json",
+        "scavenger-v2-attack-south.json",
+        "scavenger-v2-interact-south.json",
+        "scavenger-v2-hurt-south.json",
+        "scavenger-v2-idle-north.json",
+        "scavenger-v2-walk-north.json",
+        "scavenger-v2-run-north.json",
+        "scavenger-v2-attack-north.json",
+        "scavenger-v2-interact-north.json",
+        "scavenger-v2-hurt-north.json",
+        "scavenger-v2-idle-east.json",
+        "scavenger-v2-walk-east.json",
+        "scavenger-v2-run-east.json",
+        "scavenger-v2-attack-east.json",
+        "scavenger-v2-interact-east.json",
+        "scavenger-v2-hurt-east.json",
+        "scavenger-v2-idle-west.json",
+        "scavenger-v2-walk-west.json",
+        "scavenger-v2-run-west.json",
+        "scavenger-v2-attack-west.json",
+        "scavenger-v2-interact-west.json",
+        "scavenger-v2-hurt-west.json"
+      ],
+      "required_clips": [
+        {
+          "id": "idle",
+          "direction": "south"
+        },
+        {
+          "id": "walk",
+          "direction": "south"
+        },
+        {
+          "id": "run",
+          "direction": "south"
+        },
+        {
+          "id": "attack",
+          "direction": "south"
+        },
+        {
+          "id": "interact",
+          "direction": "south"
+        },
+        {
+          "id": "hurt",
+          "direction": "south"
+        },
+        {
+          "id": "idle",
+          "direction": "north"
+        },
+        {
+          "id": "walk",
+          "direction": "north"
+        },
+        {
+          "id": "run",
+          "direction": "north"
+        },
+        {
+          "id": "attack",
+          "direction": "north"
+        },
+        {
+          "id": "interact",
+          "direction": "north"
+        },
+        {
+          "id": "hurt",
+          "direction": "north"
+        },
+        {
+          "id": "idle",
+          "direction": "east"
+        },
+        {
+          "id": "walk",
+          "direction": "east"
+        },
+        {
+          "id": "run",
+          "direction": "east"
+        },
+        {
+          "id": "attack",
+          "direction": "east"
+        },
+        {
+          "id": "interact",
+          "direction": "east"
+        },
+        {
+          "id": "hurt",
+          "direction": "east"
+        },
+        {
+          "id": "idle",
+          "direction": "west"
+        },
+        {
+          "id": "walk",
+          "direction": "west"
+        },
+        {
+          "id": "run",
+          "direction": "west"
+        },
+        {
+          "id": "attack",
+          "direction": "west"
+        },
+        {
+          "id": "interact",
+          "direction": "west"
+        },
+        {
+          "id": "hurt",
+          "direction": "west"
+        }
+      ],
+      "palette": [
+        "#191722",
+        "#24535a",
+        "#302c3c",
+        "#344a39",
+        "#392731",
+        "#42928c",
+        "#434c60",
+        "#473659",
+        "#494554",
+        "#503638",
+        "#64794e",
+        "#673040",
+        "#674339",
+        "#696576",
+        "#785d95",
+        "#78899b",
+        "#84553f",
+        "#8d8c8b",
+        "#93613b",
+        "#97919d",
+        "#99d6bf",
+        "#9ce9de",
+        "#9eae68",
+        "#a45340",
+        "#a66f4e",
+        "#b6755d",
+        "#b94f43",
+        "#bd97d3",
+        "#bdcdd5",
+        "#c1c5b2",
+        "#c38a55",
+        "#d58b5a",
+        "#d9aa58",
+        "#e4aa78",
+        "#ee845d",
+        "#efc1fa",
+        "#f0e8cf",
+        "#f1ecdc",
+        "#f2bb69",
+        "#ffd099",
+        "#ffe6a0"
+      ],
+      "config": "scavenger-v2-config.json"
+    },
+    {
+      "id": "crownless-knight",
+      "kind": "character",
+      "file": "crownless-knight.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        29
+      ],
+      "source": "scripts/pose_engine.py",
+      "clips": [
+        "crownless-knight-idle-south.json",
+        "crownless-knight-walk-south.json",
+        "crownless-knight-run-south.json",
+        "crownless-knight-attack-south.json",
+        "crownless-knight-interact-south.json",
+        "crownless-knight-hurt-south.json",
+        "crownless-knight-idle-north.json",
+        "crownless-knight-walk-north.json",
+        "crownless-knight-run-north.json",
+        "crownless-knight-attack-north.json",
+        "crownless-knight-interact-north.json",
+        "crownless-knight-hurt-north.json",
+        "crownless-knight-idle-east.json",
+        "crownless-knight-walk-east.json",
+        "crownless-knight-run-east.json",
+        "crownless-knight-attack-east.json",
+        "crownless-knight-interact-east.json",
+        "crownless-knight-hurt-east.json",
+        "crownless-knight-idle-west.json",
+        "crownless-knight-walk-west.json",
+        "crownless-knight-run-west.json",
+        "crownless-knight-attack-west.json",
+        "crownless-knight-interact-west.json",
+        "crownless-knight-hurt-west.json"
+      ],
+      "required_clips": [
+        {
+          "id": "idle",
+          "direction": "south"
+        },
+        {
+          "id": "walk",
+          "direction": "south"
+        },
+        {
+          "id": "run",
+          "direction": "south"
+        },
+        {
+          "id": "attack",
+          "direction": "south"
+        },
+        {
+          "id": "interact",
+          "direction": "south"
+        },
+        {
+          "id": "hurt",
+          "direction": "south"
+        },
+        {
+          "id": "idle",
+          "direction": "north"
+        },
+        {
+          "id": "walk",
+          "direction": "north"
+        },
+        {
+          "id": "run",
+          "direction": "north"
+        },
+        {
+          "id": "attack",
+          "direction": "north"
+        },
+        {
+          "id": "interact",
+          "direction": "north"
+        },
+        {
+          "id": "hurt",
+          "direction": "north"
+        },
+        {
+          "id": "idle",
+          "direction": "east"
+        },
+        {
+          "id": "walk",
+          "direction": "east"
+        },
+        {
+          "id": "run",
+          "direction": "east"
+        },
+        {
+          "id": "attack",
+          "direction": "east"
+        },
+        {
+          "id": "interact",
+          "direction": "east"
+        },
+        {
+          "id": "hurt",
+          "direction": "east"
+        },
+        {
+          "id": "idle",
+          "direction": "west"
+        },
+        {
+          "id": "walk",
+          "direction": "west"
+        },
+        {
+          "id": "run",
+          "direction": "west"
+        },
+        {
+          "id": "attack",
+          "direction": "west"
+        },
+        {
+          "id": "interact",
+          "direction": "west"
+        },
+        {
+          "id": "hurt",
+          "direction": "west"
+        }
+      ],
+      "palette": [
+        "#191722",
+        "#24535a",
+        "#302c3c",
+        "#344a39",
+        "#392731",
+        "#42928c",
+        "#434c60",
+        "#473659",
+        "#494554",
+        "#503638",
+        "#64794e",
+        "#673040",
+        "#674339",
+        "#696576",
+        "#785d95",
+        "#78899b",
+        "#84553f",
+        "#8d8c8b",
+        "#93613b",
+        "#97919d",
+        "#99d6bf",
+        "#9ce9de",
+        "#9eae68",
+        "#a45340",
+        "#a66f4e",
+        "#b6755d",
+        "#b94f43",
+        "#bd97d3",
+        "#bdcdd5",
+        "#c1c5b2",
+        "#c38a55",
+        "#d58b5a",
+        "#d9aa58",
+        "#e4aa78",
+        "#ee845d",
+        "#efc1fa",
+        "#f0e8cf",
+        "#f1ecdc",
+        "#f2bb69",
+        "#ffd099",
+        "#ffe6a0"
+      ],
+      "config": "crownless-knight-config.json"
+    },
+    {
+      "id": "dune-oracle",
+      "kind": "character",
+      "file": "dune-oracle.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor_px": [
+        16,
+        29
+      ],
+      "source": "scripts/pose_engine.py",
+      "clips": [
+        "dune-oracle-idle-south.json",
+        "dune-oracle-walk-south.json",
+        "dune-oracle-run-south.json",
+        "dune-oracle-attack-south.json",
+        "dune-oracle-interact-south.json",
+        "dune-oracle-hurt-south.json",
+        "dune-oracle-idle-north.json",
+        "dune-oracle-walk-north.json",
+        "dune-oracle-run-north.json",
+        "dune-oracle-attack-north.json",
+        "dune-oracle-interact-north.json",
+        "dune-oracle-hurt-north.json",
+        "dune-oracle-idle-east.json",
+        "dune-oracle-walk-east.json",
+        "dune-oracle-run-east.json",
+        "dune-oracle-attack-east.json",
+        "dune-oracle-interact-east.json",
+        "dune-oracle-hurt-east.json",
+        "dune-oracle-idle-west.json",
+        "dune-oracle-walk-west.json",
+        "dune-oracle-run-west.json",
+        "dune-oracle-attack-west.json",
+        "dune-oracle-interact-west.json",
+        "dune-oracle-hurt-west.json"
+      ],
+      "required_clips": [
+        {
+          "id": "idle",
+          "direction": "south"
+        },
+        {
+          "id": "walk",
+          "direction": "south"
+        },
+        {
+          "id": "run",
+          "direction": "south"
+        },
+        {
+          "id": "attack",
+          "direction": "south"
+        },
+        {
+          "id": "interact",
+          "direction": "south"
+        },
+        {
+          "id": "hurt",
+          "direction": "south"
+        },
+        {
+          "id": "idle",
+          "direction": "north"
+        },
+        {
+          "id": "walk",
+          "direction": "north"
+        },
+        {
+          "id": "run",
+          "direction": "north"
+        },
+        {
+          "id": "attack",
+          "direction": "north"
+        },
+        {
+          "id": "interact",
+          "direction": "north"
+        },
+        {
+          "id": "hurt",
+          "direction": "north"
+        },
+        {
+          "id": "idle",
+          "direction": "east"
+        },
+        {
+          "id": "walk",
+          "direction": "east"
+        },
+        {
+          "id": "run",
+          "direction": "east"
+        },
+        {
+          "id": "attack",
+          "direction": "east"
+        },
+        {
+          "id": "interact",
+          "direction": "east"
+        },
+        {
+          "id": "hurt",
+          "direction": "east"
+        },
+        {
+          "id": "idle",
+          "direction": "west"
+        },
+        {
+          "id": "walk",
+          "direction": "west"
+        },
+        {
+          "id": "run",
+          "direction": "west"
+        },
+        {
+          "id": "attack",
+          "direction": "west"
+        },
+        {
+          "id": "interact",
+          "direction": "west"
+        },
+        {
+          "id": "hurt",
+          "direction": "west"
+        }
+      ],
+      "palette": [
+        "#191722",
+        "#24535a",
+        "#302c3c",
+        "#344a39",
+        "#392731",
+        "#42928c",
+        "#434c60",
+        "#473659",
+        "#494554",
+        "#503638",
+        "#64794e",
+        "#673040",
+        "#674339",
+        "#696576",
+        "#785d95",
+        "#78899b",
+        "#84553f",
+        "#8d8c8b",
+        "#93613b",
+        "#97919d",
+        "#99d6bf",
+        "#9ce9de",
+        "#9eae68",
+        "#a45340",
+        "#a66f4e",
+        "#b6755d",
+        "#b94f43",
+        "#bd97d3",
+        "#bdcdd5",
+        "#c1c5b2",
+        "#c38a55",
+        "#d58b5a",
+        "#d9aa58",
+        "#e4aa78",
+        "#ee845d",
+        "#efc1fa",
+        "#f0e8cf",
+        "#f1ecdc",
+        "#f2bb69",
+        "#ffd099",
+        "#ffe6a0"
+      ],
+      "config": "dune-oracle-config.json"
+    }
+  ]
+}

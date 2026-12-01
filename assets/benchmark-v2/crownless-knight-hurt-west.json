@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "clip_id": "hurt",
+  "direction": "west",
+  "image": "crownless-knight-hurt-west.png",
+  "frame_size": [
+    32,
+    32
+  ],
+  "anchor_px": [
+    16,
+    29
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 90,
+      "sockets_px": {
+        "hand_main": [
+          11,
+          19
+        ],
+        "hand_off": [
+          22,
+          20
+        ],
+        "head": [
+          16,
+          8
+        ],
+        "back": [
+          16,
+          16
+        ],
+        "effect_origin": [
+          11,
+          19
+        ]
+      }
+    },
+    {
+      "rect": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 110,
+      "sockets_px": {
+        "hand_main": [
+          11,
+          18
+        ],
+        "hand_off": [
+          22,
+          19
+        ],
+        "head": [
+          16,
+          7
+        ],
+        "back": [
+          16,
+          15
+        ],
+        "effect_origin": [
+          11,
+          18
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 170,
+      "sockets_px": {
+        "hand_main": [
+          10,
+          19
+        ],
+        "hand_off": [
+          21,
+          20
+        ],
+        "head": [
+          15,
+          8
+        ],
+        "back": [
+          15,
+          16
+        ],
+        "effect_origin": [
+          10,
+          19
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "crownless-knight-hurt-west.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "crownless-knight-hurt-west.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "crownless-knight-hurt-west.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "crownless-knight-hurt-west.layer-far-arm.png"
+    },
+    {
+      "id": "torso",
+      "file": "crownless-knight-hurt-west.layer-torso.png"
+    },
+    {
+      "id": "head",
+      "file": "crownless-knight-hurt-west.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "crownless-knight-hurt-west.layer-neck.png"
+    },
+    {
+      "id": "weapon",
+      "file": "crownless-knight-hurt-west.layer-weapon.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "crownless-knight-hurt-west.layer-near-arm.png"
+    },
+    {
+      "id": "accessory",
+      "file": "crownless-knight-hurt-west.layer-accessory.png"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "revision":"outlined-adventure-v1",
+  "projection":"top-down three-quarter adventure",
+  "tile_size":[16,16],
+  "human_frame_size":[32,32],
+  "human_visible_height_px":"24-27, adapt to approved anchor",
+  "actor_ground_anchor_px":[16,29],
+  "outline":{"color":"#191722","thickness_px":1,"policy":"outer silhouette plus selective internal separation; adapt on larger bosses"},
+  "light":"upper-left",
+  "alpha_policy":"binary for base art; separate effect layers",
+  "palette_file":"palette.json",
+  "material_ramps":{"cloth":["cloth_dark","cloth","cloth_light"],"wood":["wood_dark","wood","wood_light"],"metal":["steel_dark","steel","steel_light"],"skin":["skin_dark","skin","skin_light"],"gold":["gold_dark","gold","gold_light"]},
+  "display":"nearest-neighbor, integer scale",
+  "anchor_reference":"anchors/scavenger.png",
+  "benchmark":"benchmark/contact-sheet.png",
+  "provenance":"Original code-authored examples. This is a default style proposal, not an approved universal standard."
+}

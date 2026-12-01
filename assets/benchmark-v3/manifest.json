@@ -1,0 +1,794 @@
+{
+  "schema_version": 1,
+  "alpha_policy": "binary",
+  "style": "outlined-adventure-v3",
+  "palette": [
+    "#191722",
+    "#24535a",
+    "#302c3c",
+    "#344a39",
+    "#38617a",
+    "#392731",
+    "#42928c",
+    "#434c60",
+    "#473659",
+    "#494554",
+    "#503638",
+    "#529ba9",
+    "#64794e",
+    "#673040",
+    "#674339",
+    "#696576",
+    "#785d95",
+    "#78899b",
+    "#84553f",
+    "#8d8c8b",
+    "#93613b",
+    "#97919d",
+    "#99d6bf",
+    "#9ce9de",
+    "#9eae68",
+    "#a45340",
+    "#a66f4e",
+    "#b0ecf2",
+    "#b6755d",
+    "#b94f43",
+    "#bd97d3",
+    "#bdcdd5",
+    "#c1c5b2",
+    "#c38a55",
+    "#d58b5a",
+    "#d9aa58",
+    "#e4aa78",
+    "#ee845d",
+    "#efc1fa",
+    "#f0e8cf",
+    "#f1ecdc",
+    "#f2bb69",
+    "#f4fff0",
+    "#ffd099",
+    "#ffe6a0"
+  ],
+  "assets": [
+    {
+      "id": "crownless-knight",
+      "kind": "character",
+      "file": "crownless-knight.png",
+      "size": [
+        64,
+        64
+      ],
+      "anchor_px": [
+        32,
+        44
+      ],
+      "source": "crownless-knight-config.json",
+      "clips": [
+        "crownless-knight-idle-south.json",
+        "crownless-knight-walk-south.json",
+        "crownless-knight-run-south.json",
+        "crownless-knight-attack-south.json",
+        "crownless-knight-interact-south.json",
+        "crownless-knight-hurt-south.json",
+        "crownless-knight-idle-north.json",
+        "crownless-knight-walk-north.json",
+        "crownless-knight-run-north.json",
+        "crownless-knight-attack-north.json",
+        "crownless-knight-interact-north.json",
+        "crownless-knight-hurt-north.json",
+        "crownless-knight-idle-east.json",
+        "crownless-knight-walk-east.json",
+        "crownless-knight-run-east.json",
+        "crownless-knight-attack-east.json",
+        "crownless-knight-interact-east.json",
+        "crownless-knight-hurt-east.json",
+        "crownless-knight-idle-west.json",
+        "crownless-knight-walk-west.json",
+        "crownless-knight-run-west.json",
+        "crownless-knight-attack-west.json",
+        "crownless-knight-interact-west.json",
+        "crownless-knight-hurt-west.json"
+      ],
+      "required_clips": [
+        {
+          "id": "idle",
+          "direction": "south"
+        },
+        {
+          "id": "walk",
+          "direction": "south"
+        },
+        {
+          "id": "run",
+          "direction": "south"
+        },
+        {
+          "id": "attack",
+          "direction": "south"
+        },
+        {
+          "id": "interact",
+          "direction": "south"
+        },
+        {
+          "id": "hurt",
+          "direction": "south"
+        },
+        {
+          "id": "idle",
+          "direction": "north"
+        },
+        {
+          "id": "walk",
+          "direction": "north"
+        },
+        {
+          "id": "run",
+          "direction": "north"
+        },
+        {
+          "id": "attack",
+          "direction": "north"
+        },
+        {
+          "id": "interact",
+          "direction": "north"
+        },
+        {
+          "id": "hurt",
+          "direction": "north"
+        },
+        {
+          "id": "idle",
+          "direction": "east"
+        },
+        {
+          "id": "walk",
+          "direction": "east"
+        },
+        {
+          "id": "run",
+          "direction": "east"
+        },
+        {
+          "id": "attack",
+          "direction": "east"
+        },
+        {
+          "id": "interact",
+          "direction": "east"
+        },
+        {
+          "id": "hurt",
+          "direction": "east"
+        },
+        {
+          "id": "idle",
+          "direction": "west"
+        },
+        {
+          "id": "walk",
+          "direction": "west"
+        },
+        {
+          "id": "run",
+          "direction": "west"
+        },
+        {
+          "id": "attack",
+          "direction": "west"
+        },
+        {
+          "id": "interact",
+          "direction": "west"
+        },
+        {
+          "id": "hurt",
+          "direction": "west"
+        }
+      ],
+      "palette": [
+        "#191722",
+        "#24535a",
+        "#302c3c",
+        "#344a39",
+        "#38617a",
+        "#392731",
+        "#42928c",
+        "#434c60",
+        "#473659",
+        "#494554",
+        "#503638",
+        "#529ba9",
+        "#64794e",
+        "#673040",
+        "#674339",
+        "#696576",
+        "#785d95",
+        "#78899b",
+        "#84553f",
+        "#8d8c8b",
+        "#93613b",
+        "#97919d",
+        "#99d6bf",
+        "#9ce9de",
+        "#9eae68",
+        "#a45340",
+        "#a66f4e",
+        "#b0ecf2",
+        "#b6755d",
+        "#b94f43",
+        "#bd97d3",
+        "#bdcdd5",
+        "#c1c5b2",
+        "#c38a55",
+        "#d58b5a",
+        "#d9aa58",
+        "#e4aa78",
+        "#ee845d",
+        "#efc1fa",
+        "#f0e8cf",
+        "#f1ecdc",
+        "#f2bb69",
+        "#f4fff0",
+        "#ffd099",
+        "#ffe6a0"
+      ]
+    },
+    {
+      "id": "dune-raider",
+      "kind": "character",
+      "file": "dune-raider.png",
+      "size": [
+        64,
+        64
+      ],
+      "anchor_px": [
+        32,
+        44
+      ],
+      "source": "dune-raider-config.json",
+      "clips": [
+        "dune-raider-idle-south.json",
+        "dune-raider-walk-south.json",
+        "dune-raider-run-south.json",
+        "dune-raider-attack-south.json",
+        "dune-raider-interact-south.json",
+        "dune-raider-hurt-south.json",
+        "dune-raider-idle-north.json",
+        "dune-raider-walk-north.json",
+        "dune-raider-run-north.json",
+        "dune-raider-attack-north.json",
+        "dune-raider-interact-north.json",
+        "dune-raider-hurt-north.json",
+        "dune-raider-idle-east.json",
+        "dune-raider-walk-east.json",
+        "dune-raider-run-east.json",
+        "dune-raider-attack-east.json",
+        "dune-raider-interact-east.json",
+        "dune-raider-hurt-east.json",
+        "dune-raider-idle-west.json",
+        "dune-raider-walk-west.json",
+        "dune-raider-run-west.json",
+        "dune-raider-attack-west.json",
+        "dune-raider-interact-west.json",
+        "dune-raider-hurt-west.json"
+      ],
+      "required_clips": [
+        {
+          "id": "idle",
+          "direction": "south"
+        },
+        {
+          "id": "walk",
+          "direction": "south"
+        },
+        {
+          "id": "run",
+          "direction": "south"
+        },
+        {
+          "id": "attack",
+          "direction": "south"
+        },
+        {
+          "id": "interact",
+          "direction": "south"
+        },
+        {
+          "id": "hurt",
+          "direction": "south"
+        },
+        {
+          "id": "idle",
+          "direction": "north"
+        },
+        {
+          "id": "walk",
+          "direction": "north"
+        },
+        {
+          "id": "run",
+          "direction": "north"
+        },
+        {
+          "id": "attack",
+          "direction": "north"
+        },
+        {
+          "id": "interact",
+          "direction": "north"
+        },
+        {
+          "id": "hurt",
+          "direction": "north"
+        },
+        {
+          "id": "idle",
+          "direction": "east"
+        },
+        {
+          "id": "walk",
+          "direction": "east"
+        },
+        {
+          "id": "run",
+          "direction": "east"
+        },
+        {
+          "id": "attack",
+          "direction": "east"
+        },
+        {
+          "id": "interact",
+          "direction": "east"
+        },
+        {
+          "id": "hurt",
+          "direction": "east"
+        },
+        {
+          "id": "idle",
+          "direction": "west"
+        },
+        {
+          "id": "walk",
+          "direction": "west"
+        },
+        {
+          "id": "run",
+          "direction": "west"
+        },
+        {
+          "id": "attack",
+          "direction": "west"
+        },
+        {
+          "id": "interact",
+          "direction": "west"
+        },
+        {
+          "id": "hurt",
+          "direction": "west"
+        }
+      ],
+      "palette": [
+        "#191722",
+        "#24535a",
+        "#302c3c",
+        "#344a39",
+        "#38617a",
+        "#42928c",
+        "#434c60",
+        "#473659",
+        "#494554",
+        "#503638",
+        "#529ba9",
+        "#64794e",
+        "#673040",
+        "#696576",
+        "#734638",
+        "#785d95",
+        "#78899b",
+        "#84553f",
+        "#8d8c8b",
+        "#93613b",
+        "#97919d",
+        "#99d6bf",
+        "#9ce9de",
+        "#9eae68",
+        "#a45340",
+        "#b0ecf2",
+        "#b6755d",
+        "#b94f43",
+        "#bd97d3",
+        "#bdcdd5",
+        "#c1c5b2",
+        "#c38a55",
+        "#c78d53",
+        "#d58b5a",
+        "#d9aa58",
+        "#e4aa78",
+        "#ee845d",
+        "#efc1fa",
+        "#f0c88a",
+        "#f0e8cf",
+        "#f1ecdc",
+        "#f2bb69",
+        "#f4fff0",
+        "#ffd099",
+        "#ffe6a0"
+      ]
+    },
+    {
+      "id": "rime-sentinel",
+      "kind": "character",
+      "file": "rime-sentinel.png",
+      "size": [
+        64,
+        64
+      ],
+      "anchor_px": [
+        32,
+        44
+      ],
+      "source": "rime-sentinel-config.json",
+      "clips": [
+        "rime-sentinel-idle-south.json",
+        "rime-sentinel-walk-south.json",
+        "rime-sentinel-run-south.json",
+        "rime-sentinel-attack-south.json",
+        "rime-sentinel-interact-south.json",
+        "rime-sentinel-hurt-south.json",
+        "rime-sentinel-idle-north.json",
+        "rime-sentinel-walk-north.json",
+        "rime-sentinel-run-north.json",
+        "rime-sentinel-attack-north.json",
+        "rime-sentinel-interact-north.json",
+        "rime-sentinel-hurt-north.json",
+        "rime-sentinel-idle-east.json",
+        "rime-sentinel-walk-east.json",
+        "rime-sentinel-run-east.json",
+        "rime-sentinel-attack-east.json",
+        "rime-sentinel-interact-east.json",
+        "rime-sentinel-hurt-east.json",
+        "rime-sentinel-idle-west.json",
+        "rime-sentinel-walk-west.json",
+        "rime-sentinel-run-west.json",
+        "rime-sentinel-attack-west.json",
+        "rime-sentinel-interact-west.json",
+        "rime-sentinel-hurt-west.json"
+      ],
+      "required_clips": [
+        {
+          "id": "idle",
+          "direction": "south"
+        },
+        {
+          "id": "walk",
+          "direction": "south"
+        },
+        {
+          "id": "run",
+          "direction": "south"
+        },
+        {
+          "id": "attack",
+          "direction": "south"
+        },
+        {
+          "id": "interact",
+          "direction": "south"
+        },
+        {
+          "id": "hurt",
+          "direction": "south"
+        },
+        {
+          "id": "idle",
+          "direction": "north"
+        },
+        {
+          "id": "walk",
+          "direction": "north"
+        },
+        {
+          "id": "run",
+          "direction": "north"
+        },
+        {
+          "id": "attack",
+          "direction": "north"
+        },
+        {
+          "id": "interact",
+          "direction": "north"
+        },
+        {
+          "id": "hurt",
+          "direction": "north"
+        },
+        {
+          "id": "idle",
+          "direction": "east"
+        },
+        {
+          "id": "walk",
+          "direction": "east"
+        },
+        {
+          "id": "run",
+          "direction": "east"
+        },
+        {
+          "id": "attack",
+          "direction": "east"
+        },
+        {
+          "id": "interact",
+          "direction": "east"
+        },
+        {
+          "id": "hurt",
+          "direction": "east"
+        },
+        {
+          "id": "idle",
+          "direction": "west"
+        },
+        {
+          "id": "walk",
+          "direction": "west"
+        },
+        {
+          "id": "run",
+          "direction": "west"
+        },
+        {
+          "id": "attack",
+          "direction": "west"
+        },
+        {
+          "id": "interact",
+          "direction": "west"
+        },
+        {
+          "id": "hurt",
+          "direction": "west"
+        }
+      ],
+      "palette": [
+        "#191722",
+        "#285663",
+        "#302c3c",
+        "#344a39",
+        "#38617a",
+        "#392731",
+        "#397e96",
+        "#434c60",
+        "#473659",
+        "#494554",
+        "#503638",
+        "#529ba9",
+        "#64794e",
+        "#673040",
+        "#674339",
+        "#696576",
+        "#785d95",
+        "#78899b",
+        "#84553f",
+        "#8d8c8b",
+        "#93613b",
+        "#97919d",
+        "#9ce9de",
+        "#9eae68",
+        "#a45340",
+        "#a66f4e",
+        "#ace7ee",
+        "#b0ecf2",
+        "#b6755d",
+        "#b94f43",
+        "#bd97d3",
+        "#bdcdd5",
+        "#c1c5b2",
+        "#c38a55",
+        "#d58b5a",
+        "#d9aa58",
+        "#e4aa78",
+        "#ee845d",
+        "#efc1fa",
+        "#f0e8cf",
+        "#f1ecdc",
+        "#f2bb69",
+        "#f4fff0",
+        "#ffd099",
+        "#ffe6a0"
+      ]
+    },
+    {
+      "id": "night-rogue",
+      "kind": "character",
+      "file": "night-rogue.png",
+      "size": [
+        64,
+        64
+      ],
+      "anchor_px": [
+        32,
+        44
+      ],
+      "source": "night-rogue-config.json",
+      "clips": [
+        "night-rogue-idle-south.json",
+        "night-rogue-walk-south.json",
+        "night-rogue-run-south.json",
+        "night-rogue-attack-south.json",
+        "night-rogue-interact-south.json",
+        "night-rogue-hurt-south.json",
+        "night-rogue-idle-north.json",
+        "night-rogue-walk-north.json",
+        "night-rogue-run-north.json",
+        "night-rogue-attack-north.json",
+        "night-rogue-interact-north.json",
+        "night-rogue-hurt-north.json",
+        "night-rogue-idle-east.json",
+        "night-rogue-walk-east.json",
+        "night-rogue-run-east.json",
+        "night-rogue-attack-east.json",
+        "night-rogue-interact-east.json",
+        "night-rogue-hurt-east.json",
+        "night-rogue-idle-west.json",
+        "night-rogue-walk-west.json",
+        "night-rogue-run-west.json",
+        "night-rogue-attack-west.json",
+        "night-rogue-interact-west.json",
+        "night-rogue-hurt-west.json"
+      ],
+      "required_clips": [
+        {
+          "id": "idle",
+          "direction": "south"
+        },
+        {
+          "id": "walk",
+          "direction": "south"
+        },
+        {
+          "id": "run",
+          "direction": "south"
+        },
+        {
+          "id": "attack",
+          "direction": "south"
+        },
+        {
+          "id": "interact",
+          "direction": "south"
+        },
+        {
+          "id": "hurt",
+          "direction": "south"
+        },
+        {
+          "id": "idle",
+          "direction": "north"
+        },
+        {
+          "id": "walk",
+          "direction": "north"
+        },
+        {
+          "id": "run",
+          "direction": "north"
+        },
+        {
+          "id": "attack",
+          "direction": "north"
+        },
+        {
+          "id": "interact",
+          "direction": "north"
+        },
+        {
+          "id": "hurt",
+          "direction": "north"
+        },
+        {
+          "id": "idle",
+          "direction": "east"
+        },
+        {
+          "id": "walk",
+          "direction": "east"
+        },
+        {
+          "id": "run",
+          "direction": "east"
+        },
+        {
+          "id": "attack",
+          "direction": "east"
+        },
+        {
+          "id": "interact",
+          "direction": "east"
+        },
+        {
+          "id": "hurt",
+          "direction": "east"
+        },
+        {
+          "id": "idle",
+          "direction": "west"
+        },
+        {
+          "id": "walk",
+          "direction": "west"
+        },
+        {
+          "id": "run",
+          "direction": "west"
+        },
+        {
+          "id": "attack",
+          "direction": "west"
+        },
+        {
+          "id": "interact",
+          "direction": "west"
+        },
+        {
+          "id": "hurt",
+          "direction": "west"
+        }
+      ],
+      "palette": [
+        "#191722",
+        "#24535a",
+        "#302c3c",
+        "#344a39",
+        "#38617a",
+        "#392731",
+        "#42928c",
+        "#434c60",
+        "#473659",
+        "#494554",
+        "#503638",
+        "#529ba9",
+        "#64794e",
+        "#673040",
+        "#674339",
+        "#696576",
+        "#785d95",
+        "#78899b",
+        "#84553f",
+        "#8d8c8b",
+        "#93613b",
+        "#97919d",
+        "#99d6bf",
+        "#9ce9de",
+        "#9eae68",
+        "#a45340",
+        "#a66f4e",
+        "#b0ecf2",
+        "#b6755d",
+        "#b94f43",
+        "#bd97d3",
+        "#bdcdd5",
+        "#c1c5b2",
+        "#c38a55",
+        "#d58b5a",
+        "#d9aa58",
+        "#e4aa78",
+        "#ee845d",
+        "#efc1fa",
+        "#f0e8cf",
+        "#f1ecdc",
+        "#f2bb69",
+        "#f4fff0",
+        "#ffd099",
+        "#ffe6a0"
+      ]
+    }
+  ]
+}

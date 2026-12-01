@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "clip_id": "interact",
+  "direction": "north",
+  "image": "crownless-knight-interact-north.png",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor_px": [
+    32,
+    44
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 140,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          31
+        ],
+        "weapon_tip": [
+          49,
+          15
+        ],
+        "weapon_pommel": [
+          35,
+          35
+        ],
+        "shoulder": [
+          38,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          32
+        ],
+        "weapon_tip": [
+          49,
+          16
+        ],
+        "weapon_pommel": [
+          35,
+          36
+        ],
+        "shoulder": [
+          38,
+          31
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 220,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          32
+        ],
+        "weapon_tip": [
+          49,
+          16
+        ],
+        "weapon_pommel": [
+          35,
+          36
+        ],
+        "shoulder": [
+          38,
+          31
+        ]
+      }
+    },
+    {
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 140,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          31
+        ],
+        "weapon_tip": [
+          49,
+          15
+        ],
+        "weapon_pommel": [
+          35,
+          35
+        ],
+        "shoulder": [
+          38,
+          30
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "crownless-knight-interact-north.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "crownless-knight-interact-north.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "crownless-knight-interact-north.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "crownless-knight-interact-north.layer-far-arm.png"
+    },
+    {
+      "id": "back-weapon",
+      "file": "crownless-knight-interact-north.layer-back-weapon.png"
+    },
+    {
+      "id": "torso",
+      "file": "crownless-knight-interact-north.layer-torso.png"
+    },
+    {
+      "id": "profile",
+      "file": "crownless-knight-interact-north.layer-profile.png"
+    },
+    {
+      "id": "head",
+      "file": "crownless-knight-interact-north.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "crownless-knight-interact-north.layer-neck.png"
+    },
+    {
+      "id": "accessory",
+      "file": "crownless-knight-interact-north.layer-accessory.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "crownless-knight-interact-north.layer-near-arm.png"
+    },
+    {
+      "id": "front-weapon",
+      "file": "crownless-knight-interact-north.layer-front-weapon.png"
+    },
+    {
+      "id": "grip",
+      "file": "crownless-knight-interact-north.layer-grip.png"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "scope": "local mechanical heuristics; not visual or gameplay approval",
+  "frames": [
+    {
+      "phase": "ready",
+      "grip_contact": true,
+      "padding": 16
+    },
+    {
+      "phase": "raise",
+      "grip_contact": true,
+      "padding": 16
+    },
+    {
+      "phase": "guard",
+      "grip_contact": true,
+      "padding": 16
+    },
+    {
+      "phase": "block",
+      "grip_contact": true,
+      "padding": 16
+    },
+    {
+      "phase": "brace",
+      "grip_contact": true,
+      "padding": 16
+    },
+    {
+      "phase": "bash",
+      "grip_contact": true,
+      "padding": 16
+    },
+    {
+      "phase": "follow",
+      "grip_contact": true,
+      "padding": 16
+    },
+    {
+      "phase": "lower",
+      "grip_contact": true,
+      "padding": 16
+    },
+    {
+      "phase": "ready",
+      "grip_contact": true,
+      "padding": 16
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "preset": "scavenger-v2",
+  "overrides": {
+    "build": "slim",
+    "cloth": "violet",
+    "accent": "teal",
+    "head": "hood",
+    "cape": false,
+    "shape_profile": "rogue"
+  },
+  "weapon": "dagger",
+  "actions": [
+    "idle",
+    "walk",
+    "run",
+    "attack",
+    "interact",
+    "hurt"
+  ],
+  "directions": [
+    "south",
+    "north",
+    "east",
+    "west"
+  ],
+  "id": "night-rogue"
+}

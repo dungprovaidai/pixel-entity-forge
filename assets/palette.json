@@ -1,0 +1,8 @@
+{
+  "ink":"#191722", "shadow":"#302c3c", "cloth_dark":"#494554", "cloth":"#696576", "cloth_light":"#97919d",
+  "skin_dark":"#b6755d", "skin":"#e4aa78", "skin_light":"#ffd099", "hair_dark":"#392731", "hair":"#674339", "hair_light":"#a66f4e",
+  "wood_dark":"#503638", "wood":"#84553f", "wood_light":"#c38a55", "gold_dark":"#93613b", "gold":"#d9aa58", "gold_light":"#ffe6a0",
+  "red_dark":"#673040", "red":"#b94f43", "red_light":"#ee845d", "green_dark":"#344a39", "green":"#64794e", "green_light":"#9eae68",
+  "steel_dark":"#434c60", "steel":"#78899b", "steel_light":"#bdcdd5", "violet_dark":"#473659", "violet":"#785d95", "violet_light":"#bd97d3",
+  "teal_dark":"#24535a", "teal":"#42928c", "teal_light":"#99d6bf", "white":"#f1ecdc", "gem":"#efc1fa"
+}

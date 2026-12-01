@@ -1,0 +1,22 @@
+{
+  "preset": "crownless-knight",
+  "overrides": {
+    "shape_profile": "bulwark"
+  },
+  "weapon": "greatsword",
+  "actions": [
+    "idle",
+    "walk",
+    "run",
+    "attack",
+    "interact",
+    "hurt"
+  ],
+  "directions": [
+    "south",
+    "north",
+    "east",
+    "west"
+  ],
+  "id": "crownless-knight"
+}

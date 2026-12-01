@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "scope": "local mechanical heuristics; not visual or gameplay approval",
+  "frames": [
+    {
+      "phase": "ready",
+      "grip_contact": true,
+      "padding": 11
+    },
+    {
+      "phase": "gather",
+      "grip_contact": true,
+      "padding": 9
+    },
+    {
+      "phase": "charge",
+      "grip_contact": true,
+      "padding": 5
+    },
+    {
+      "phase": "aim",
+      "grip_contact": true,
+      "padding": 14
+    },
+    {
+      "phase": "cast",
+      "grip_contact": true,
+      "padding": 14
+    },
+    {
+      "phase": "follow",
+      "grip_contact": true,
+      "padding": 15
+    },
+    {
+      "phase": "settle",
+      "grip_contact": true,
+      "padding": 16
+    },
+    {
+      "phase": "recover",
+      "grip_contact": true,
+      "padding": 13
+    },
+    {
+      "phase": "ready",
+      "grip_contact": true,
+      "padding": 11
+    }
+  ]
+}

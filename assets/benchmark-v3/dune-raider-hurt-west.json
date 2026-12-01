@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "clip_id": "hurt",
+  "direction": "west",
+  "image": "dune-raider-hurt-west.png",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor_px": [
+    32,
+    44
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 90,
+      "sockets_px": {
+        "hand_main": [
+          27,
+          35
+        ],
+        "weapon_tip": [
+          16,
+          27
+        ],
+        "weapon_pommel": [
+          32,
+          38
+        ],
+        "shoulder": [
+          30,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 110,
+      "sockets_px": {
+        "hand_main": [
+          29,
+          32
+        ],
+        "weapon_tip": [
+          18,
+          24
+        ],
+        "weapon_pommel": [
+          34,
+          35
+        ],
+        "shoulder": [
+          30,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 170,
+      "sockets_px": {
+        "hand_main": [
+          26,
+          35
+        ],
+        "weapon_tip": [
+          15,
+          27
+        ],
+        "weapon_pommel": [
+          31,
+          38
+        ],
+        "shoulder": [
+          29,
+          30
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "dune-raider-hurt-west.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "dune-raider-hurt-west.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "dune-raider-hurt-west.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "dune-raider-hurt-west.layer-far-arm.png"
+    },
+    {
+      "id": "back-weapon",
+      "file": "dune-raider-hurt-west.layer-back-weapon.png"
+    },
+    {
+      "id": "torso",
+      "file": "dune-raider-hurt-west.layer-torso.png"
+    },
+    {
+      "id": "profile",
+      "file": "dune-raider-hurt-west.layer-profile.png"
+    },
+    {
+      "id": "head",
+      "file": "dune-raider-hurt-west.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "dune-raider-hurt-west.layer-neck.png"
+    },
+    {
+      "id": "accessory",
+      "file": "dune-raider-hurt-west.layer-accessory.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "dune-raider-hurt-west.layer-near-arm.png"
+    },
+    {
+      "id": "front-weapon",
+      "file": "dune-raider-hurt-west.layer-front-weapon.png"
+    },
+    {
+      "id": "grip",
+      "file": "dune-raider-hurt-west.layer-grip.png"
+    }
+  ]
+}

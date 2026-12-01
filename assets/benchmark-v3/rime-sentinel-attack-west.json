@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "clip_id": "attack",
+  "direction": "west",
+  "image": "rime-sentinel-attack-west.png",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor_px": [
+    32,
+    44
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          26,
+          35
+        ],
+        "weapon_tip": [
+          7,
+          35
+        ],
+        "weapon_pommel": [
+          35,
+          35
+        ],
+        "shoulder": [
+          29,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          29,
+          34
+        ],
+        "weapon_tip": [
+          10,
+          34
+        ],
+        "weapon_pommel": [
+          38,
+          34
+        ],
+        "shoulder": [
+          31,
+          31
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 145,
+      "sockets_px": {
+        "hand_main": [
+          35,
+          34
+        ],
+        "weapon_tip": [
+          16,
+          34
+        ],
+        "weapon_pommel": [
+          44,
+          34
+        ],
+        "shoulder": [
+          31,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 45,
+      "sockets_px": {
+        "hand_main": [
+          22,
+          32
+        ],
+        "weapon_tip": [
+          3,
+          32
+        ],
+        "weapon_pommel": [
+          31,
+          32
+        ],
+        "shoulder": [
+          26,
+          31
+        ]
+      }
+    },
+    {
+      "rect": [
+        256,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 65,
+      "sockets_px": {
+        "hand_main": [
+          22,
+          32
+        ],
+        "weapon_tip": [
+          3,
+          32
+        ],
+        "weapon_pommel": [
+          31,
+          32
+        ],
+        "shoulder": [
+          26,
+          31
+        ]
+      }
+    },
+    {
+      "rect": [
+        320,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          25,
+          33
+        ],
+        "weapon_tip": [
+          6,
+          33
+        ],
+        "weapon_pommel": [
+          34,
+          33
+        ],
+        "shoulder": [
+          27,
+          31
+        ]
+      }
+    },
+    {
+      "rect": [
+        384,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 115,
+      "sockets_px": {
+        "hand_main": [
+          28,
+          34
+        ],
+        "weapon_tip": [
+          9,
+          34
+        ],
+        "weapon_pommel": [
+          37,
+          34
+        ],
+        "shoulder": [
+          28,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        448,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 125,
+      "sockets_px": {
+        "hand_main": [
+          26,
+          35
+        ],
+        "weapon_tip": [
+          7,
+          35
+        ],
+        "weapon_pommel": [
+          35,
+          35
+        ],
+        "shoulder": [
+          29,
+          30
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "rime-sentinel-attack-west.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "rime-sentinel-attack-west.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "rime-sentinel-attack-west.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "rime-sentinel-attack-west.layer-far-arm.png"
+    },
+    {
+      "id": "back-weapon",
+      "file": "rime-sentinel-attack-west.layer-back-weapon.png"
+    },
+    {
+      "id": "torso",
+      "file": "rime-sentinel-attack-west.layer-torso.png"
+    },
+    {
+      "id": "profile",
+      "file": "rime-sentinel-attack-west.layer-profile.png"
+    },
+    {
+      "id": "head",
+      "file": "rime-sentinel-attack-west.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "rime-sentinel-attack-west.layer-neck.png"
+    },
+    {
+      "id": "accessory",
+      "file": "rime-sentinel-attack-west.layer-accessory.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "rime-sentinel-attack-west.layer-near-arm.png"
+    },
+    {
+      "id": "front-weapon",
+      "file": "rime-sentinel-attack-west.layer-front-weapon.png"
+    },
+    {
+      "id": "grip",
+      "file": "rime-sentinel-attack-west.layer-grip.png"
+    }
+  ],
+  "phases": [
+    "ready",
+    "anticipation",
+    "windup",
+    "strike",
+    "follow-through",
+    "settle",
+    "recover",
+    "ready"
+  ],
+  "events": [
+    {
+      "frame": 3,
+      "type": "impact_window_start"
+    },
+    {
+      "frame": 4,
+      "type": "impact_window_end"
+    }
+  ],
+  "hitstop_hint_ms": 45,
+  "fx_sheet": "rime-sentinel-attack-west.fx.png",
+  "weapon": "spear",
+  "weapon_reach_px": 19
+}

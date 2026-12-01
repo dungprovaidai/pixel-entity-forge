@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "clip_id": "run",
+  "direction": "north",
+  "image": "crownless-knight-run-north.png",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor_px": [
+    32,
+    44
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 75,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          31
+        ],
+        "weapon_tip": [
+          49,
+          15
+        ],
+        "weapon_pommel": [
+          35,
+          35
+        ],
+        "shoulder": [
+          38,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 75,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          31
+        ],
+        "weapon_tip": [
+          49,
+          15
+        ],
+        "weapon_pommel": [
+          35,
+          35
+        ],
+        "shoulder": [
+          38,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 75,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          30
+        ],
+        "weapon_tip": [
+          49,
+          14
+        ],
+        "weapon_pommel": [
+          35,
+          34
+        ],
+        "shoulder": [
+          38,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 75,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          30
+        ],
+        "weapon_tip": [
+          49,
+          14
+        ],
+        "weapon_pommel": [
+          35,
+          34
+        ],
+        "shoulder": [
+          38,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        256,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 75,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          30
+        ],
+        "weapon_tip": [
+          49,
+          14
+        ],
+        "weapon_pommel": [
+          35,
+          34
+        ],
+        "shoulder": [
+          38,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        320,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 75,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          31
+        ],
+        "weapon_tip": [
+          49,
+          15
+        ],
+        "weapon_pommel": [
+          35,
+          35
+        ],
+        "shoulder": [
+          38,
+          29
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "crownless-knight-run-north.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "crownless-knight-run-north.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "crownless-knight-run-north.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "crownless-knight-run-north.layer-far-arm.png"
+    },
+    {
+      "id": "back-weapon",
+      "file": "crownless-knight-run-north.layer-back-weapon.png"
+    },
+    {
+      "id": "torso",
+      "file": "crownless-knight-run-north.layer-torso.png"
+    },
+    {
+      "id": "profile",
+      "file": "crownless-knight-run-north.layer-profile.png"
+    },
+    {
+      "id": "head",
+      "file": "crownless-knight-run-north.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "crownless-knight-run-north.layer-neck.png"
+    },
+    {
+      "id": "accessory",
+      "file": "crownless-knight-run-north.layer-accessory.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "crownless-knight-run-north.layer-near-arm.png"
+    },
+    {
+      "id": "front-weapon",
+      "file": "crownless-knight-run-north.layer-front-weapon.png"
+    },
+    {
+      "id": "grip",
+      "file": "crownless-knight-run-north.layer-grip.png"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1, "id": "gemblade", "kind": "equipment", "style": "outlined-adventure-v1",
+  "size": [24,24], "anchor_px": [7,18],
+  "palette": {"ink":"#191722", "steel_dark":"#434c60", "steel":"#78899b", "steel_light":"#bdcdd5", "wood_dark":"#503638", "wood_light":"#c38a55", "gold":"#d9aa58", "teal":"#42928c", "teal_light":"#99d6bf"},
+  "outline": {"color":"ink", "thickness":1},
+  "layers": [
+    {"id":"grip","ops":[{"op":"line","points":[[5,20],[11,14]],"color":"wood_dark","width":3},{"op":"line","points":[[6,18],[9,15]],"color":"wood_light"}]},
+    {"id":"blade","ops":[{"op":"poly","points":[[9,12],[17,4],[21,3],[20,8],[12,16]],"color":"steel","edge":"steel_dark"},{"op":"poly","points":[[10,12],[18,5],[20,4],[18,7],[11,14]],"color":"steel_light"},{"op":"poly","points":[[7,11],[14,18],[12,20],[5,13]],"color":"gold"}]},
+    {"id":"gem","ops":[{"op":"matrix","origin":[8,13],"legend":{"t":"teal","h":"teal_light"},"rows":[".h.","htt",".t."]}]}
+  ],
+  "pose":["grip","blade","gem"]
+}

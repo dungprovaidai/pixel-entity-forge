@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "clip_id": "walk",
+  "direction": "east",
+  "image": "crownless-knight-walk-east.png",
+  "frame_size": [
+    32,
+    32
+  ],
+  "anchor_px": [
+    16,
+    29
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          21,
+          20
+        ],
+        "hand_off": [
+          10,
+          20
+        ],
+        "head": [
+          16,
+          8
+        ],
+        "back": [
+          16,
+          16
+        ],
+        "effect_origin": [
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "rect": [
+        32,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          21,
+          19
+        ],
+        "hand_off": [
+          10,
+          21
+        ],
+        "head": [
+          16,
+          8
+        ],
+        "back": [
+          16,
+          16
+        ],
+        "effect_origin": [
+          21,
+          19
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          21,
+          18
+        ],
+        "hand_off": [
+          10,
+          20
+        ],
+        "head": [
+          16,
+          7
+        ],
+        "back": [
+          16,
+          15
+        ],
+        "effect_origin": [
+          21,
+          18
+        ]
+      }
+    },
+    {
+      "rect": [
+        96,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          21,
+          18
+        ],
+        "hand_off": [
+          10,
+          20
+        ],
+        "head": [
+          16,
+          7
+        ],
+        "back": [
+          16,
+          15
+        ],
+        "effect_origin": [
+          21,
+          18
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          21,
+          20
+        ],
+        "hand_off": [
+          10,
+          20
+        ],
+        "head": [
+          16,
+          8
+        ],
+        "back": [
+          16,
+          16
+        ],
+        "effect_origin": [
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "rect": [
+        160,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          21,
+          21
+        ],
+        "hand_off": [
+          10,
+          19
+        ],
+        "head": [
+          16,
+          8
+        ],
+        "back": [
+          16,
+          16
+        ],
+        "effect_origin": [
+          21,
+          21
+        ]
+      }
+    },
+    {
+      "rect": [
+        192,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          21,
+          20
+        ],
+        "hand_off": [
+          10,
+          18
+        ],
+        "head": [
+          16,
+          7
+        ],
+        "back": [
+          16,
+          15
+        ],
+        "effect_origin": [
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "rect": [
+        224,
+        0,
+        32,
+        32
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          21,
+          20
+        ],
+        "hand_off": [
+          10,
+          18
+        ],
+        "head": [
+          16,
+          7
+        ],
+        "back": [
+          16,
+          15
+        ],
+        "effect_origin": [
+          21,
+          20
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "crownless-knight-walk-east.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "crownless-knight-walk-east.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "crownless-knight-walk-east.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "crownless-knight-walk-east.layer-far-arm.png"
+    },
+    {
+      "id": "torso",
+      "file": "crownless-knight-walk-east.layer-torso.png"
+    },
+    {
+      "id": "head",
+      "file": "crownless-knight-walk-east.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "crownless-knight-walk-east.layer-neck.png"
+    },
+    {
+      "id": "weapon",
+      "file": "crownless-knight-walk-east.layer-weapon.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "crownless-knight-walk-east.layer-near-arm.png"
+    },
+    {
+      "id": "accessory",
+      "file": "crownless-knight-walk-east.layer-accessory.png"
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "clip_id": "attack",
+  "direction": "north",
+  "image": "night-rogue-attack-north.png",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor_px": [
+    32,
+    44
+  ],
+  "loop": false,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          31
+        ],
+        "weapon_tip": [
+          43,
+          24
+        ],
+        "weapon_pommel": [
+          36,
+          33
+        ],
+        "shoulder": [
+          36,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          40,
+          32
+        ],
+        "weapon_tip": [
+          48,
+          36
+        ],
+        "weapon_pommel": [
+          37,
+          30
+        ],
+        "shoulder": [
+          37,
+          31
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 145,
+      "sockets_px": {
+        "hand_main": [
+          41,
+          27
+        ],
+        "weapon_tip": [
+          50,
+          25
+        ],
+        "weapon_pommel": [
+          38,
+          28
+        ],
+        "shoulder": [
+          37,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 45,
+      "sockets_px": {
+        "hand_main": [
+          37,
+          21
+        ],
+        "weapon_tip": [
+          36,
+          12
+        ],
+        "weapon_pommel": [
+          37,
+          24
+        ],
+        "shoulder": [
+          36,
+          28
+        ]
+      }
+    },
+    {
+      "rect": [
+        256,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 65,
+      "sockets_px": {
+        "hand_main": [
+          27,
+          22
+        ],
+        "weapon_tip": [
+          19,
+          18
+        ],
+        "weapon_pommel": [
+          30,
+          23
+        ],
+        "shoulder": [
+          34,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        320,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 100,
+      "sockets_px": {
+        "hand_main": [
+          25,
+          28
+        ],
+        "weapon_tip": [
+          16,
+          28
+        ],
+        "weapon_pommel": [
+          28,
+          28
+        ],
+        "shoulder": [
+          35,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        384,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 115,
+      "sockets_px": {
+        "hand_main": [
+          37,
+          31
+        ],
+        "weapon_tip": [
+          40,
+          23
+        ],
+        "weapon_pommel": [
+          36,
+          34
+        ],
+        "shoulder": [
+          36,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        448,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 125,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          31
+        ],
+        "weapon_tip": [
+          43,
+          24
+        ],
+        "weapon_pommel": [
+          36,
+          33
+        ],
+        "shoulder": [
+          36,
+          30
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "night-rogue-attack-north.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "night-rogue-attack-north.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "night-rogue-attack-north.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "night-rogue-attack-north.layer-far-arm.png"
+    },
+    {
+      "id": "back-weapon",
+      "file": "night-rogue-attack-north.layer-back-weapon.png"
+    },
+    {
+      "id": "torso",
+      "file": "night-rogue-attack-north.layer-torso.png"
+    },
+    {
+      "id": "profile",
+      "file": "night-rogue-attack-north.layer-profile.png"
+    },
+    {
+      "id": "head",
+      "file": "night-rogue-attack-north.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "night-rogue-attack-north.layer-neck.png"
+    },
+    {
+      "id": "accessory",
+      "file": "night-rogue-attack-north.layer-accessory.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "night-rogue-attack-north.layer-near-arm.png"
+    },
+    {
+      "id": "front-weapon",
+      "file": "night-rogue-attack-north.layer-front-weapon.png"
+    },
+    {
+      "id": "grip",
+      "file": "night-rogue-attack-north.layer-grip.png"
+    }
+  ],
+  "phases": [
+    "ready",
+    "anticipation",
+    "windup",
+    "strike",
+    "follow-through",
+    "settle",
+    "recover",
+    "ready"
+  ],
+  "events": [
+    {
+      "frame": 3,
+      "type": "impact_window_start"
+    },
+    {
+      "frame": 4,
+      "type": "impact_window_end"
+    }
+  ],
+  "hitstop_hint_ms": 45,
+  "fx_sheet": "night-rogue-attack-north.fx.png",
+  "weapon": "dagger",
+  "weapon_reach_px": 9
+}

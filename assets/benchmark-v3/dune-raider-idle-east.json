@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "clip_id": "idle",
+  "direction": "east",
+  "image": "dune-raider-idle-east.png",
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor_px": [
+    32,
+    44
+  ],
+  "loop": true,
+  "frames": [
+    {
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 240,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          35
+        ],
+        "weapon_tip": [
+          49,
+          27
+        ],
+        "weapon_pommel": [
+          33,
+          38
+        ],
+        "shoulder": [
+          35,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 180,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          34
+        ],
+        "weapon_tip": [
+          49,
+          26
+        ],
+        "weapon_pommel": [
+          33,
+          37
+        ],
+        "shoulder": [
+          35,
+          30
+        ]
+      }
+    },
+    {
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 220,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          34
+        ],
+        "weapon_tip": [
+          49,
+          26
+        ],
+        "weapon_pommel": [
+          33,
+          37
+        ],
+        "shoulder": [
+          35,
+          29
+        ]
+      }
+    },
+    {
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "duration_ms": 200,
+      "sockets_px": {
+        "hand_main": [
+          38,
+          36
+        ],
+        "weapon_tip": [
+          49,
+          28
+        ],
+        "weapon_pommel": [
+          33,
+          39
+        ],
+        "shoulder": [
+          35,
+          30
+        ]
+      }
+    }
+  ],
+  "layer_order": [
+    {
+      "id": "ink",
+      "file": "dune-raider-idle-east.layer-ink.png"
+    },
+    {
+      "id": "cape",
+      "file": "dune-raider-idle-east.layer-cape.png"
+    },
+    {
+      "id": "legs",
+      "file": "dune-raider-idle-east.layer-legs.png"
+    },
+    {
+      "id": "far-arm",
+      "file": "dune-raider-idle-east.layer-far-arm.png"
+    },
+    {
+      "id": "back-weapon",
+      "file": "dune-raider-idle-east.layer-back-weapon.png"
+    },
+    {
+      "id": "torso",
+      "file": "dune-raider-idle-east.layer-torso.png"
+    },
+    {
+      "id": "profile",
+      "file": "dune-raider-idle-east.layer-profile.png"
+    },
+    {
+      "id": "head",
+      "file": "dune-raider-idle-east.layer-head.png"
+    },
+    {
+      "id": "neck",
+      "file": "dune-raider-idle-east.layer-neck.png"
+    },
+    {
+      "id": "accessory",
+      "file": "dune-raider-idle-east.layer-accessory.png"
+    },
+    {
+      "id": "near-arm",
+      "file": "dune-raider-idle-east.layer-near-arm.png"
+    },
+    {
+      "id": "front-weapon",
+      "file": "dune-raider-idle-east.layer-front-weapon.png"
+    },
+    {
+      "id": "grip",
+      "file": "dune-raider-idle-east.layer-grip.png"
+    }
+  ]
+}
